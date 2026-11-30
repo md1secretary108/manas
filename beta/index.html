@@ -5,7 +5,7 @@
 <meta name="author" content="Kewal Bhatt (Keval Krishna Das), Nairobi">
 <meta name="generator" content="Manas by Kewal Bhatt (origin KKD-MANAS-NBO-20260914-7c3e)">
 <meta name="copyright" content="© 2026 Kewal Bhatt (Keval Krishna Das), Nairobi. All rights reserved.">
-<meta name="manas-stamp" content="7.31-8bbc8d20b06642e6f364ddf3"><meta name="theme-color" content="#22203A"><meta name="manas-build" content="81291fa78dfa"><meta name="manas-catalog" content="https://md1secretary108.github.io/manas/libraries.json"><style>body::after{content:"BETA 18";position:fixed;left:6px;bottom:4px;font:600 10px/1 system-ui,sans-serif;letter-spacing:.08em;color:#F0A030;opacity:.75;pointer-events:none;z-index:2147483000}</style>
+<meta name="manas-stamp" content="7.31-8bbc8d20b06642e6f364ddf3"><meta name="theme-color" content="#22203A"><meta name="manas-build" content="6a916670508f"><meta name="manas-catalog" content="https://md1secretary108.github.io/manas/libraries.json"><style>body::after{content:"BETA 19";position:fixed;left:6px;bottom:4px;font:600 10px/1 system-ui,sans-serif;letter-spacing:.08em;color:#F0A030;opacity:.75;pointer-events:none;z-index:2147483000}</style>
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -2348,7 +2348,7 @@ async function tkRefresh(more){
         try { const nm = settings.tkPendName, pj = await accCall('rv.prefs', Object.assign(tkPaceBody(), nm ? { name: nm } : {}));
           if (pj && pj.ok){ settings.tkPace = Object.assign({}, settings.tkPace, pj.v >= 14 ? { sent: Date.now() } : { tried: Date.now() });   // a script older than v14 says ok but does not keep the pace: ask again later
             if (nm) delete settings.tkPendName; saveSettings(settings); } } catch(e){} }
-      const j = await accCall('rv.me', { day: tkDay(), more: more ? '1' : '' }); const d = tkLoad();
+      const j = await accCall('rv.me', { day: tkDay(), more: more ? '1' : '', v16: '1' }); const d = tkLoad();   // Beta 19: v16 = the choice-first planner; an older script ignores it   // Beta 19: v16 = the choice-first planner; an older script ignores it
       if (!j || j.error === 'action'){ d.me = null; d.none = Date.now(); tkSave(); return null; }   // the script has no planner yet (v11 or older): the old Review mode stays
       if (!j.ok){ return null; }
       d.me = Object.assign({}, j, { email: accEmail(), at: Date.now() }); delete d.none; tkSave(); if (j.off){ settings.tkOff = j.off; saveSettings(settings); } return d.me;
@@ -2457,9 +2457,11 @@ function tkHome(bn){
     if (acc().device === 'active' && ((acc().groups || []).length || tkMe() || isAdmin()) && (!d.me || Date.now() - (d.me.at || 0) > TK_STALE) && !(d.none && Date.now() - d.none < 3600000)) tkRefresh(false).then(m => { if (m && !homeEl.hidden) renderHome(); });
     const m = tkMe(); tkCss(); document.body.classList.toggle('tk-focus', tkFocus() || tkDesk());   /* Beta 10: supervisors' desk too */ document.body.classList.toggle('tk-big', !!settings.tkBig); tkBell();
     { const w = $('#tk-wel'); if (w && w.dataset.step === '2' && acc().device === 'active' && (isAdmin() || (acc().groups || []).length)) w.remove(); }   // joined some other way (menu → I have a code)
+    tkSendRef();   // Beta 19: a referral code waiting on this phone goes to Manas once it knows the email
     if (tkNeedsDoor()){ tkWelcome(null, 2); return; }   // Beta 10: no door yet → the code step
     if (m && m.role && m.role !== 'super' && !m.name && settings.tkPendName){ const nm = settings.tkPendName; m.name = nm; tkSave(); accCall('rv.prefs', { name: nm }).then(j => { if (j && j.ok){ delete settings.tkPendName; saveSettings(settings); } }).catch(() => {}); }   // the name given on the welcome screen
     if (m && m.role === 'volunteer') tkPaceSend();   // Beta 14: minutes a day and the reminder time
+    if (m && m.role === 'volunteer' && !m.stopped && m.needLevel && !tkLevelAsked() && !$('#sheet-wrap:not([hidden])')) setTimeout(() => { if (!homeEl.hidden && !$('#sheet-wrap:not([hidden])')) tkLevelSheet(); }, 1800);   // Beta 19: the year, asked once
     if (m && m.role && m.role !== 'super' && !m.stopped && !m.name && !$('#sheet-wrap:not([hidden])')) setTimeout(() => { if (!homeEl.hidden && !$('#sheet-wrap:not([hidden])')) tkNameSheet(); }, 500);   // v12.1: everyone gives the name they are called by, once
     else if (m && tkUnread().length) setTimeout(() => { if (!homeEl.hidden) tkPopNotes(); }, 900);
     if (m && m.name && (m.role === 'supervisor' || m.role === 'backup') && !m.stopped && !(settings.tkGuide || {})[m.role] && !$('#sheet-wrap:not([hidden])')) setTimeout(() => { if (homeEl && !homeEl.hidden) tkGuide(m.role); }, 600);   // first open: the supervisor's / backup's presentation   // focus mode (KKD, 19 Nov): a volunteer sees only the series under verification — no shelf, no other libraries, no search
@@ -2472,6 +2474,8 @@ function tkHome(bn){
     else if (m.role === 'supervisor' || m.role === 'backup'){   // KKD 19 Nov: his dad joined as supervisor and saw nothing telling him what to do
       main = `<b>🧭 ${esc(t(m.role === 'backup' ? 'You are a backup devotee' : 'You are a supervisor'))}</b><span class="rv-p">${esc(t(m.role === 'backup' ? 'Flags that waited 3 days come to you in My team.' : 'Your volunteers\' work and anything to settle are in My team.'))}</span>`;
       btn = `<button class="btn small primary" id="tk-h-team2">${t('My team')}</button>`; }
+    else if (m.needLevel){ main = `<b>🎓 ${t('Which year are you in?')}</b><span class="rv-p">${t('Say it once, so the right points come to you.')}</span>`; btn = `<button class="btn small primary" id="tk-h-lvl">${t('Tell us')}</button>`; }   // Beta 19
+    else if (m.choose){ main = `<b>📋 ${t('Choose a map to start')}</b><span class="rv-p">${t('Your first batch is a map you choose. Later ones are chosen for you.')}</span>`; btn = `<button class="btn small primary" id="tk-h-pick">${t('Choose')}</button>`; }   // Beta 19
     else if (m.task){ const n = m.task.bubbles.length, done = tkTaskDone(m.task);
       main = `<b>📋 ${t("Today's task")}</b><span class="rv-p">${esc((m.task.series ? m.task.series + ' · ' : '') + String(m.task.title || '').replace(/^.*?· (?=Day)/, ''))}</span><span class="rv-p">${esc(t('{d} of {n} points').replace('{d}', done).replace('{n}', n))}</span>`;
       btn = `<button class="btn small primary" id="tk-h-go">${done ? t('Continue') : t('Start')}</button>`; }
@@ -2480,11 +2484,11 @@ function tkHome(bn){
     else if (m.error === 'catalogue') main = `<b>📋 ${t("Today's task")}</b><span class="rv-p">${t('The list of points is not ready yet — try again later.')}</span>`;
     else main = `<b>📋 ${t("Today's task")}</b><span class="rv-p">${t('Getting your task…')}</span>`;
     const sr = tkFocus() ? tkSeriesRoot() : null;
-    const links = m.role === 'tester' ? `<span class="rv-p"><a href="#" id="tk-h-big">A+</a></span>` : m.role === 'super' ? `<span class="rv-p"><a href="#" id="tk-h-team">👥 ${t('Team and supervisors')}</a></span>` : `<span class="rv-p">${sr ? `<a href="#" id="tk-h-ser">📚 ${esc(t('Whole series'))}</a> · ` : ''}<a href="#" id="tk-h-how">${t('How it works')}</a> · <a href="#" id="tk-h-big">A+</a> · <a href="#" id="tk-h-me">${t('My progress')}</a> · <a href="#" id="tk-h-card">${t('What verified means')}</a>${tkLead() ? ` · <a href="#" id="tk-h-team">${t('My team')}</a>` : ''}</span>`;
+    const links = m.role === 'tester' ? `<span class="rv-p"><a href="#" id="tk-h-big">A+</a></span>` : m.role === 'super' ? `<span class="rv-p"><a href="#" id="tk-h-team">👥 ${t('Team and supervisors')}</a> · <a href="#" id="tk-h-ref">🌳 ${t('Referrals')}</a> · <a href="#" id="tk-h-inv">${t('My invites')}</a></span>` : `<span class="rv-p">${sr ? `<a href="#" id="tk-h-ser">📚 ${esc(t('Whole series'))}</a> · ` : ''}<a href="#" id="tk-h-how">${t('How it works')}</a> · <a href="#" id="tk-h-big">A+</a> · <a href="#" id="tk-h-me">${t('My progress')}</a> · <a href="#" id="tk-h-inv">${t('My invites')}</a> · <a href="#" id="tk-h-card">${t('What verified means')}</a>${tkLead() ? ` · <a href="#" id="tk-h-team">${t('My team')}</a>` : ''}</span>`;
     bn.insertAdjacentHTML('beforeend', `<div class="banner" id="tk-home"><span>${main}${q ? `<span class="rv-p">📶 ${esc(t('{n} marks waiting to be sent').replace('{n}', q))}</span>` : ''}${links}</span>${btn}</div>`); bn.hidden = false;
     const on = (id, fn) => { const x = $('#' + id, bn); if (x) x.onclick = ev => { ev.preventDefault(); fn(); }; };
     on('tk-h-go', () => tkStart()); on('tk-h-more', async () => { toast(t('Getting your task…')); const r = await tkRefresh(true); if (r && r.task) tkStart(); else { if (r && r.refused) toast(r.refused === 'enough' ? t('That is enough for today — thank you!') : t('Your next extra task comes when more of your points agree with the second check.')); renderHome(); } });
-    on('tk-h-me', tkProgress); on('tk-h-big', () => { tkBigToggle(); }); on('tk-h-team2', tkTeam); on('tk-h-how', () => tkGuide(m.role)); on('tk-h-ser', () => { const r = tkSeriesRoot(); if (r) openMap(r.id, false); }); on('tk-h-card', () => tkCard(null)); on('tk-h-team', tkTeam); on('tk-h-prog', () => adminPanel('prg')); on('tk-h-lab', tkLab);
+    on('tk-h-me', tkProgress); on('tk-h-big', () => { tkBigToggle(); }); on('tk-h-team2', tkTeam); on('tk-h-how', () => tkGuide(m.role)); on('tk-h-ser', () => { const r = tkSeriesRoot(); if (r) openMap(r.id, false); }); on('tk-h-card', () => tkCard(null)); on('tk-h-inv', tkInvites); on('tk-h-ref', tkRefTable); on('tk-h-pick', tkChoose); on('tk-h-lvl', () => tkLevelSheet()); on('tk-h-team', tkTeam); on('tk-h-prog', () => adminPanel('prg')); on('tk-h-lab', tkLab);
   } catch(e){}
 }
 /* The welcome presentations inside the app (KKD, 19 Nov: "a presentation for supervisors, a separate one for volunteers, on the app itself").
@@ -2656,8 +2660,16 @@ async function tkFinish(){
   await tkFlush(); const m = await tkRefresh(false); const left = tkLoad().queue.length;
   sheet(`<h2>🙏 ${t('Task done')}</h2><p class="sub">${esc(t('{n} points checked. Thank you for your seva.').replace('{n}', task ? task.bubbles.length : 0))}</p>
     ${left ? `<p class="tips">📶 ${esc(t('{n} marks waiting to be sent').replace('{n}', left))} — ${t('they go as soon as the phone is online.')}</p>` : ''}
+    <div style="margin:10px 0 4px"><p class="tips" style="margin:0 0 6px"><b>${t('How was this batch?')}</b> ${t('Tell your supervisor, in a few words if you like.')}</p>
+      <textarea class="field" id="rq-c" maxlength="600" rows="2" style="resize:vertical;font-size:16px" placeholder="${esc(t('Optional: what would help?'))}"></textarea>
+      <div class="row" style="margin-top:6px"><button class="btn small" data-rq="more">${t('More like this')}</button><button class="btn small" data-rq="pick">${t('Pick a map')}</button><button class="btn small" data-rq="missing">${t('Something is missing')}</button><button class="btn small" data-rq="else">${t('Something else')}</button></div></div>
     <div class="row">${m && m.task ? `<button class="btn primary" id="tk-f-next">${t('Next task')}</button>` : (m && m.canMore ? `<button class="btn primary" id="tk-f-more">${t('Give me more')}</button>` : '')}<button class="btn" id="tk-f-home">${t('Home')}</button></div>`, s => {
       $('#tk-f-home', s).onclick = () => { closeSheet(); goHome(true); };
+      s.querySelectorAll('[data-rq]').forEach(b => b.onclick = async () => {   // Beta 19: the end-of-batch card → the Requests tab (the supervisor sees it)
+        const c = $('#rq-c', s).value.trim(), choice = b.getAttribute('data-rq');
+        if ((choice === 'missing' || choice === 'else') && c.length < 3){ toast(t('Please write a few words first')); return; }
+        b.disabled = true; let j = null; try { j = await accCall('rv.request', { choice, batch: task ? String(task.id).slice(0, 40) : '', comment: c }); } catch(e){}
+        if (j && j.ok) toast(t('Sent to your supervisor. Thank you.')); else { b.disabled = false; toast(j && j.error === 'limit' ? t('That is enough requests for today — thank you.') : t('Could not reach Manas — check the connection and try again.')); } });
       const nx = $('#tk-f-next', s); if (nx) nx.onclick = () => tkStart();
       const mo = $('#tk-f-more', s); if (mo) mo.onclick = async () => { mo.disabled = true; const r = await tkRefresh(true); if (r && r.task) tkStart(); else { closeSheet(); toast(r && r.refused === 'enough' ? t('That is enough for today — thank you!') : t('Nothing more right now — see you tomorrow.')); goHome(true); } }; });
 }
@@ -2792,7 +2804,7 @@ function tkPendCode(){
     if (m){ settings.tkPendCode = m[1].toUpperCase(); saveSettings(settings); try { history.replaceState(null, '', location.pathname + location.search); } catch(e){} } } catch(e){}
   return /^[A-Z0-9]{6,12}$/.test(settings.tkPendCode || '') ? settings.tkPendCode : '';
 }
-if (TK_BETA) tkPendCode();   // read it now, while the page loads: the app tidies the address (history.replaceState) before the welcome is drawn
+if (TK_BETA) { tkPendRef(); tkPendCode(); }   // Beta 19: a referral code first (it may come with the join code); then the join code. Read it now, while the page loads: the app tidies the address (history.replaceState) before the welcome is drawn
 /* the volunteer's own pace: minutes a day, and when (and whether) to be reminded. Kept on the phone, sent to Manas once they are in (rv.prefs; a script older than v14 ignores it). */
 const TK_MINS = [10, 15, 30, 45];
 function tkPace(){ const p = settings.tkPace || {}; return { mins: TK_MINS.indexOf(Number(p.mins)) >= 0 ? Number(p.mins) : 15, at: /^([01]\d|2[0-3]):[0-5]\d$/.test(p.at || '') ? p.at : '19:00', by: p.by === 'off' ? 'off' : 'email' }; }
@@ -2950,6 +2962,91 @@ if (TK_BETA) (() => { let y0 = null, dy = 0;
   document.addEventListener('touchmove', e => { if (y0 === null) return; dy = e.touches[0].clientY - y0; if (dy < 10){ return; } const p = pill(); p.textContent = dy > 80 ? t('Let go to refresh') : t('Pull down to refresh'); p.style.transform = `translate(-50%, ${Math.min(dy, 110) / 2}px)`; p.classList.add('show'); }, { passive: true });
   document.addEventListener('touchend', () => { if (y0 === null) return; const p = $('#tk-pull'); if (p){ p.classList.remove('show'); p.style.transform = ''; } const go = dy > 80; y0 = null; dy = 0; if (go) tkPullRefresh(); }, { passive: true });
 })();
+/* ---- Beta 19 (27 Nov 2026, docs/VOLUNTEERS-AND-REFERRALS-SPEC.md, Apps Script v16) ----
+   Referral codes carried from a link (#ref-CODE or #join-CODE&ref=CODE); the year asked once; the first batch is a map the person
+   chooses; "My invites" (code, share, months, use a free month on a paid section); KKD's referral list (super admin only).
+   The server answers the v16 actions only when it is v16; with v15, rv.me ignores v16=1 and none of the choice screens show. */
+function tkPendRef(){ try { const h = location.hash || ''; let m = /^#join-([A-Za-z0-9]{6,12})&ref=([A-Za-z0-9]{6,12})$/.exec(h);
+    if (m){ settings.tkPendCode = m[1].toUpperCase(); settings.tkPendRef = m[2].toUpperCase(); }
+    else if ((m = /^#ref-([A-Za-z0-9]{6,12})$/.exec(h))) settings.tkPendRef = m[1].toUpperCase();
+    else return;
+    saveSettings(settings); try { history.replaceState(null, '', location.pathname + location.search); } catch(e){} } catch(e){} }
+/* a referral code waiting on this phone goes to Manas (ref.use) once the email is known; a bad, own or known one is dropped */
+function tkSendRef(){ const code = settings.tkPendRef;
+  if (!code || !accEmail() || navigator.onLine === false || !emailEndpoint() || tkSendRef.busy) return;
+  tkSendRef.busy = true;
+  accCall('ref.use', { code }).then(j => { if (j && (j.ok || ['code', 'self', 'known'].indexOf(j.error) >= 0)){ delete settings.tkPendRef; saveSettings(settings); } }).catch(() => {}).finally(() => { tkSendRef.busy = false; }); }
+/* the year, asked once per person (medicine classes are checked by year; ISKCON libraries have none) */
+function tkLevelAsked(){ return !!((settings.tkLevelAsked || {})[accEmail()]); }
+function tkLevelSheet(then){
+  settings.tkLevelAsked = Object.assign({}, settings.tkLevelAsked, { [accEmail()]: Date.now() }); saveSettings(settings); tkCss();
+  sheet(`<h2>🎓 ${t('Which year are you in?')}</h2><p class="sub">${t('Medicine: tell us your year once, so the right points come to you. Graduated? Choose Graduated.')}</p>
+    <div class="seg" id="lv-seg" style="flex-wrap:wrap">${['1', '2', '3', '4', '5', '6', 'graduated'].map(v => `<button type="button" data-lv="${v}">${v === 'graduated' ? t('Graduated') : v}</button>`).join('')}</div>
+    <p class="tips" id="lv-err" style="color:#C0392B" hidden>${t('Tap a year first')}</p>
+    <div class="row" style="margin-top:12px"><button class="btn" id="lv-later">${t('Later')}</button><button class="btn primary" id="lv-ok">${t('Save')}</button></div>`, s => {
+      let pick = '';
+      s.querySelectorAll('[data-lv]').forEach(b => b.onclick = () => { pick = b.getAttribute('data-lv'); s.querySelectorAll('[data-lv]').forEach(x => x.classList.toggle('on', x === b)); $('#lv-err', s).hidden = true; });
+      $('#lv-later', s).onclick = () => { closeSheet(); if (then) then(); };
+      $('#lv-ok', s).onclick = async () => { if (!pick){ $('#lv-err', s).hidden = false; return; }
+        const b = $('#lv-ok', s); b.disabled = true; let j = null; try { j = await accCall('rv.interests', { level: pick }); } catch(e){}
+        b.disabled = false; if (!j || !j.ok){ toast(t('Could not reach Manas — check the connection and try again.')); return; }
+        closeSheet(); toast(t('Saved')); await tkRefresh(false); renderHome(); if (then) then(); }; });
+}
+/* the first batch of a volunteer on the choice-first planner: the person picks one of the maps they may check */
+function tkChoose(){
+  const m = tkMe() || {}, list = m.choices || [];
+  sheet(`<h2>📋 ${t('Choose a map to start')}</h2><p class="sub">${t('Pick the one you would like to check. Your next batches are chosen for you, at your level.')}</p>
+    ${list.length ? `<div class="libs">${list.map((c, i) => `<button class="lib-row" data-ch="${i}" style="width:100%;text-align:left"><span class="lib-txt"><b>${esc(c.t || c.m)}</b><small>${esc(c.s || '')}${c.p ? ' · ' + esc(c.p) : ''}${c.n ? ' · ' + esc(t('{n} points').replace('{n}', c.n)) : ''}</small></span></button>`).join('')}</div>` : `<p class="tips">${t('No maps to choose right now. Try again later.')}</p>`}
+    <div class="row" style="margin-top:12px"><button class="btn primary" id="ch-x">${t('Close')}</button></div>`, s => {
+      $('#ch-x', s).onclick = closeSheet;
+      s.querySelectorAll('[data-ch]').forEach(b => b.onclick = async () => { const c = list[Number(b.getAttribute('data-ch'))]; if (!c) return; b.disabled = true;
+        let j = null; try { j = await accCall('rv.me', { day: tkDay(), v16: '1', map: c.m }); } catch(e){}
+        if (!j || !j.ok){ b.disabled = false; toast(t('Could not reach Manas — check the connection and try again.')); return; }
+        const d = tkLoad(); d.me = Object.assign({}, j, { email: accEmail(), at: Date.now() }); delete d.none; tkSave(); closeSheet(); renderHome(); if (d.me.task) tkStart(); });
+    });
+}
+/* My invites: the person's code and link, share, counts, banked months; a banked month can open a paid section for 30 days */
+async function tkInvites(){
+  tkCss(); sheet(`<h2>🙏 ${t('My invites')}</h2><p class="tips">${t('Loading…')}</p>`, () => {});
+  let j = null; try { j = await accCall('ref.me'); } catch(e){}
+  if (!j || !j.ok){ sheet(`<h2>🙏 ${t('My invites')}</h2><p class="tips">${t('Could not reach Manas — check the connection and try again.')}</p><div class="row"><button class="btn" id="iv-x">${t('Close')}</button></div>`, s => { $('#iv-x', s).onclick = closeSheet; }); return; }
+  const mo = j.months || {}, box = (v, l) => `<div><b>${esc(String(v))}</b><small>${esc(l)}</small></div>`, text = t('Join Manas with my code {c}').replace('{c}', j.code);
+  sheet(`<h2>🙏 ${t('My invites')}</h2>
+    <p class="sub">${esc(t('Share your code. Every {n} people who join and use Manas on 3 different days give you a free month on a paid section you choose.').replace('{n}', j.perMonth || 3))}</p>
+    <p style="font-size:22px;letter-spacing:.12em;margin:6px 0"><b>${esc(j.code)}</b></p>
+    <div class="tk-stat">${box(j.joined || 0, t('joined'))}${box(j.counted || 0, t('counted'))}${box(mo.earned || 0, t('months earned'))}${box(mo.banked || 0, t('months banked'))}</div>
+    ${j.superPromoter ? `<p class="tips">⭐ ${t('Super promoter — thank you for bringing people in.')}</p>` : ''}
+    <div class="row"><button class="btn primary" id="iv-share">📤 ${t('Share')}</button><button class="btn" id="iv-copy">${t('Copy link')}</button></div>
+    ${mo.banked ? `<div class="row" style="margin-top:8px"><button class="btn" id="iv-use">${t('Use a free month')}</button></div>` : ''}
+    <div class="row" style="margin-top:12px"><button class="btn ghost" id="iv-x">${t('Close')}</button></div>`, s => {
+      $('#iv-x', s).onclick = closeSheet;
+      $('#iv-share', s).onclick = () => { if (navigator.share){ navigator.share({ text, url: j.link }).catch(() => {}); } else window.open('https://wa.me/?text=' + encodeURIComponent(text + ' ' + j.link), '_blank', 'noopener'); };
+      $('#iv-copy', s).onclick = async () => { try { await navigator.clipboard.writeText(j.link); toast(t('Link copied')); } catch(e){ toast(j.link); } };
+      const u = $('#iv-use', s); if (u) u.onclick = () => tkRedeemSheet(); });
+}
+function tkRedeemSheet(){
+  const libs = ((catalog && catalog.libraries) || []).filter(l => l.file);
+  sheet(`<h2>🎁 ${t('Use a free month')}</h2><p class="sub">${t('Pick the paid section it opens for 30 days. ISKCON sections are already free.')}</p>
+    <div class="libs">${libs.map(l => `<button class="lib-row" data-rd="${esc(l.id)}" style="width:100%;text-align:left"><span class="lib-txt"><b>${esc(libTitle(l.id))}</b></span></button>`).join('')}</div>
+    <div class="row" style="margin-top:12px"><button class="btn primary" id="rd-x">${t('Back')}</button></div>`, s => {
+      $('#rd-x', s).onclick = tkInvites;
+      s.querySelectorAll('[data-rd]').forEach(b => b.onclick = async () => { const lib = b.getAttribute('data-rd'); b.disabled = true; let j = null; try { j = await accCall('ref.redeem', { library: lib }); } catch(e){}
+        if (j && j.ok){ toast(t('Opened for 30 days')); tkInvites(); return; }
+        b.disabled = false; toast(j && j.error === 'none' ? t('No free month to use right now') : j && j.error === 'open' ? t('That section is already open to you') : j && j.error === 'library' ? t('That section is already free') : t('Could not reach Manas — check the connection and try again.')); });
+    });
+}
+/* KKD only (super admin): who invited whom, counts, months, Super promoters. Answered by the script only to the super admin. */
+async function tkRefTable(){
+  tkCss(); sheet(`<h2>🌳 ${t('Referrals')}</h2><p class="tips">${t('Loading…')}</p>`, () => {});
+  let j = null; try { j = await accCall('ref.table'); } catch(e){}
+  if (!j || !j.ok){ sheet(`<h2>🌳 ${t('Referrals')}</h2><p class="tips">${t('Could not reach Manas — check the connection and try again.')}</p><div class="row"><button class="btn" id="rt-x">${t('Close')}</button></div>`, s => { $('#rt-x', s).onclick = closeSheet; }); return; }
+  const R = j.referrers || [], tot = j.total || {};
+  sheet(`<h2>🌳 ${t('Referrals')}</h2><p class="sub">${esc(t('Only you see this. {j} joined · {c} counted.').replace('{j}', tot.joined || 0).replace('{c}', tot.counted || 0))}</p>
+    ${R.length ? `<div class="libs">${R.map(x => `<div class="lib-row" style="align-items:flex-start"><span class="lib-ico">${x.superPromoter ? '⭐' : '🙋'}</span><span class="lib-txt"><b>${esc(nameOf(x.email, x.name))}</b>
+      <small>${esc(t('{j} joined · {c} counted · {m} months earned · {u} used').replace('{j}', x.joined).replace('{c}', x.counted).replace('{m}', x.months).replace('{u}', x.used))}${x.superPromoter ? ' · ' + esc(t('Super promoter')) : ''}</small>
+      ${x.people.map(p => `<small>↳ ${esc(nameOf(p.email, p.name))}${p.counted ? ' ✓' : ' · ' + esc(t('not counted yet'))}</small>`).join('')}</span></div>`).join('')}</div>` : `<p class="tips">${t('No referrals yet.')}</p>`}
+    <div class="row" style="margin-top:12px"><button class="btn primary" id="rt-x">${t('Close')}</button></div>`, s => { $('#rt-x', s).onclick = closeSheet; });
+}
 // ==== end Tasks ====
 
 
