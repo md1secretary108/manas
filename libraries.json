@@ -46,16 +46,16 @@
    "icon": "📿",
    "file": "lib-bdds.json",
    "root": "bdds-root",
-   "meta": "390 maps · 25,630 ideas · 18.6 MB · 24 series + index",
-   "parts": 25,
+   "meta": "449 maps · 29,033 ideas · 21.3 MB · 27 series + index",
+   "parts": 28,
    "about": {
     "by": "HH Bhakti Dhira Damodara Swami (classes, Vrindavan); maps by Manas with Maharaj’s agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
     "review": "more on the way · summaries: review in progress",
     "date": "6 Oct 2026"
    },
-   "v": 1795754259,
-   "whatsNew": "New series: Vaisnava Etiquette — 4 classes on how a devotee behaves in the temple: humility, obeisances, darshan, sitting and talking. Tap Maharaj → Vaisnava Etiquette. Also new: Damodarastakam (8 classes).",
+   "v": 1796013149,
+   "whatsNew": "New series: Sri Brhad-Bhagavatamrta — Wonderful Qualities of Hanumana (Nashik 2023): Narada's search, Hanuman's power, his greed for service and Lanka. Tap Maharaj → Sri Brhad-Bhagavatamrta. Also new: Chanting the Holy Name — 24 talks on the holy name (2018–2026): Ajamila, the ten offences, attentive japa, Haridasa Thakura's faith, and the Florianopolis retreat. Tap Maharaj → Chanting the Holy Name. Also new: Prema Bhakti Candrika (31 classes), Vaisnava Etiquette (4), Damodarastakam (8).",
    "split": "lib-bdds-index.json",
    "short": "Maharaj",
    "reviewCap": 4000
@@ -87,16 +87,16 @@
    "icon": "🪔",
    "file": "lib-bps.json",
    "root": "bps-root",
-   "meta": "14 maps · 1,326 ideas · 852 KB · 2 series + index",
-   "parts": 3,
+   "meta": "28 maps · 2,513 ideas · 1.6 MB · 4 series + index",
+   "parts": 5,
    "about": {
     "by": "HH Bhakti Padma Saurabha Pracharaka Swami, formerly HG Kamal Lochan Prabhu (classes); maps by Manas with his agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
     "review": "more on the way · summaries: review in progress",
     "date": "24 Nov 2026"
    },
-   "v": 1795678039,
-   "whatsNew": "New series: Srimad Bhagavatam classes given as HG Kamal Lochan Prabhu, 2 classes: SB 4.8.81 (the only shelter, Gopashtami) and SB 4.28.63 (the mirror: one yet different) (26 Nov)",
+   "v": 1796023842,
+   "whatsNew": "New series: Srimad Bhagavatam Canto 5 and Canto 6 classes given as HG Kamal Lochan Prabhu, 12 classes — Priyavrata to the hellish planets; Yamaraja's teaching, Daksa's prayers, Indra's sin, Citraketu and Damodara (30 Nov)",
    "split": "lib-bps-index.json",
    "short": "BPS"
   },
@@ -201,7 +201,7 @@
    "icon": "🤖",
    "file": "lib-ai.json",
    "root": "ai-root",
-   "whatsNew": "New: Search, logic and planning (A*, minimax, timetables, planners) and AI for families: children and parents; news refreshed: Riemann hypothesis proved with Claude and checked in Lean, GPT-6 designing proteins, DeepMind AI reading mass spectra (28 Nov)",
+   "whatsNew": "New: Testing AI — benchmarks and evals (MMLU, SWE-bench, Chatbot Arena, contamination, testing your own app) and AI, energy and the environment (electricity, water, Kenya's green grid, AI for climate); news checked 1 Dec: nothing new to add",
    "about": {
     "by": "Manas, for anyone learning AI — beginners and students",
     "from": "Wikipedia, research papers (Europe PMC), free courses; YouTube videos from universities and well-known teachers",
@@ -209,8 +209,8 @@
     "date": "14 Oct 2026"
    },
    "parts": 9,
-   "v": 1795843563,
-   "meta": "73 maps · 4,691 ideas · 1.1 MB · 9 subjects",
+   "v": 1796102511,
+   "meta": "75 maps · 4,862 ideas · 1.2 MB · 9 subjects",
    "split": "lib-ai-index.json",
    "short": "AI"
   },
