@@ -33025,7 +33025,12 @@
         }
        ],
        "note": "Aminoglycosides, macrolides, tetracyclines, quinolones, sulfonamides, metronidazole and chloramphenicol.",
-       "expanded": false
+       "expanded": false,
+       "manas": {
+        "map": "med-hcp300-other-antibacterial-classes",
+        "part": "y3",
+        "library": "mbchb"
+       }
       },
       {
        "id": "med-medhcp300-2",
@@ -42660,7 +42665,12 @@
         }
        ],
        "note": "Fine-needle aspiration, fluid and exfoliative cytology, and the methods used for cervical cancer screening in Kenya.",
-       "expanded": false
+       "expanded": false,
+       "manas": {
+        "map": "med-hhp300-cytopathology-cervical-screening",
+        "part": "y3",
+        "library": "mbchb"
+       }
       },
       {
        "id": "med-medhhp300-2",
@@ -46127,7 +46137,12 @@
         }
        ],
        "note": "Aplastic anaemia, inherited and acquired marrow failure, and marrow infiltration.",
-       "expanded": false
+       "expanded": false,
+       "manas": {
+        "map": "med-hhp301-bone-marrow-failure",
+        "part": "y3",
+        "library": "mbchb"
+       }
       },
       {
        "id": "med-medhhp301-2",
@@ -71262,7 +71277,12 @@
         }
        ],
        "note": "How light is focused and converted into neural signals, and the pathway to the visual cortex.",
-       "expanded": false
+       "expanded": false,
+       "manas": {
+        "map": "med-hsu403-physiology-vision-optics",
+        "part": "y4",
+        "library": "mbchb"
+       }
       },
       {
        "id": "med-medhsu403-2",
@@ -74057,7 +74077,12 @@
         }
        ],
        "note": "Physiology of hearing and tuning fork, audiometric and newborn tests.",
-       "expanded": false
+       "expanded": false,
+       "manas": {
+        "map": "med-hsu404-hearing-assessment",
+        "part": "y4",
+        "library": "mbchb"
+       }
       },
       {
        "id": "med-medhsu404-2",
@@ -92342,7 +92367,12 @@
         }
        ],
        "note": "The four principles approach and related duties used to analyse ethical problems in clinical practice.",
-       "expanded": false
+       "expanded": false,
+       "manas": {
+        "map": "med-medicine-as-a-profession-biomedical-ethics",
+        "part": "y4",
+        "library": "mbchb"
+       }
       },
       {
        "id": "med-medmedicineasaprofession-2",
@@ -136978,6 +137008,4076 @@
        "topic": "📖 Shock overview (OpenStax)",
        "note": "Free nursing text on shock.",
        "hyperLink": "https://openstax.org/books/medical-surgical-nursing/pages/23-1-shock-overview",
+       "children": []
+      }
+     ]
+    }
+   },
+   "part": "y4"
+  },
+  {
+   "id": "med-hcp300-other-antibacterial-classes",
+   "title": "HCP 300 · In depth: Other antibacterial classes",
+   "look": "forest",
+   "layout": "side",
+   "lines": "curved",
+   "created": 1796189257782,
+   "updated": 1796189257782,
+   "library": "mbchb",
+   "deepOf": "med-hcp300",
+   "data": {
+    "direction": 2,
+    "nodeData": {
+     "id": "mdhcp300oa-root",
+     "topic": "Other antibacterial classes in depth",
+     "note": "Non-beta-lactam antibiotics by target: mechanism, spectrum, uses, harms, interactions and pregnancy cautions. Study aid, reviewed by AI; doctor review in progress — confirm with your lecturer and current guidelines.",
+     "children": [
+      {
+       "id": "mdhcp300oa-classify-by-target",
+       "topic": "Classify by target",
+       "note": "Where each class acts.",
+       "children": [
+        {
+         "id": "mdhcp300oa-30s-ribosome",
+         "topic": "30S ribosome",
+         "note": "Aminoglycosides cause mRNA misreading; tetracyclines block aminoacyl-tRNA from binding.",
+         "manas": {
+          "q": "Which two classes act on the 30S ribosomal subunit?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-50s-ribosome",
+         "topic": "50S ribosome",
+         "note": "Macrolides, clindamycin, chloramphenicol and linezolid all act on the 50S subunit, at different steps.",
+         "manas": {
+          "q": "Name four antibiotic classes that act on the 50S subunit."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-dna",
+         "topic": "DNA",
+         "note": "Fluoroquinolones inhibit DNA gyrase and topoisomerase IV; metronidazole and nitrofurantoin form DNA-damaging products.",
+         "manas": {
+          "q": "Which antibiotics act by damaging or blocking bacterial DNA?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-folate-pathway",
+         "topic": "Folate pathway",
+         "note": "Sulfonamides block dihydropteroate synthase; trimethoprim blocks dihydrofolate reductase — sequential blockade.",
+         "manas": {
+          "q": "Which two enzymes are blocked by co-trimoxazole's components?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-rna-polymerase",
+         "topic": "RNA polymerase",
+         "note": "Rifamycins bind the beta subunit of bacterial DNA-dependent RNA polymerase (rpoB gene).",
+         "manas": {
+          "q": "Which gene is mutated in rifampicin resistance?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-aminoglycosides",
+       "topic": "Aminoglycosides",
+       "note": "Gentamicin, amikacin, streptomycin.",
+       "children": [
+        {
+         "id": "mdhcp300oa-oxygen-dependent-uptake",
+         "topic": "Oxygen-dependent uptake",
+         "note": "Entry needs aerobic transport, so they have no activity against anaerobes.",
+         "manas": {
+          "q": "Why do aminoglycosides not work against anaerobes?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-spectrum-and-uses",
+         "topic": "Spectrum and uses",
+         "note": "Aerobic Gram-negatives; with a beta-lactam in sepsis and neonatal sepsis; amikacin (sometimes streptomycin) in drug-resistant TB regimens.",
+         "manas": {
+          "q": "Name a common use of gentamicin in sepsis."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-concentration-dependent-kill",
+         "topic": "Concentration-dependent killing",
+         "note": "Peak to MIC drives killing and there is a post-antibiotic effect, so once-daily dosing is widely used.",
+         "manas": {
+          "q": "Why is once-daily aminoglycoside dosing possible?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-neuromuscular-blockade",
+         "topic": "Neuromuscular blockade",
+         "note": "Can worsen myasthenia gravis and prolong neuromuscular blockers.",
+         "manas": {
+          "q": "Which neuromuscular disease is a caution for aminoglycosides?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-interactions",
+         "topic": "Interactions",
+         "note": "Loop diuretics add ototoxicity; vancomycin, NSAIDs and other nephrotoxins add kidney harm.",
+         "manas": {
+          "q": "Which diuretic class increases aminoglycoside ototoxicity?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-pregnancy",
+         "topic": "Pregnancy",
+         "note": "They cross the placenta and can cause fetal eighth-nerve damage; avoid unless essential.",
+         "manas": {
+          "q": "What fetal harm can aminoglycosides cause?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-macrolides",
+       "topic": "Macrolides",
+       "note": "Erythromycin, clarithromycin, azithromycin.",
+       "children": [
+        {
+         "id": "mdhcp300oa-mechanism",
+         "topic": "Mechanism",
+         "note": "Bind the 50S exit tunnel and block translocation; mostly bacteriostatic.",
+         "manas": {
+          "q": "How do macrolides stop protein synthesis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-spectrum",
+         "topic": "Spectrum",
+         "note": "Gram-positives, atypicals (Mycoplasma, Chlamydia, Legionella); clarithromycin is used in H. pylori regimens.",
+         "manas": {
+          "q": "Which macrolide is used in H. pylori triple therapy?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-gi-upset-and-qt",
+         "topic": "GI upset and QT",
+         "note": "Erythromycin stimulates motilin receptors, causing cramps; macrolides can prolong the QT interval.",
+         "manas": {
+          "q": "Why does erythromycin cause GI cramps?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-cyp3a4-inhibition",
+         "topic": "CYP3A4 inhibition",
+         "note": "Clarithromycin and erythromycin raise levels of simvastatin (myopathy), warfarin and others; azithromycin far less.",
+         "manas": {
+          "q": "Which macrolide has the fewest CYP3A4 interactions?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-infant-pyloric-stenosis",
+         "topic": "Infant pyloric stenosis",
+         "note": "Erythromycin in early infancy is linked to infantile hypertrophic pyloric stenosis.",
+         "manas": {
+          "q": "Which serious effect is linked to erythromycin in young infants?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-tetracyclines",
+       "topic": "Tetracyclines",
+       "note": "Doxycycline, tetracycline, minocycline.",
+       "children": [
+        {
+         "id": "mdhcp300oa-mechanism-2",
+         "topic": "Mechanism",
+         "note": "Bind 30S and stop aminoacyl-tRNA attaching; bacteriostatic and broad, including intracellular organisms.",
+         "manas": {
+          "q": "How do tetracyclines block protein synthesis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-why-avoid-in-children",
+         "topic": "Why avoid in children",
+         "note": "They bind calcium in growing teeth and bone, causing staining and enamel defects; short doxycycline courses are now considered acceptable at any age.",
+         "manas": {
+          "q": "Why do tetracyclines stain children's teeth?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-chelation",
+         "topic": "Chelation",
+         "note": "Antacids, iron, calcium, zinc and milk bind them and cut absorption; separate doses.",
+         "manas": {
+          "q": "Which products reduce tetracycline absorption?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-oesophageal-ulcers",
+         "topic": "Oesophageal ulcers",
+         "note": "Take with plenty of water, sitting upright, not just before lying down.",
+         "manas": {
+          "q": "How should doxycycline be taken to avoid oesophageal injury?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-fluoroquinolones",
+       "topic": "Fluoroquinolones",
+       "note": "Ciprofloxacin, levofloxacin, moxifloxacin.",
+       "children": [
+        {
+         "id": "mdhcp300oa-mechanism-3",
+         "topic": "Mechanism",
+         "note": "Inhibit DNA gyrase (main target in Gram-negatives) and topoisomerase IV (Gram-positives); bactericidal.",
+         "manas": {
+          "q": "Which enzyme is the main fluoroquinolone target in Gram-negatives?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-spectrum-differences",
+         "topic": "Spectrum differences",
+         "note": "Ciprofloxacin: Gram-negatives incl. Pseudomonas; levofloxacin and moxifloxacin add pneumococcus and atypicals.",
+         "manas": {
+          "q": "Which fluoroquinolone covers Pseudomonas best?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-key-uses",
+         "topic": "Key uses",
+         "note": "Complicated UTI and prostatitis, some enteric infections, and drug-resistant TB regimens (levofloxacin, moxifloxacin).",
+         "manas": {
+          "q": "Which fluoroquinolones are used in drug-resistant TB?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-further-adverse-effects",
+         "topic": "Serious adverse effects",
+         "note": "Tendinopathy and rupture, QT prolongation, C. difficile, aortic aneurysm, dysglycaemia, peripheral neuropathy and CNS effects.",
+         "manas": {
+          "q": "Name four serious fluoroquinolone adverse effects."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-interactions-2",
+         "topic": "Interactions",
+         "note": "Chelated by antacids, iron and calcium; ciprofloxacin raises theophylline levels; tendon risk higher with steroids.",
+         "manas": {
+          "q": "Which drug's levels does ciprofloxacin raise?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-co-trimoxazole",
+       "topic": "Co-trimoxazole",
+       "note": "Sulfamethoxazole plus trimethoprim.",
+       "children": [
+        {
+         "id": "mdhcp300oa-key-treatment-uses",
+         "topic": "Key treatment uses",
+         "note": "Pneumocystis pneumonia, toxoplasmosis, Nocardia and some UTIs (local resistance is often high).",
+         "manas": {
+          "q": "Name the drug of choice for Pneumocystis pneumonia."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-hyperkalaemia",
+         "topic": "Hyperkalaemia",
+         "note": "Trimethoprim blocks the epithelial sodium channel (ENaC) in the collecting duct, like amiloride, raising potassium.",
+         "manas": {
+          "q": "Why can trimethoprim cause hyperkalaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-creatinine-rise",
+         "topic": "Creatinine rise",
+         "note": "Trimethoprim blocks tubular creatinine secretion, so creatinine rises without true fall in GFR.",
+         "manas": {
+          "q": "Why does creatinine rise on trimethoprim?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-severe-skin-reactions",
+         "topic": "Severe skin reactions",
+         "note": "Sulfonamides are a leading cause of SJS/TEN; stop at the first sign of rash with mucosal involvement.",
+         "manas": {
+          "q": "Which antibiotic class is a classic cause of SJS/TEN?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-blood-effects",
+         "topic": "Blood effects",
+         "note": "Haemolysis in G6PD deficiency; marrow suppression, especially with folate deficiency.",
+         "manas": {
+          "q": "Which enzyme deficiency raises haemolysis risk with sulfonamides?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-dangerous-interactions",
+         "topic": "Dangerous interactions",
+         "note": "Methotrexate (marrow toxicity), warfarin (raised INR), ACE inhibitors or spironolactone (hyperkalaemia).",
+         "manas": {
+          "q": "Why is co-trimoxazole with methotrexate dangerous?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-pregnancy-and-neonates",
+         "topic": "Pregnancy and neonates",
+         "note": "Trimethoprim is a folate antagonist (first-trimester caution); sulfonamides displace bilirubin, risking kernicterus.",
+         "manas": {
+          "q": "Why are sulfonamides avoided in neonates?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-nitrofurantoin",
+       "topic": "Nitrofurantoin",
+       "note": "Urinary antiseptic.",
+       "children": [
+        {
+         "id": "mdhcp300oa-mechanism-4",
+         "topic": "Mechanism",
+         "note": "Reduced inside bacteria to reactive products that damage DNA, ribosomes and other targets, so resistance is slow to emerge.",
+         "manas": {
+          "q": "Why is resistance to nitrofurantoin uncommon?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-lower-uti-only",
+         "topic": "Lower UTI only",
+         "note": "Reaches high urine but low blood and tissue levels, so it is unsuitable for pyelonephritis or sepsis.",
+         "manas": {
+          "q": "Why is nitrofurantoin not used for pyelonephritis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-renal-impairment",
+         "topic": "Renal impairment",
+         "note": "Less effective and more toxic when kidney function is poor; follow local eGFR limits.",
+         "manas": {
+          "q": "Why is nitrofurantoin avoided in poor kidney function?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-adverse-effects",
+         "topic": "Adverse effects",
+         "note": "Lung reactions (acute or chronic fibrosis), hepatitis and neuropathy, mainly with long use; harmless brown urine.",
+         "manas": {
+          "q": "Name a lung reaction to long-term nitrofurantoin."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-pregnancy-at-term",
+         "topic": "Pregnancy at term",
+         "note": "Avoided near delivery because of neonatal haemolysis; also avoid in G6PD deficiency.",
+         "manas": {
+          "q": "When in pregnancy is nitrofurantoin avoided, and why?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-metronidazole",
+       "topic": "Metronidazole",
+       "note": "Nitroimidazole.",
+       "children": [
+        {
+         "id": "mdhcp300oa-mechanism-5",
+         "topic": "Mechanism",
+         "note": "A prodrug activated only in anaerobes and some protozoa, forming radicals that break DNA.",
+         "manas": {
+          "q": "Why is metronidazole selective for anaerobes?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-adverse-effects-2",
+         "topic": "Adverse effects",
+         "note": "Metallic taste, nausea; peripheral neuropathy with prolonged courses.",
+         "manas": {
+          "q": "Which neurological harm follows long metronidazole courses?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-warfarin-interaction",
+         "topic": "Warfarin interaction",
+         "note": "Inhibits warfarin metabolism and raises INR; monitor closely.",
+         "manas": {
+          "q": "What happens to INR when metronidazole is added to warfarin?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-clindamycin",
+       "topic": "Clindamycin",
+       "note": "Lincosamide.",
+       "children": [
+        {
+         "id": "mdhcp300oa-mechanism-and-spectrum",
+         "topic": "Mechanism and spectrum",
+         "note": "Binds 50S; covers Gram-positive cocci (including many MRSA) and anaerobes, but not aerobic Gram-negatives.",
+         "manas": {
+          "q": "Which major group does clindamycin not cover?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-toxin-suppression",
+         "topic": "Toxin suppression",
+         "note": "Added to beta-lactams in necrotising fasciitis and toxic shock to switch off toxin production.",
+         "manas": {
+          "q": "Why add clindamycin in necrotising fasciitis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-c-difficile-risk",
+         "topic": "C. difficile risk",
+         "note": "One of the antibiotics most strongly linked to C. difficile colitis.",
+         "manas": {
+          "q": "Which lincosamide is strongly linked to C. difficile?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-chloramphenicol",
+       "topic": "Chloramphenicol",
+       "note": "Broad and penetrating, but toxic: dose-related marrow suppression and rare, often irreversible aplastic anaemia.",
+       "children": [
+        {
+         "id": "mdhcp300oa-mechanism-and-reach",
+         "topic": "Mechanism and reach",
+         "note": "Inhibits 50S peptidyl transferase; reaches CSF well; topical use for eye infections.",
+         "manas": {
+          "q": "Which 50S enzyme does chloramphenicol inhibit?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-why-grey-baby",
+         "topic": "Why grey baby",
+         "note": "Neonates cannot glucuronidate the drug well, so it accumulates and causes circulatory collapse.",
+         "manas": {
+          "q": "What liver process is immature in grey baby syndrome?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-linezolid",
+       "topic": "Linezolid",
+       "note": "Oxazolidinone.",
+       "children": [
+        {
+         "id": "mdhcp300oa-mechanism-6",
+         "topic": "Mechanism",
+         "note": "Binds 23S rRNA on 50S and blocks formation of the 70S initiation complex.",
+         "manas": {
+          "q": "At which step does linezolid block protein synthesis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-uses",
+         "topic": "Uses",
+         "note": "MRSA and VRE infections, and drug-resistant TB regimens; well absorbed orally.",
+         "manas": {
+          "q": "Name two resistant organisms treated with linezolid."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-myelosuppression",
+         "topic": "Myelosuppression",
+         "note": "Thrombocytopenia and anaemia, especially after about two weeks; check blood counts weekly.",
+         "manas": {
+          "q": "Which blood effect is common with prolonged linezolid?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-serotonin-syndrome",
+         "topic": "Serotonin syndrome",
+         "note": "Weak MAO inhibitor: risk with SSRIs and other serotonergic drugs; also optic and peripheral neuropathy.",
+         "manas": {
+          "q": "Which antidepressant class interacts dangerously with linezolid?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-rifamycins",
+       "topic": "Rifamycins",
+       "note": "Rifampicin, rifabutin.",
+       "children": [
+        {
+         "id": "mdhcp300oa-uses-2",
+         "topic": "Uses",
+         "note": "TB and leprosy, meningococcal contact prophylaxis, and combined with others for staphylococcal device infection.",
+         "manas": {
+          "q": "Name three uses of rifampicin."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-never-alone",
+         "topic": "Never alone",
+         "note": "Resistance emerges quickly when used as a single agent for active infection.",
+         "manas": {
+          "q": "Why is rifampicin not used alone to treat infection?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-orange-secretions",
+         "topic": "Orange secretions",
+         "note": "Turns urine, tears and sweat orange-red and can stain soft contact lenses.",
+         "manas": {
+          "q": "Which harmless effect should patients on rifampicin be warned of?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-potent-enzyme-inducer",
+         "topic": "Potent enzyme inducer",
+         "note": "Induces CYP3A4 and other enzymes, lowering levels of hormonal contraceptives, warfarin, many antiretrovirals and steroids.",
+         "manas": {
+          "q": "Why does rifampicin reduce hormonal contraceptive efficacy?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-exam-pearls",
+       "topic": "Exam pearls",
+       "note": "Quick wins.",
+       "children": [
+        {
+         "id": "mdhcp300oa-inhibitor-versus-inducer",
+         "topic": "Inhibitor versus inducer",
+         "note": "Clarithromycin, erythromycin, ciprofloxacin and metronidazole inhibit metabolism; rifampicin induces it.",
+         "manas": {
+          "q": "Which antibacterial is a classic enzyme inducer?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-anaerobe-cover",
+         "topic": "Anaerobe cover",
+         "note": "Metronidazole and clindamycin cover anaerobes; aminoglycosides never do.",
+         "manas": {
+          "q": "Name two non-beta-lactam drugs with anaerobic cover."
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-around-the-world",
+       "topic": "🌍 Around the world",
+       "note": "WHO first; Kenya in general terms.",
+       "children": [
+        {
+         "id": "mdhcp300oa-who-access-examples",
+         "topic": "WHO Access examples",
+         "note": "Gentamicin, amikacin, doxycycline, metronidazole, nitrofurantoin, co-trimoxazole, clindamycin and chloramphenicol.",
+         "manas": {
+          "q": "Name four non-beta-lactam antibiotics in the WHO Access group."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-who-watch-examples",
+         "topic": "WHO Watch examples",
+         "note": "Macrolides (azithromycin, clarithromycin) and fluoroquinolones (ciprofloxacin, levofloxacin, moxifloxacin).",
+         "manas": {
+          "q": "Which two classes here are in the WHO Watch group?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-who-reserve-examples",
+         "topic": "WHO Reserve examples",
+         "note": "Linezolid, tigecycline and colistin are held for multidrug-resistant infections.",
+         "manas": {
+          "q": "Name a WHO Reserve antibiotic from this map."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-kenya-tb-and-hiv-use",
+         "topic": "Kenya: TB and HIV use",
+         "note": "Kenyan national guidelines use rifampicin in first-line TB treatment and co-trimoxazole preventive therapy in HIV.",
+         "manas": {
+          "q": "Which national programmes in Kenya rely on rifampicin and co-trimoxazole?"
+         },
+         "hyperLink": "https://chskenya.org/wp-content/uploads/2022/04/INTEGRATED-GUIDELINE-FOR-TUBERCULOSIS-LEPROSY-AND-LUNG-DISEASE-2021.pdf",
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-us-and-eu-fluoroquinolones",
+         "topic": "US and EU fluoroquinolones",
+         "note": "FDA (2016) and EMA (2018) restricted fluoroquinolones for mild infections because of disabling, possibly long-lasting tendon, muscle, joint and nerve effects.",
+         "manas": {
+          "q": "Why did the FDA and EMA restrict fluoroquinolone use?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-latest-research",
+       "topic": "🆕 Latest research",
+       "note": "Papers read 2026-12-02.",
+       "manas": {
+        "checked": "2026-12-02"
+       },
+       "children": [
+        {
+         "id": "mdhcp300oa-doxycycline-post-exposure-pr",
+         "topic": "Doxycycline post-exposure prophylaxis",
+         "note": "CDC 2024: in 3 RCTs, doxycycline 200 mg within 72 h after sex cut syphilis and chlamydia by >70%, gonorrhoea ~50%; advised for MSM and transgender women with a recent bacterial STI.",
+         "manas": {
+          "q": "By how much did doxy-PEP reduce syphilis and chlamydia in trials?",
+          "ref": "MMWR Recomm Rep 2024"
+         },
+         "hyperLink": "https://doi.org/10.15585/mmwr.rr7302a1",
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-nitrofurantoin-review",
+         "topic": "Nitrofurantoin review",
+         "note": "Narrative review: still active against most drug-resistant urinary pathogens; long-term harms, mainly in older people, call for care in chronic UTI.",
+         "manas": {
+          "q": "Why is nitrofurantoin still useful against resistant UTI?",
+          "ref": "Front Cell Infect Microbiol 2023"
+         },
+         "hyperLink": "https://doi.org/10.3389/fcimb.2023.1148603",
+         "children": []
+        },
+        {
+         "id": "mdhcp300oa-fluoroquinolone-resistance-r",
+         "topic": "Fluoroquinolone resistance review",
+         "note": "Review: target mutations in gyrase or topoisomerase IV are the main route to high-level resistance; porin loss and efflux add to it.",
+         "manas": {
+          "q": "What is the commonest mechanism of high-level fluoroquinolone resistance?",
+          "ref": "JAC Antimicrob Resist 2024"
+         },
+         "hyperLink": "https://doi.org/10.1093/jacamr/dlae127",
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhcp300oa-antibiotics-chapter-openstax",
+       "topic": "📖 Antibiotics chapter (OpenStax)",
+       "hyperLink": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+       "children": []
+      }
+     ]
+    }
+   },
+   "part": "y3"
+  },
+  {
+   "id": "med-hhp300-cytopathology-cervical-screening",
+   "title": "HHP 300 · In depth: Cytopathology and cervical screening",
+   "look": "forest",
+   "layout": "side",
+   "lines": "curved",
+   "created": 1796189257825,
+   "updated": 1796189257825,
+   "library": "mbchb",
+   "deepOf": "med-hhp300",
+   "data": {
+    "direction": 2,
+    "nodeData": {
+     "id": "mdhhp300ccs-cytopathology-and-cervical-s",
+     "topic": "Cytopathology and cervical screening in depth",
+     "note": "Cytology, Pap stain, HPV, Bethesda, screening tests and screen-and-treat. Study aid, reviewed by AI; doctor review in progress — confirm with your lecturer and current guidelines.",
+     "children": [
+      {
+       "id": "mdhhp300ccs-definition-and-scope",
+       "topic": "Definition and scope",
+       "note": "What cytopathology is and how samples are obtained.",
+       "children": [
+        {
+         "id": "mdhhp300ccs-cytopathology",
+         "topic": "Cytopathology",
+         "note": "Diagnosis made from individual cells and small clusters rather than intact tissue; used for screening and for diagnosing lumps and fluids.",
+         "manas": {
+          "q": "What is cytopathology?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-exfoliative-cytology",
+         "topic": "Exfoliative cytology",
+         "note": "Cells shed or scraped from a surface: cervix, sputum, urine, bronchial washings and body cavity fluids.",
+         "manas": {
+          "q": "Give examples of exfoliative cytology samples."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-aspiration-cytology-fna",
+         "topic": "Aspiration cytology (FNA)",
+         "note": "Cells drawn from inside a mass through a fine needle, sometimes guided by ultrasound or CT for deep lesions.",
+         "manas": {
+          "q": "How does FNA differ from exfoliative cytology?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-strengths-and-trade-offs",
+         "topic": "Strengths and trade-offs",
+         "note": "Cheap, quick, minimally invasive and repeatable; but no architecture, so invasion usually cannot be judged.",
+         "manas": {
+          "q": "Why can cytology usually not prove invasion?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp300ccs-fixation-and-staining",
+       "topic": "Fixation and staining",
+       "note": "How cytology slides are prepared.",
+       "children": [
+        {
+         "id": "mdhhp300ccs-wet-fixed-vs-air-dried",
+         "topic": "Wet-fixed vs air-dried",
+         "note": "Wet-fixed smears suit the Pap stain; air-dried smears suit Romanowsky stains (Giemsa, Diff-Quik), often used for FNA.",
+         "manas": {
+          "q": "Which stain type suits air-dried FNA smears?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-pap-stain-components",
+         "topic": "Pap stain components",
+         "note": "Haematoxylin stains nuclei; OG-6 (orange G) stains keratin; EA (eosin, light green) stains cytoplasm.",
+         "manas": {
+          "q": "What are the main dyes in the Papanicolaou stain?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-reading-squamous-cells",
+         "topic": "Reading squamous cells",
+         "note": "Mature superficial cells stain pink-orange; intermediate and parabasal cells stain blue-green.",
+         "manas": {
+          "q": "What colour do superficial squamous cells take on Pap stain?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-cell-block",
+         "topic": "Cell block",
+         "note": "Leftover fluid or aspirate is spun and set in paraffin, so special stains and immunohistochemistry can be done.",
+         "manas": {
+          "q": "Why prepare a cell block from cytology material?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp300ccs-cell-features-of-malignancy",
+       "topic": "Cell features of malignancy",
+       "note": "Mostly nuclear clues.",
+       "children": [
+        {
+         "id": "mdhhp300ccs-high-n-c-ratio",
+         "topic": "High N:C ratio",
+         "note": "The nucleus takes up a larger share of the cell than normal.",
+         "manas": {
+          "q": "What happens to the nuclear-to-cytoplasmic ratio in malignancy?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-nuclear-changes",
+         "topic": "Nuclear changes",
+         "note": "Hyperchromasia, coarse clumped chromatin, irregular nuclear outlines and prominent or multiple nucleoli.",
+         "manas": {
+          "q": "List nuclear features of malignant cells."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-pleomorphism-and-mitoses",
+         "topic": "Pleomorphism and mitoses",
+         "note": "Cells vary in size and shape; abnormal (atypical) mitotic figures may be seen.",
+         "manas": {
+          "q": "What is pleomorphism?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-loss-of-cohesion",
+         "topic": "Loss of cohesion",
+         "note": "Malignant cells often fall apart into single cells or crowded, disordered groups.",
+         "manas": {
+          "q": "Why are malignant cells often seen singly on smears?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-koilocytes",
+         "topic": "Koilocytes",
+         "note": "HPV effect: enlarged, dark, wrinkled nucleus with a clear perinuclear halo; a feature of LSIL.",
+         "manas": {
+          "q": "What is a koilocyte and what causes it?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp300ccs-transformation-zone-and-hpv",
+       "topic": "Transformation zone and HPV",
+       "note": "Where and why cervical cancer starts.",
+       "children": [
+        {
+         "id": "mdhhp300ccs-squamocolumnar-junction",
+         "topic": "Squamocolumnar junction",
+         "note": "Meeting point of ectocervical squamous and endocervical columnar epithelium; its position shifts with age and hormones.",
+         "manas": {
+          "q": "What is the squamocolumnar junction?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-transformation-zone",
+         "topic": "Transformation zone",
+         "note": "Area of columnar epithelium replaced by squamous metaplasia, between original and current junction; immature metaplastic cells are HPV-vulnerable.",
+         "manas": {
+          "q": "Why is the transformation zone vulnerable to HPV?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-zone-moves-with-age",
+         "topic": "Zone moves with age",
+         "note": "After menopause the junction often recedes into the canal and cannot be seen, limiting visual tests and sampling.",
+         "manas": {
+          "q": "Why is VIA less reliable after menopause?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-high-risk-hpv-types",
+         "topic": "High-risk HPV types",
+         "note": "HPV 16 and 18 cause most cervical cancers; HPV 6 and 11 are low risk and cause genital warts.",
+         "manas": {
+          "q": "Which HPV types cause most cervical cancers?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-e6-and-e7-oncoproteins",
+         "topic": "E6 and E7 oncoproteins",
+         "note": "E6 promotes p53 breakdown; E7 inactivates Rb, releasing cell-cycle control; integration of viral DNA favours progression.",
+         "manas": {
+          "q": "How do HPV E6 and E7 cause cancer?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-persistence-is-key",
+         "topic": "Persistence is key",
+         "note": "Most infections clear within about two years; only persistent high-risk infection leads to precancer.",
+         "manas": {
+          "q": "Which HPV infections lead to precancer?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-p16-marker",
+         "topic": "p16 marker",
+         "note": "Rb inactivation by E7 causes strong diffuse p16 staining, used on biopsies to support high-grade HPV lesions.",
+         "manas": {
+          "q": "Why is p16 overexpressed in HPV-driven lesions?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp300ccs-bethesda-reporting",
+       "topic": "Bethesda reporting",
+       "note": "Standard language for cervical cytology results.",
+       "children": [
+        {
+         "id": "mdhhp300ccs-specimen-adequacy",
+         "topic": "Specimen adequacy",
+         "note": "Each report first states if the sample is satisfactory; it notes whether transformation zone cells are present.",
+         "manas": {
+          "q": "What does the adequacy section of a Bethesda report state?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-nilm",
+         "topic": "NILM",
+         "note": "Negative for intraepithelial lesion or malignancy; may still report organisms (Trichomonas, Candida), reactive or atrophic changes.",
+         "manas": {
+          "q": "What does NILM mean?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-asc-us",
+         "topic": "ASC-US",
+         "note": "Atypical squamous cells of undetermined significance: changes suggest but fall short of LSIL; commonly triaged with an HPV test.",
+         "manas": {
+          "q": "How is an ASC-US result commonly triaged?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-asc-h",
+         "topic": "ASC-H",
+         "note": "Atypical squamous cells, cannot exclude HSIL; needs colposcopy.",
+         "manas": {
+          "q": "What does ASC-H mean and what follows?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-lsil",
+         "topic": "LSIL",
+         "note": "Low-grade lesion: HPV effect or mild dysplasia (CIN 1); usually transient.",
+         "manas": {
+          "q": "Which histology does LSIL correspond to?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-hsil",
+         "topic": "HSIL",
+         "note": "High-grade lesion: moderate to severe dysplasia (CIN 2–3); refer for colposcopy and treatment.",
+         "manas": {
+          "q": "What is the next step after an HSIL smear?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-squamous-cell-carcinoma",
+         "topic": "Squamous cell carcinoma",
+         "note": "Malignant squamous cells, often with keratinised orange cells and a dirty necrotic (tumour diathesis) background.",
+         "manas": {
+          "q": "What is a tumour diathesis on a smear?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-glandular-categories",
+         "topic": "Glandular categories",
+         "note": "AGC (atypical glandular cells), adenocarcinoma in situ and adenocarcinoma; AGC needs colposcopy with endocervical (and often endometrial) sampling.",
+         "manas": {
+          "q": "How is an AGC result investigated?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp300ccs-cin-the-histology-link",
+       "topic": "CIN: the histology link",
+       "note": "Cytology predicts; biopsy confirms.",
+       "children": [
+        {
+         "id": "mdhhp300ccs-cin-1",
+         "topic": "CIN 1",
+         "note": "Dysplasia in the lower third of the epithelium; most regress without treatment.",
+         "manas": {
+          "q": "How much epithelium is involved in CIN 1?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-cin-2",
+         "topic": "CIN 2",
+         "note": "Dysplasia in the lower two-thirds.",
+         "manas": {
+          "q": "How much epithelium is involved in CIN 2?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-cin-3",
+         "topic": "CIN 3",
+         "note": "Dysplasia beyond two-thirds up to full thickness (includes carcinoma in situ); the main true precursor of cancer.",
+         "manas": {
+          "q": "What does CIN 3 include?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-invasion",
+         "topic": "Invasion",
+         "note": "Cancer begins when abnormal cells breach the basement membrane; only histology can show this.",
+         "manas": {
+          "q": "What marks the step from CIN 3 to invasive cancer?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-two-tier-histology",
+         "topic": "Two-tier histology",
+         "note": "Many labs now report histology as LSIL (CIN 1) or HSIL (CIN 2–3), matching cytology language.",
+         "manas": {
+          "q": "How do two-tier histology terms map onto CIN grades?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp300ccs-screening-tests",
+       "topic": "Screening tests",
+       "note": "Cytology, HPV testing and visual inspection.",
+       "children": [
+        {
+         "id": "mdhhp300ccs-conventional-pap-smear",
+         "topic": "Conventional Pap smear",
+         "note": "Cells smeared straight onto a slide and fixed; cheap, but blood, mucus and drying can obscure cells.",
+         "manas": {
+          "q": "What are drawbacks of the conventional Pap smear?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-liquid-based-cytology",
+         "topic": "Liquid-based cytology",
+         "note": "Brush rinsed into preservative; lab makes a thin clean layer, fewer unsatisfactory samples, and HPV testing from same vial; costs more.",
+         "manas": {
+          "q": "Name two advantages of liquid-based cytology."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-hpv-dna-testing",
+         "topic": "HPV DNA testing",
+         "note": "Detects high-risk HPV; more sensitive than cytology, so a negative test allows a longer interval; less specific in young women, whose infections are common and transient.",
+         "manas": {
+          "q": "Why is HPV testing not used alone in very young women?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-self-sampling",
+         "topic": "Self-sampling",
+         "note": "Women can collect their own vaginal sample for HPV testing, reaching those who avoid speculum exams.",
+         "manas": {
+          "q": "Which screening test can use a self-collected sample?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-triage-of-hpv-positives",
+         "topic": "Triage of HPV-positives",
+         "note": "HPV-positive women are sorted by genotyping (16/18), cytology or VIA before treatment or colposcopy.",
+         "manas": {
+          "q": "How are HPV-positive women triaged?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-via",
+         "topic": "VIA",
+         "note": "Dilute acetic acid applied, cervix viewed after about a minute; well-defined dense acetowhite areas touching the squamocolumnar junction are positive.",
+         "manas": {
+          "q": "What is a positive VIA result?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-vili",
+         "topic": "VILI",
+         "note": "Lugol iodine stains normal glycogen-rich squamous epithelium mahogany brown; abnormal areas stay mustard yellow.",
+         "manas": {
+          "q": "What colour are abnormal areas on VILI?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-colposcopy",
+         "topic": "Colposcopy",
+         "note": "Magnified view of the cervix with acetic acid and iodine to target biopsies.",
+         "manas": {
+          "q": "What is the role of colposcopy?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp300ccs-screen-and-treat",
+       "topic": "Screen-and-treat",
+       "note": "Treating precancer, often in one visit.",
+       "children": [
+        {
+         "id": "mdhhp300ccs-single-visit-approach",
+         "topic": "Single-visit approach",
+         "note": "Screen, decide and treat the same day, so women are not lost to follow-up.",
+         "manas": {
+          "q": "What is the main advantage of screen-and-treat?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-ablation-eligibility",
+         "topic": "Ablation eligibility",
+         "note": "Lesion and junction fully visible, lesion not too large, and no suspicion of cancer; otherwise excise.",
+         "manas": {
+          "q": "When is ablation not suitable?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-thermal-ablation",
+         "topic": "Thermal ablation",
+         "note": "A heated probe destroys the transformation zone; portable and quick, no gas supply needed.",
+         "manas": {
+          "q": "Why is thermal ablation easier to deliver than cryotherapy?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-cryotherapy",
+         "topic": "Cryotherapy",
+         "note": "A probe cooled by compressed gas freezes the transformation zone; gas supply is a practical barrier.",
+         "manas": {
+          "q": "What practical barrier limits cryotherapy?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-leep-lletz",
+         "topic": "LEEP (LLETZ)",
+         "note": "A wire loop excises the transformation zone under local anaesthesia and gives tissue for histology.",
+         "manas": {
+          "q": "What advantage does LEEP have over ablation?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-excision-harms",
+         "topic": "Excision harms",
+         "note": "Excision can weaken the cervix and raise later preterm birth risk, so minor lesions are watched.",
+         "manas": {
+          "q": "Why is CIN 1 often watched rather than excised?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp300ccs-limitations",
+       "topic": "Limitations",
+       "note": "Why screening is not perfect.",
+       "children": [
+        {
+         "id": "mdhhp300ccs-sampling-error",
+         "topic": "Sampling error",
+         "note": "Abnormal cells may not be collected, especially if the transformation zone is missed.",
+         "manas": {
+          "q": "What is sampling error in cervical cytology?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-interpretation-error",
+         "topic": "Interpretation error",
+         "note": "Abnormal cells are present but missed or misread; quality control and rescreening reduce this.",
+         "manas": {
+          "q": "How do labs reduce interpretation errors?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-single-test-sensitivity",
+         "topic": "Single-test sensitivity",
+         "note": "One cytology test misses some lesions, so programmes rely on repeated rounds.",
+         "manas": {
+          "q": "Why does cytology screening need repeated rounds?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-programme-demands",
+         "topic": "Programme demands",
+         "note": "Cytology needs trained screeners, labs and recall systems; VIA is subjective and less specific.",
+         "manas": {
+          "q": "What are weaknesses of VIA?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp300ccs-exam-pearls",
+       "topic": "Exam pearls",
+       "note": "Quick wins.",
+       "children": [
+        {
+         "id": "mdhhp300ccs-colour-rules",
+         "topic": "Colour rules",
+         "note": "VIA: white is worrying. VILI: yellow is worrying.",
+         "manas": {
+          "q": "What colours mean positive on VIA and VILI?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-cytology-vs-histology-words",
+         "topic": "Cytology vs histology words",
+         "note": "Cytology gives SIL categories; histology gives CIN grades and shows invasion.",
+         "manas": {
+          "q": "Which test gives CIN grades?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-hpv-vaccine-is-primary-preve",
+         "topic": "HPV vaccine is primary prevention",
+         "note": "Screening finds precancer (secondary prevention); vaccinating girls before exposure prevents infection.",
+         "manas": {
+          "q": "Is screening primary or secondary prevention?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp300ccs-around-the-world",
+       "topic": "🌍 Around the world",
+       "note": "How guidance compares; Kenya and WHO first.",
+       "children": [
+        {
+         "id": "mdhhp300ccs-kenya",
+         "topic": "Kenya",
+         "note": "The national programme uses VIA/VILI, HPV DNA testing and Pap smears, with screen-and-treat (ablation or LEEP); check the current MoH screening guideline.",
+         "manas": {
+          "q": "Which cervical screening tests does Kenya use?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-kenya-hpv-vaccination",
+         "topic": "Kenya HPV vaccination",
+         "note": "Kenya added HPV vaccine for girls to its national schedule in 2019.",
+         "manas": {
+          "q": "When did Kenya introduce national HPV vaccination?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-who-2021-guideline",
+         "topic": "WHO 2021 guideline",
+         "note": "HPV DNA test preferred as primary screen over VIA or cytology; from 30 every 5–10 years; women with HIV from 25 every 3–5 years.",
+         "manas": {
+          "q": "What primary screening test did WHO 2021 prefer?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-who-90-70-90-targets",
+         "topic": "WHO 90-70-90 targets",
+         "note": "By 2030: 90% of girls vaccinated by 15; 70% of women screened with a high-performance test by 35 and 45; 90% with disease treated.",
+         "manas": {
+          "q": "What are the WHO 90-70-90 targets?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-usa-uspstf-2018",
+         "topic": "USA: USPSTF 2018",
+         "note": "Ages 21–29 cytology every 3 years; 30–65 cytology every 3, HPV alone every 5, or co-testing every 5 years. An update was drafted in 2024.",
+         "manas": {
+          "q": "What does USPSTF 2018 advise for women aged 30–65?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-uk-nhs-programme",
+         "topic": "UK: NHS programme",
+         "note": "Primary HPV testing with cytology only for HPV-positive samples; women invited from 25 to 64.",
+         "manas": {
+          "q": "How does the UK NHS programme use cytology?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp300ccs-latest-research",
+       "topic": "🆕 Latest research",
+       "note": "Papers read 2026-12-02.",
+       "manas": {
+        "checked": "2026-12-02"
+       },
+       "children": [
+        {
+         "id": "mdhhp300ccs-global-screening-coverage-ga",
+         "topic": "Global screening coverage gap",
+         "note": "202 countries: in 2019 only 36% of women 30–49 had ever been screened; 84% in high-income vs 9–11% in low and lower-middle income. Modelled estimates.",
+         "manas": {
+          "q": "About what share of women aged 30–49 had ever been screened worldwide in 2019?",
+          "ref": "Lancet Glob Health 2022"
+         },
+         "hyperLink": "https://doi.org/10.1016/s2214-109x(22)00241-8",
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-hpv-testing-and-risk-based-c",
+         "topic": "HPV testing and risk-based care",
+         "note": "Review: 13 HPV types cause nearly all cervical cancer; HPV tests ~90% sensitive for precancer; after a negative test, 5-year risk <0.15%. US-focused narrative review.",
+         "manas": {
+          "q": "What is the 5-year precancer risk after a negative HPV test?",
+          "ref": "JAMA 2023"
+         },
+         "hyperLink": "https://doi.org/10.1001/jama.2023.13174",
+         "children": []
+        },
+        {
+         "id": "mdhhp300ccs-self-sampling-raises-partici",
+         "topic": "Self-sampling raises participation",
+         "note": "33 RCTs: offering HPV self-sampling kits raised uptake in under-screened women; mailing to all beat opt-in; outreach effects varied widely.",
+         "manas": {
+          "q": "Which self-sampling strategy beat opt-in for screening uptake?",
+          "ref": "Br J Cancer 2023"
+         },
+         "hyperLink": "https://doi.org/10.1038/s41416-022-02094-w",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "part": "y3"
+  },
+  {
+   "id": "med-hhp301-bone-marrow-failure",
+   "title": "HHP 301 · In depth: Bone marrow failure",
+   "look": "forest",
+   "layout": "side",
+   "lines": "curved",
+   "created": 1796189257836,
+   "updated": 1796189257836,
+   "library": "mbchb",
+   "deepOf": "med-hhp301",
+   "data": {
+    "direction": 2,
+    "nodeData": {
+     "id": "mdhhp301bmf-bone-marrow-failure-in-depth",
+     "topic": "Bone marrow failure in depth",
+     "note": "Aplastic anaemia, inherited failure syndromes and marrow infiltration: causes, tests, severity and treatment. Study aid, reviewed by AI; doctor review in progress — confirm with your lecturer and current guidelines.",
+     "children": [
+      {
+       "id": "mdhhp301bmf-definition-and-types",
+       "topic": "Definition and types",
+       "note": "Too few blood cells because the marrow cannot make them.",
+       "children": [
+        {
+         "id": "mdhhp301bmf-bone-marrow-failure",
+         "topic": "Bone marrow failure",
+         "note": "Reduced production of one or more blood cell lines by the marrow, usually seen as pancytopenia.",
+         "manas": {
+          "q": "What is bone marrow failure?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-production-vs-destruction",
+         "topic": "Production vs destruction",
+         "note": "Pancytopenia can also come from peripheral loss, e.g. hypersplenism; low reticulocytes point to marrow failure.",
+         "manas": {
+          "q": "Which test helps separate low production from peripheral loss?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-empty-vs-infiltrated-marrow",
+         "topic": "Empty vs infiltrated marrow",
+         "note": "Aplasia means an empty, fatty marrow; infiltration means the marrow is crowded out by abnormal cells or fibrosis.",
+         "manas": {
+          "q": "How does aplasia differ from marrow infiltration?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-single-lineage-failure",
+         "topic": "Single-lineage failure",
+         "note": "Pure red cell aplasia affects only red cells, e.g. parvovirus B19 or thymoma-associated.",
+         "manas": {
+          "q": "Name a cause of pure red cell aplasia."
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp301bmf-acquired-aplastic-anaemia",
+       "topic": "Acquired aplastic anaemia",
+       "note": "The commonest true aplasia.",
+       "children": [
+        {
+         "id": "mdhhp301bmf-idiopathic",
+         "topic": "Idiopathic",
+         "note": "Most cases have no clear trigger and are immune-mediated.",
+         "manas": {
+          "q": "What is the commonest type of acquired aplastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-predictable-drug-toxicity",
+         "topic": "Predictable drug toxicity",
+         "note": "Cytotoxic chemotherapy and radiation suppress the marrow in a dose-related way; recovery is expected.",
+         "manas": {
+          "q": "Which marrow suppressors act in a dose-related way?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-idiosyncratic-drug-reactions",
+         "topic": "Idiosyncratic drug reactions",
+         "note": "Rare, unpredictable aplasia after drugs such as chloramphenicol, carbamazepine, gold and sulfonamides.",
+         "manas": {
+          "q": "Name drugs that can cause idiosyncratic aplasia."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-chloramphenicol-two-ways",
+         "topic": "Chloramphenicol two ways",
+         "note": "Causes common, dose-related reversible suppression and a rare idiosyncratic, often irreversible aplasia.",
+         "manas": {
+          "q": "What two marrow effects can chloramphenicol have?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-hepatitis-associated-aplasia",
+         "topic": "Hepatitis-associated aplasia",
+         "note": "Follows a seronegative (non-A to E) hepatitis by weeks to months, typically in young males.",
+         "manas": {
+          "q": "Who typically gets hepatitis-associated aplastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-other-viruses",
+         "topic": "Other viruses",
+         "note": "EBV and HIV can suppress the marrow; parvovirus B19 targets red cell precursors.",
+         "manas": {
+          "q": "Which virus targets red cell precursors?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-chemicals",
+         "topic": "Chemicals",
+         "note": "Benzene and some solvents and insecticides are linked with aplasia.",
+         "manas": {
+          "q": "Which industrial chemical is linked with aplastic anaemia?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp301bmf-inherited-marrow-failure",
+       "topic": "Inherited marrow failure",
+       "note": "Think of it in children and young adults.",
+       "children": [
+        {
+         "id": "mdhhp301bmf-fanconi-diagnosis",
+         "topic": "Fanconi diagnosis",
+         "note": "Chromosome breakage test: cells break excessively when exposed to DEB or mitomycin C.",
+         "manas": {
+          "q": "Which test diagnoses Fanconi anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-fanconi-cancer-risk",
+         "topic": "Fanconi cancer risk",
+         "note": "High risk of MDS, AML and squamous cancers of head, neck and anogenital area.",
+         "manas": {
+          "q": "Which cancers are increased in Fanconi anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-dyskeratosis-congenita",
+         "topic": "Dyskeratosis congenita",
+         "note": "Telomere disorder: reticulate skin pigmentation, nail dystrophy and oral leukoplakia, with marrow failure and lung fibrosis.",
+         "manas": {
+          "q": "What is the classic triad of dyskeratosis congenita?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-diamond-blackfan-anaemia",
+         "topic": "Diamond–Blackfan anaemia",
+         "note": "Red cell aplasia in infancy: macrocytic anaemia, low reticulocytes, thumb and facial anomalies; ribosomal protein genes.",
+         "manas": {
+          "q": "Which cell line fails in Diamond–Blackfan anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-shwachman-diamond-syndrome",
+         "topic": "Shwachman–Diamond syndrome",
+         "note": "Neutropenia with exocrine pancreatic insufficiency and skeletal changes.",
+         "manas": {
+          "q": "Which marrow failure syndrome has pancreatic insufficiency?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-why-it-matters",
+         "topic": "Why it matters",
+         "note": "Inherited causes change treatment: they usually respond poorly to IST and a sibling donor may carry the same defect.",
+         "manas": {
+          "q": "Why must inherited failure be excluded before treatment?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp301bmf-marrow-infiltration",
+       "topic": "Marrow infiltration",
+       "note": "Marrow replaced rather than empty.",
+       "children": [
+        {
+         "id": "mdhhp301bmf-haematological-cancers",
+         "topic": "Haematological cancers",
+         "note": "Acute leukaemia, lymphoma and myeloma crowd out normal precursors.",
+         "manas": {
+          "q": "Which blood cancers infiltrate the marrow?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-metastatic-carcinoma",
+         "topic": "Metastatic solid tumours",
+         "note": "Breast, prostate and lung cancers most often infiltrate marrow in adults; neuroblastoma in children.",
+         "manas": {
+          "q": "Which solid tumours most often infiltrate the marrow?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-myelofibrosis",
+         "topic": "Myelofibrosis",
+         "note": "Fibrosis gives a dry tap, teardrop cells and a large spleen from extramedullary haematopoiesis.",
+         "manas": {
+          "q": "What does a dry tap suggest?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-infection",
+         "topic": "Infection",
+         "note": "Tuberculosis granulomas and visceral leishmaniasis can involve the marrow and cause cytopenias.",
+         "manas": {
+          "q": "Which infections can infiltrate the marrow?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp301bmf-pathogenesis",
+       "topic": "Pathogenesis",
+       "note": "Why acquired aplasia happens.",
+       "children": [
+        {
+         "id": "mdhhp301bmf-t-cell-attack",
+         "topic": "T-cell attack",
+         "note": "Cytotoxic T cells, through cytokines such as interferon-gamma, destroy haematopoietic stem cells.",
+         "manas": {
+          "q": "Which cells destroy stem cells in acquired aplastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-proof-from-treatment",
+         "topic": "Proof from treatment",
+         "note": "Recovery after immunosuppression supports the immune mechanism.",
+         "manas": {
+          "q": "What supports an immune cause of aplastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-clonal-escape",
+         "topic": "Clonal escape",
+         "note": "Small PNH clones are often found, and some patients later develop MDS or AML clones.",
+         "manas": {
+          "q": "Which clone is often found in aplastic anaemia?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp301bmf-clinical-features",
+       "topic": "Clinical features",
+       "note": "From each missing cell line.",
+       "children": [
+        {
+         "id": "mdhhp301bmf-anaemia",
+         "topic": "Anaemia",
+         "note": "Fatigue, breathlessness and pallor.",
+         "manas": {
+          "q": "Which symptoms come from the anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-neutropenia",
+         "topic": "Neutropenia",
+         "note": "Bacterial and fungal infections, mouth ulcers and fever.",
+         "manas": {
+          "q": "Which features come from neutropenia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-thrombocytopenia",
+         "topic": "Thrombocytopenia",
+         "note": "Petechiae, bruising, gum and nose bleeds, heavy periods.",
+         "manas": {
+          "q": "Which bleeding signs occur with low platelets?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-absent-signs-matter",
+         "topic": "Absent signs matter",
+         "note": "Splenomegaly or lymph nodes are not features of aplastic anaemia and suggest another diagnosis.",
+         "manas": {
+          "q": "What does splenomegaly suggest in pancytopenia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-clues-to-inherited-disease",
+         "topic": "Clues to inherited disease",
+         "note": "Short stature, skin, nail or thumb abnormalities, early onset and family history.",
+         "manas": {
+          "q": "Which clinical clues suggest inherited marrow failure?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp301bmf-investigations",
+       "topic": "Investigations",
+       "note": "Confirm, find cause, grade severity.",
+       "children": [
+        {
+         "id": "mdhhp301bmf-fbc-and-reticulocytes",
+         "topic": "FBC and reticulocytes",
+         "note": "Pancytopenia, often with mild macrocytosis; reticulocytes low.",
+         "manas": {
+          "q": "What are the typical FBC findings in aplastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-blood-film",
+         "topic": "Blood film",
+         "note": "No blasts or abnormal cells; a leucoerythroblastic film points instead to infiltration.",
+         "manas": {
+          "q": "What should the film not show in aplastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-trephine-biopsy-essential",
+         "topic": "Trephine biopsy essential",
+         "note": "Aspirate alone may be diluted; trephine shows true cellularity: fatty, hypocellular, without infiltrate or fibrosis.",
+         "manas": {
+          "q": "Why is a trephine biopsy essential in suspected aplasia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-exclude-hypoplastic-mds",
+         "topic": "Exclude hypoplastic MDS",
+         "note": "Dysplasia, raised blasts or abnormal cytogenetics (e.g. monosomy 7) suggest MDS rather than aplasia.",
+         "manas": {
+          "q": "Which findings favour hypoplastic MDS over aplastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-pnh-flow-cytometry",
+         "topic": "PNH flow cytometry",
+         "note": "Look for a PNH clone in every patient.",
+         "manas": {
+          "q": "Which test looks for a PNH clone?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-other-tests",
+         "topic": "Other tests",
+         "note": "B12, folate, liver tests, viral serology (hepatitis, HIV, EBV), and HLA typing early for transplant candidates.",
+         "manas": {
+          "q": "Why do HLA typing early in aplastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-inherited-work-up",
+         "topic": "Inherited work-up",
+         "note": "Chromosome breakage, telomere length and gene panels, especially in younger patients.",
+         "manas": {
+          "q": "Which tests screen for inherited marrow failure?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp301bmf-camitta-severity",
+       "topic": "Camitta severity",
+       "note": "Severity guides treatment.",
+       "children": [
+        {
+         "id": "mdhhp301bmf-severe",
+         "topic": "Severe",
+         "note": "Marrow cellularity <25% (or 25–50% with <30% residual haematopoietic cells) plus 2 of: neutrophils <0.5, platelets <20, reticulocytes <20 (<60 if automated) ×10⁹/L.",
+         "manas": {
+          "q": "What are the Camitta criteria for severe aplastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-very-severe",
+         "topic": "Very severe",
+         "note": "Criteria for severe plus neutrophils <0.2 ×10⁹/L.",
+         "manas": {
+          "q": "Which count defines very severe aplastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-non-severe",
+         "topic": "Non-severe",
+         "note": "Aplastic anaemia not meeting the severe criteria.",
+         "manas": {
+          "q": "What is non-severe aplastic anaemia?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp301bmf-management",
+       "topic": "Management",
+       "note": "Support, then definitive therapy.",
+       "children": [
+        {
+         "id": "mdhhp301bmf-stop-the-cause",
+         "topic": "Stop the cause",
+         "note": "Withdraw any suspect drug or toxin.",
+         "manas": {
+          "q": "What is the first step if a drug may be the cause?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-transfusion-support",
+         "topic": "Transfusion support",
+         "note": "Red cells and platelets as needed; avoid blood from relatives who might become transplant donors.",
+         "manas": {
+          "q": "Why avoid family-donated blood in aplastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-infection-care",
+         "topic": "Infection care",
+         "note": "Antimicrobial prophylaxis and prompt broad-spectrum antibiotics for neutropenic fever.",
+         "manas": {
+          "q": "How is fever managed in a neutropenic patient?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-stem-cell-transplant",
+         "topic": "Stem cell transplant",
+         "note": "Matched sibling donor transplant is first-line for younger severe cases and can cure; risks include GVHD and graft failure.",
+         "manas": {
+          "q": "Who is first-line HSCT offered to in severe aplastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-immunosuppressive-therapy",
+         "topic": "Immunosuppressive therapy",
+         "note": "Horse ATG plus ciclosporin, with eltrombopag, for those without a sibling donor or too old for transplant.",
+         "manas": {
+          "q": "What is first-line IST for severe aplastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-eltrombopag",
+         "topic": "Eltrombopag",
+         "note": "Oral thrombopoietin receptor agonist that stimulates stem cells; added to IST.",
+         "manas": {
+          "q": "How does eltrombopag work?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-ist-side-effects",
+         "topic": "IST side effects",
+         "note": "ATG: fever, rigors, serum sickness; ciclosporin: kidney damage, hypertension, gum hypertrophy, hirsutism.",
+         "manas": {
+          "q": "Name side effects of ciclosporin."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-slow-response",
+         "topic": "Slow response",
+         "note": "IST responses take months, so support continues meanwhile.",
+         "manas": {
+          "q": "How quickly does IST work?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp301bmf-complications-and-prognosis",
+       "topic": "Complications and prognosis",
+       "note": "Short and long term.",
+       "children": [
+        {
+         "id": "mdhhp301bmf-infection-2",
+         "topic": "Infection",
+         "note": "Bacterial sepsis and invasive fungal infection (e.g. Aspergillus) with prolonged neutropenia are leading causes of death.",
+         "manas": {
+          "q": "Which infections threaten patients with prolonged neutropenia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-bleeding",
+         "topic": "Bleeding",
+         "note": "Severe thrombocytopenia risks mucosal and intracranial bleeding.",
+         "manas": {
+          "q": "What bleeding is most feared in severe thrombocytopenia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-transfusion-iron-overload",
+         "topic": "Transfusion iron overload",
+         "note": "Repeated red cell transfusion loads iron; monitor ferritin and chelate when needed.",
+         "manas": {
+          "q": "How is transfusion iron overload monitored?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-alloimmunisation",
+         "topic": "Alloimmunisation",
+         "note": "Repeated transfusions cause antibodies and poor platelet increments (refractoriness).",
+         "manas": {
+          "q": "What causes platelet refractoriness?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-clonal-evolution",
+         "topic": "Clonal evolution",
+         "note": "After IST some patients relapse or evolve to PNH, MDS or AML.",
+         "manas": {
+          "q": "Which conditions can evolve from aplastic anaemia?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp301bmf-exam-pearls",
+       "topic": "Exam pearls",
+       "note": "Quick wins.",
+       "children": [
+        {
+         "id": "mdhhp301bmf-pancytopenia-plus-big-spleen",
+         "topic": "Pancytopenia plus big spleen",
+         "note": "Think infiltration, hypersplenism, myelofibrosis or leishmaniasis, not aplastic anaemia.",
+         "manas": {
+          "q": "Pancytopenia with splenomegaly: aplasia or something else?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-megaloblastic-mimic",
+         "topic": "Megaloblastic mimic",
+         "note": "B12 or folate deficiency can cause pancytopenia but with a hypercellular marrow.",
+         "manas": {
+          "q": "How does marrow cellularity differ in megaloblastic anaemia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-young-patient-think-inherite",
+         "topic": "Young patient, think inherited",
+         "note": "Always consider Fanconi and telomere disease before IST or sibling transplant.",
+         "manas": {
+          "q": "Which inherited causes must be excluded in young patients?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp301bmf-around-the-world",
+       "topic": "🌍 Around the world",
+       "note": "How guidance compares; Kenya first.",
+       "children": [
+        {
+         "id": "mdhhp301bmf-kenya-think-locally",
+         "topic": "Kenya: think locally",
+         "note": "In pancytopenia also consider HIV, TB, visceral leishmaniasis and nutritional deficiency; refer suspected aplasia to a haematologist.",
+         "manas": {
+          "q": "Which local causes of pancytopenia should be considered in Kenya?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-uk-bsh-2024",
+         "topic": "UK: BSH 2024",
+         "note": "British Society for Haematology adult guideline: Camitta severity, age and donor guide choice between sibling HSCT and hATG + ciclosporin + eltrombopag.",
+         "manas": {
+          "q": "What decides treatment in the BSH 2024 guideline?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-horse-vs-rabbit-atg",
+         "topic": "Horse vs rabbit ATG",
+         "note": "Horse ATG gives better responses than rabbit ATG first line; a 2024 review notes it is available again in Europe since 2022. Access varies by country.",
+         "manas": {
+          "q": "Which ATG is preferred for first-line IST?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp301bmf-latest-research",
+       "topic": "🆕 Latest research",
+       "note": "Papers read 2026-12-02.",
+       "manas": {
+        "checked": "2026-12-02"
+       },
+       "children": [
+        {
+         "id": "mdhhp301bmf-bsh-adult-aplastic-anaemia-g",
+         "topic": "BSH adult aplastic anaemia guideline",
+         "note": "Severe disease: hATG + ciclosporin + eltrombopag or sibling HSCT first; unrelated-donor HSCT after IST failure, or upfront in young adults with severe infection and a ready matched donor.",
+         "manas": {
+          "q": "When does BSH 2024 consider unrelated-donor HSCT?",
+          "ref": "Br J Haematol 2024"
+         },
+         "hyperLink": "https://doi.org/10.1111/bjh.19236",
+         "children": []
+        },
+        {
+         "id": "mdhhp301bmf-state-of-the-art-in-saa",
+         "topic": "State of the art in SAA",
+         "note": "Review: hATG + eltrombopag improves responses, but relapse and clonal evolution persist; haploidentical HCT with post-transplant cyclophosphamide looks promising. Narrative review.",
+         "manas": {
+          "q": "Which transplant approach does the 2024 review call promising?",
+          "ref": "Front Immunol 2024"
+         },
+         "hyperLink": "https://doi.org/10.3389/fimmu.2024.1378432",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "part": "y3"
+  },
+  {
+   "id": "med-hsu403-physiology-vision-optics",
+   "title": "HSU 403 · In depth: Physiology of vision and optics",
+   "look": "sunrise",
+   "layout": "side",
+   "lines": "curved",
+   "created": 1796189258029,
+   "updated": 1796189258029,
+   "library": "mbchb",
+   "deepOf": "med-hsu403",
+   "data": {
+    "direction": 2,
+    "nodeData": {
+     "id": "mdhsu403pvo-root",
+     "topic": "Physiology of vision and optics in depth",
+     "note": "Optics, refractive errors, phototransduction, adaptation, colour, pathways, pupils and acuity testing. Study aid, reviewed by AI; doctor review in progress — confirm with your lecturer and current guidelines.",
+     "children": [
+      {
+       "id": "mdhsu403pvo-definition-and-scope",
+       "topic": "Definition and scope",
+       "note": "Vision = optics that focus an image plus retina and brain that turn it into perception.",
+       "children": [
+        {
+         "id": "mdhsu403pvo-emmetropia",
+         "topic": "Emmetropia",
+         "note": "With accommodation relaxed, parallel light from a distant object focuses exactly on the retina; any mismatch is a refractive error.",
+         "manas": {
+          "q": "What is emmetropia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-ametropia",
+         "topic": "Ametropia",
+         "note": "Umbrella term for refractive errors: myopia, hypermetropia and astigmatism; presbyopia is an age-related loss of focusing range.",
+         "manas": {
+          "q": "Which conditions are grouped as ametropia?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu403pvo-optics-of-the-eye",
+       "topic": "Optics of the eye",
+       "note": "How the eye bends light.",
+       "children": [
+        {
+         "id": "mdhsu403pvo-dioptre",
+         "topic": "Dioptre",
+         "note": "Lens power in dioptres equals 1 divided by focal length in metres; a +2 D lens focuses parallel light at 50 cm.",
+         "manas": {
+          "q": "How is lens power in dioptres calculated?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-total-refractive-power",
+         "topic": "Total refractive power",
+         "note": "The relaxed eye has roughly 60 D; the cornea gives most because the air–cornea interface has the biggest refractive index change.",
+         "manas": {
+          "q": "Why does the cornea refract more than the lens?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-image-on-the-retina",
+         "topic": "Image on the retina",
+         "note": "The retinal image is real, inverted and reversed left to right; the brain interprets it upright.",
+         "manas": {
+          "q": "Is the retinal image upright or inverted?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-far-point-and-near-point",
+         "topic": "Far point and near point",
+         "note": "Far point: furthest point seen clearly with accommodation relaxed. Near point: closest point seen clearly with full accommodation.",
+         "manas": {
+          "q": "Define the near point and far point of the eye."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-amplitude-of-accommodation-falls",
+         "topic": "Amplitude of accommodation falls",
+         "note": "Lens elasticity is lost with age, so the near point moves away; once it passes reading distance (often 40s) presbyopia appears.",
+         "manas": {
+          "q": "Why does the near point recede with age?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-pupil-and-depth-of-focus",
+         "topic": "Pupil and depth of focus",
+         "note": "A small pupil cuts spherical aberration and deepens focus (pinhole effect); a very small pupil adds diffraction blur and less light.",
+         "manas": {
+          "q": "How does a small pupil improve focus?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu403pvo-refractive-errors-and-correction",
+       "topic": "Refractive errors and correction",
+       "note": "Where the image falls and which lens fixes it.",
+       "children": [
+        {
+         "id": "mdhsu403pvo-myopia",
+         "topic": "Myopia",
+         "note": "Image falls in front of the retina, usually because the eye is too long (axial); distance blur, near clear. Corrected with concave (minus) lenses.",
+         "manas": {
+          "q": "Which lens corrects myopia and why?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-hypermetropia",
+         "topic": "Hypermetropia",
+         "note": "Image falls behind the retina (short eye); young people compensate by accommodating, which may cause eye strain. Corrected with convex (plus) lenses.",
+         "manas": {
+          "q": "Which lens corrects hypermetropia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-accommodative-esotropia",
+         "topic": "Accommodative esotropia",
+         "note": "A hypermetropic child accommodates hard; because accommodation is linked to convergence, an eye may turn in. Glasses can straighten it.",
+         "manas": {
+          "q": "How can hypermetropia cause a squint in a child?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-astigmatism",
+         "topic": "Astigmatism",
+         "note": "Unequal curvature in different meridians (usually corneal) gives no single focal point; corrected with cylindrical lenses.",
+         "manas": {
+          "q": "What lens type corrects astigmatism?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-presbyopia-correction",
+         "topic": "Presbyopia correction",
+         "note": "Near add of plus power as reading glasses, bifocals or progressives; distance correction is unchanged.",
+         "manas": {
+          "q": "How is presbyopia corrected?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-aphakia",
+         "topic": "Aphakia",
+         "note": "Without a lens (e.g. after old cataract surgery) the eye is highly hypermetropic and cannot accommodate; an intraocular lens is the usual fix.",
+         "manas": {
+          "q": "What refractive state results from aphakia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-anisometropia-and-amblyopia",
+         "topic": "Anisometropia and amblyopia",
+         "note": "Unequal refraction in childhood leaves one eye blurred; the brain suppresses it and amblyopia develops unless corrected early.",
+         "manas": {
+          "q": "How does anisometropia lead to amblyopia?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu403pvo-retina-and-phototransduction",
+       "topic": "Retina and phototransduction",
+       "note": "Turning light into signals.",
+       "children": [
+        {
+         "id": "mdhsu403pvo-signal-route-through-retina",
+         "topic": "Signal route through retina",
+         "note": "Light crosses inner layers to reach photoreceptors at the back; signal runs photoreceptor → bipolar → ganglion cell, shaped by horizontal and amacrine cells.",
+         "manas": {
+          "q": "Name the direct three-cell signal chain in the retina."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-dark-current",
+         "topic": "Dark current",
+         "note": "In darkness cGMP keeps cation channels open; the photoreceptor stays depolarised and releases glutamate continuously.",
+         "manas": {
+          "q": "Why are photoreceptors depolarised in the dark?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-light-cascade",
+         "topic": "Light cascade",
+         "note": "Photon turns 11-cis retinal to all-trans, activating rhodopsin → transducin → phosphodiesterase → cGMP falls → channels close.",
+         "manas": {
+          "q": "List the steps from photon absorption to channel closure."
+         },
+         "children": [
+          {
+           "id": "mdhsu403pvo-hyperpolarisation-not-depolarisation",
+           "topic": "Hyperpolarisation, not depolarisation",
+           "note": "Photoreceptors hyperpolarise to light and release less glutamate; that drop is the signal passed on.",
+           "manas": {
+            "q": "Do photoreceptors depolarise or hyperpolarise to light?"
+           },
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "mdhsu403pvo-visual-cycle",
+         "topic": "Visual cycle",
+         "note": "All-trans retinal leaves opsin and is converted back to 11-cis retinal, largely in the retinal pigment epithelium, to regenerate pigment.",
+         "manas": {
+          "q": "Where is 11-cis retinal mainly regenerated?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-on-and-off-pathways",
+         "topic": "ON and OFF pathways",
+         "note": "ON bipolar cells are excited by light at their centre, OFF bipolar cells by darkness; ganglion cells have centre–surround fields that sharpen edges.",
+         "manas": {
+          "q": "What is a centre–surround receptive field?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-convergence-sensitivity-vs-acuity",
+         "topic": "Convergence: sensitivity vs acuity",
+         "note": "Many rods share one ganglion cell, adding up weak signals (sensitive, blurry); foveal cones have near one-to-one wiring (sharp).",
+         "manas": {
+          "q": "Why do rods give sensitivity but poor acuity?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-scotopic-and-photopic-vision",
+         "topic": "Scotopic and photopic vision",
+         "note": "Scotopic (rods) peaks near 500 nm; photopic (cones) near 555 nm. In dim light blues look relatively brighter (Purkinje shift).",
+         "manas": {
+          "q": "What is the Purkinje shift?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu403pvo-light-and-dark-adaptation",
+       "topic": "Light and dark adaptation",
+       "note": "Adjusting sensitivity to ambient light.",
+       "children": [
+        {
+         "id": "mdhsu403pvo-dark-adaptation-curve",
+         "topic": "Dark adaptation curve",
+         "note": "Two-part curve: cones adapt fast and plateau within about 10 minutes (rod–cone break), then rods keep improving for 20–30 minutes.",
+         "manas": {
+          "q": "What is the rod–cone break?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-mechanisms-of-adaptation",
+         "topic": "Mechanisms of adaptation",
+         "note": "Regeneration of photopigment, pupil size changes and neural gain changes in the retina.",
+         "manas": {
+          "q": "Give three mechanisms of dark adaptation."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-light-adaptation",
+         "topic": "Light adaptation",
+         "note": "Much faster than dark adaptation, mostly within about a minute: pigment bleaches, pupils constrict and retinal gain falls; fine adjustment continues for some minutes.",
+         "manas": {
+          "q": "Which is faster: light or dark adaptation?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-night-blindness-beyond-vitamin-a",
+         "topic": "Night blindness beyond vitamin A",
+         "note": "Rod disease such as retinitis pigmentosa also causes poor night vision, typically with peripheral field loss.",
+         "manas": {
+          "q": "Name a non-nutritional cause of night blindness."
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu403pvo-colour-vision",
+       "topic": "Colour vision",
+       "note": "Three cones, opponent coding.",
+       "children": [
+        {
+         "id": "mdhsu403pvo-trichromatic-theory",
+         "topic": "Trichromatic theory",
+         "note": "Three cone types: S (short, blue), M (medium, green) and L (long, red); colour depends on their relative activation.",
+         "manas": {
+          "q": "Name the three cone types."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-opponent-processing",
+         "topic": "Opponent processing",
+         "note": "Ganglion and LGN cells compare cone signals in red–green and blue–yellow channels, explaining after-images.",
+         "manas": {
+          "q": "What are the opponent colour channels?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-inherited-colour-deficiency",
+         "topic": "Inherited colour deficiency",
+         "note": "Red–green defects (protan, deutan) are X-linked recessive, so far commoner in males.",
+         "manas": {
+          "q": "Why is red–green colour blindness commoner in males?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-ishihara-plates",
+         "topic": "Ishihara plates",
+         "note": "Screen for red–green defects; they do not test blue–yellow (tritan) defects.",
+         "manas": {
+          "q": "Which colour defects do Ishihara plates miss?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-acquired-colour-loss",
+         "topic": "Acquired colour loss",
+         "note": "Optic nerve disease such as optic neuritis reduces colour vision; red desaturation compared between eyes is a useful bedside sign.",
+         "manas": {
+          "q": "Which bedside colour sign suggests optic nerve disease?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu403pvo-visual-pathway-and-field-defects",
+       "topic": "Visual pathway and field defects",
+       "note": "Beyond the classic hemianopias.",
+       "children": [
+        {
+         "id": "mdhsu403pvo-optic-nerve-lesion",
+         "topic": "Optic nerve lesion",
+         "note": "Before the chiasm: loss in one eye only, often a central scotoma (optic neuritis) or altitudinal defect (ischaemic optic neuropathy).",
+         "manas": {
+          "q": "What field defect does an optic nerve lesion cause?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-lgn-layers",
+         "topic": "LGN layers",
+         "note": "Six layers: 1–2 magnocellular (motion, contrast), 3–6 parvocellular (detail, colour); contralateral eye feeds 1, 4, 6.",
+         "manas": {
+          "q": "What do magnocellular and parvocellular layers carry?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-primary-visual-cortex",
+         "topic": "Primary visual cortex",
+         "note": "Striate cortex lines the calcarine sulcus; the macula is represented at the occipital pole, with a large area for its size.",
+         "manas": {
+          "q": "Where is the macula represented in V1?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-two-cortical-streams",
+         "topic": "Two cortical streams",
+         "note": "Dorsal stream to parietal lobe: where and how (motion, location). Ventral stream to temporal lobe: what (objects, faces).",
+         "manas": {
+          "q": "What does the ventral visual stream process?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-testing-visual-fields",
+         "topic": "Testing visual fields",
+         "note": "Confrontation at the bedside; formal automated (static) or kinetic perimetry to map and follow defects.",
+         "manas": {
+          "q": "How are visual fields tested formally?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu403pvo-pupil-reflexes-in-depth",
+       "topic": "Pupil reflexes in depth",
+       "note": "Afferent vs efferent problems.",
+       "children": [
+        {
+         "id": "mdhsu403pvo-relative-afferent-pupillary-defect",
+         "topic": "Relative afferent pupillary defect",
+         "note": "Swinging torch: both pupils dilate when light moves to the eye with optic nerve or severe retinal disease.",
+         "manas": {
+          "q": "How is an RAPD detected?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-afferent-defect-equal-pupils",
+         "topic": "Afferent defect, equal pupils",
+         "note": "One optic nerve lesion does not cause anisocoria, because each eye's input drives both pupils.",
+         "manas": {
+          "q": "Does a unilateral optic nerve lesion cause unequal pupils?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-light-near-dissociation",
+         "topic": "Light–near dissociation",
+         "note": "Pupils constrict to near but poorly to light: Argyll Robertson pupil (neurosyphilis), Adie tonic pupil, dorsal midbrain lesions.",
+         "manas": {
+          "q": "Name causes of light–near dissociation."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-horner-syndrome",
+         "topic": "Horner syndrome",
+         "note": "Sympathetic loss: miosis, mild ptosis and sometimes anhidrosis; anisocoria is greater in dim light.",
+         "manas": {
+          "q": "Is anisocoria in Horner syndrome worse in dim or bright light?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu403pvo-visual-acuity-testing",
+       "topic": "Visual acuity testing",
+       "note": "Measuring the sharpest detail seen.",
+       "children": [
+        {
+         "id": "mdhsu403pvo-snellen-notation",
+         "topic": "Snellen notation",
+         "note": "Usually at 6 m: top number is test distance, bottom is the distance at which a normal eye reads that line. 6/6 is normal; 6/18 = reads at 6 m what a normal eye reads at 18 m.",
+         "manas": {
+          "q": "What does 6/18 visual acuity mean?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-minimum-angle-of-resolution",
+         "topic": "Minimum angle of resolution",
+         "note": "A 6/6 letter subtends 5 minutes of arc at the eye, each stroke 1 minute.",
+         "manas": {
+          "q": "What angle does a 6/6 Snellen letter subtend?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-logmar",
+         "topic": "LogMAR",
+         "note": "Log of the minimum angle of resolution: 0.0 equals 6/6, 0.3 equals 6/12, 1.0 equals 6/60; lower is better.",
+         "manas": {
+          "q": "What Snellen value equals logMAR 0.3?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-pinhole-test",
+         "topic": "Pinhole test",
+         "note": "If vision improves through a pinhole, the loss is likely refractive; no improvement suggests disease of media, retina or nerve.",
+         "manas": {
+          "q": "What does improvement with a pinhole suggest?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-below-the-chart",
+         "topic": "Below the chart",
+         "note": "Record count fingers, then hand movements, then perception of light, then no perception of light.",
+         "manas": {
+          "q": "List the steps of acuity below the chart."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-children-and-near-vision",
+         "topic": "Children and near vision",
+         "note": "Young children: matching letters, picture or symbol charts, tumbling E. Near vision: reading charts in N-point sizes.",
+         "manas": {
+          "q": "How is visual acuity tested in a young child?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu403pvo-exam-pearls",
+       "topic": "Exam pearls",
+       "note": "Quick wins.",
+       "children": [
+        {
+         "id": "mdhsu403pvo-minus-for-myopia",
+         "topic": "Minus for myopia",
+         "note": "Myopes wear minus (concave) lenses; hypermetropes and presbyopes wear plus (convex).",
+         "manas": {
+          "q": "Which lens sign do myopes wear?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-light-switches-photoreceptors-off",
+         "topic": "Light switches photoreceptors off",
+         "note": "Photoreceptors are most active in darkness; light reduces their transmitter release.",
+         "manas": {
+          "q": "When do photoreceptors release most glutamate?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-rapd-tests-input-anisocoria-tests-output",
+         "topic": "RAPD tests input, anisocoria tests output",
+         "note": "RAPD points to the afferent limb (retina or optic nerve); unequal pupils point to the efferent limb (CN III or sympathetic).",
+         "manas": {
+          "q": "Does anisocoria suggest afferent or efferent pupil pathway disease?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu403pvo-around-the-world",
+       "topic": "🌍 Around the world",
+       "note": "Kenya and WHO first.",
+       "children": [
+        {
+         "id": "mdhsu403pvo-kenya-moh",
+         "topic": "Kenya MoH",
+         "note": "Follow national MoH guidance and your hospital eye unit; refer children who fail vision checks and anyone with sudden loss or an RAPD.",
+         "manas": {
+          "q": "Who needs urgent eye referral from primary care?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-who-world-report-on-vision",
+         "topic": "WHO World report on vision",
+         "note": "WHO (2019): at least 2.2 billion people live with vision impairment; uncorrected refractive error and cataract are leading causes.",
+         "manas": {
+          "q": "What does WHO name as leading causes of vision impairment?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-unaddressed-presbyopia",
+         "topic": "Unaddressed presbyopia",
+         "note": "WHO counts unaddressed presbyopia as the main cause of near vision impairment; cheap reading glasses fix it.",
+         "manas": {
+          "q": "What is the main cause of near vision impairment worldwide?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-effective-refractive-error-coverage",
+         "topic": "Effective refractive error coverage",
+         "note": "WHO tracks eREC: the share of people needing correction who actually have adequate spectacles or lenses.",
+         "manas": {
+          "q": "What does eREC measure?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu403pvo-latest-research",
+       "topic": "🆕 Latest research",
+       "note": "Papers read 2026-12-02.",
+       "manas": {
+        "checked": "2026-12-02"
+       },
+       "children": [
+        {
+         "id": "mdhsu403pvo-childhood-myopia-rising-worldwide",
+         "topic": "Childhood myopia rising worldwide",
+         "note": "Meta-analysis (276 studies, 50 countries): child and teen myopia rose from about 24% (1990) to 36% (2023); projected near 40% by 2050. Higher in East Asia, cities, teens. Projections are modelled.",
+         "manas": {
+          "q": "How has childhood myopia prevalence changed since 1990?",
+          "ref": "Br J Ophthalmol 2025"
+         },
+         "hyperLink": "https://doi.org/10.1136/bjo-2024-325427",
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-myopia-control-in-children",
+         "topic": "Myopia control in children",
+         "note": "Cochrane review (64 RCTs, mostly Asia, ~1-year data): atropine (dose-related), multifocal contact lenses, peripheral plus spectacles may slow progression; undercorrection does not help. Certainty very low to moderate.",
+         "manas": {
+          "q": "Which interventions may slow myopia progression in children?",
+          "ref": "Cochrane Database Syst Rev 2023"
+         },
+         "hyperLink": "https://doi.org/10.1002/14651858.cd014758.pub2",
+         "children": []
+        },
+        {
+         "id": "mdhsu403pvo-how-emmetropisation-fails-in-myopia",
+         "topic": "How emmetropisation fails in myopia",
+         "note": "Review: the retina senses the sign of defocus (blue vs red blur) and signals choroid and sclera to adjust eye growth; in short-term experiments myopic retinas responded poorly to plus defocus, so the loop opens.",
+         "manas": {
+          "q": "What error signal guides emmetropisation?",
+          "ref": "Vision Res 2024"
+         },
+         "hyperLink": "https://doi.org/10.1016/j.visres.2024.108402",
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu403pvo-visual-system-overview-openstax",
+       "topic": "📖 Visual system overview (OpenStax)",
+       "note": "Free textbook chapter.",
+       "hyperLink": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/6-1-an-overview-of-the-visual-system",
+       "children": []
+      },
+      {
+       "id": "mdhsu403pvo-the-retina-openstax",
+       "topic": "📖 The retina (OpenStax)",
+       "note": "Free textbook chapter.",
+       "hyperLink": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/6-2-the-retina",
+       "children": []
+      }
+     ]
+    }
+   },
+   "part": "y4"
+  },
+  {
+   "id": "med-hsu404-hearing-assessment",
+   "title": "HSU 404 · In depth: Hearing assessment",
+   "look": "sunrise",
+   "layout": "side",
+   "lines": "curved",
+   "created": 1796189258039,
+   "updated": 1796189258039,
+   "library": "mbchb",
+   "deepOf": "med-hsu404",
+   "data": {
+    "direction": 2,
+    "nodeData": {
+     "id": "mdhsu404ha-root",
+     "topic": "Hearing assessment in depth",
+     "note": "Bedside tests, audiometry, masking, speech tests, tympanometry, reflexes, OAE, ABR, screening, grading and causes. Study aid, reviewed by AI; doctor review in progress — confirm with your lecturer and current guidelines.",
+     "children": [
+      {
+       "id": "mdhsu404ha-definition-and-scope",
+       "topic": "Definition and scope",
+       "note": "Answer four questions: is there a loss, which type, how much, and where.",
+       "children": [
+        {
+         "id": "mdhsu404ha-three-types-of-loss",
+         "topic": "Three types of loss",
+         "note": "Conductive: sound blocked in outer or middle ear. Sensorineural: cochlea or nerve. Mixed: both together.",
+         "manas": {
+          "q": "Name the three types of hearing loss."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-cochlear-vs-retrocochlear",
+         "topic": "Cochlear vs retrocochlear",
+         "note": "Sensorineural loss is split into cochlear (hair cells) and retrocochlear (CN VIII or brainstem), which changes the tests chosen.",
+         "manas": {
+          "q": "What does retrocochlear hearing loss mean?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-physics-and-physiology-basis",
+       "topic": "Physics and physiology basis",
+       "note": "Units and pathways behind every test.",
+       "children": [
+        {
+         "id": "mdhsu404ha-frequency-and-intensity",
+         "topic": "Frequency and intensity",
+         "note": "Pitch is frequency in hertz; loudness is intensity in decibels, a log scale, so +10 dB is ten times the sound intensity.",
+         "manas": {
+          "q": "Why is a 10 dB rise a large change?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-db-hl",
+         "topic": "dB HL",
+         "note": "Audiometers use dB hearing level: 0 dB HL is the average threshold of young normal ears at each frequency.",
+         "manas": {
+          "q": "What does 0 dB HL represent?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-speech-frequencies",
+         "topic": "Speech frequencies",
+         "note": "Most speech information sits roughly between 500 and 4000 Hz; consonants carry high frequencies.",
+         "manas": {
+          "q": "Which frequency range matters most for speech?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-air-vs-bone-conduction",
+         "topic": "Air vs bone conduction",
+         "note": "Air conduction uses the whole ear; bone conduction vibrates the skull and reaches the cochlea directly, bypassing outer and middle ear.",
+         "manas": {
+          "q": "Which part of the ear does bone conduction bypass?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-bedside-tests",
+       "topic": "Bedside tests",
+       "note": "Quick screening before audiometry.",
+       "children": [
+        {
+         "id": "mdhsu404ha-whispered-voice-test",
+         "topic": "Whispered voice test",
+         "note": "Stand behind at arm's length, mask the other ear by rubbing the tragus, whisper number–letter mixes; failure needs audiometry.",
+         "manas": {
+          "q": "How is the non-test ear masked in the whisper test?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-absolute-bone-conduction-abc",
+         "topic": "Absolute bone conduction (ABC)",
+         "note": "Compare patient's bone conduction with the examiner's, both canals closed: shortened in sensorineural loss, normal in conductive.",
+         "manas": {
+          "q": "What does a shortened ABC test indicate?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-false-negative-rinne",
+         "topic": "False-negative Rinne",
+         "note": "In a dead or severely deaf ear, bone-conducted sound is heard by the other cochlea, mimicking conductive loss; mask the good ear.",
+         "manas": {
+          "q": "What is a false-negative Rinne?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-reading-the-pair",
+         "topic": "Reading the pair",
+         "note": "Right conductive: Rinne negative on the right, Weber to the right. Right sensorineural: Rinne positive both sides, Weber to the left (better) ear.",
+         "manas": {
+          "q": "Give Rinne and Weber findings in right conductive loss."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-striking-the-fork",
+         "topic": "Striking the fork",
+         "note": "Strike on a soft surface such as the knee or elbow; striking hard surfaces produces overtones.",
+         "manas": {
+          "q": "Where should a tuning fork be struck?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-pure-tone-audiometry",
+       "topic": "Pure-tone audiometry",
+       "note": "Thresholds per frequency, per ear.",
+       "children": [
+        {
+         "id": "mdhsu404ha-how-it-is-done",
+         "topic": "How it is done",
+         "note": "Thresholds found from about 250 to 8000 Hz; air by headphones, bone by a vibrator on the mastoid over a narrower range.",
+         "manas": {
+          "q": "Where is the bone vibrator placed?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-audiogram-symbols",
+         "topic": "Audiogram symbols",
+         "note": "Right air O (red), left air X (blue); unmasked bone < right and > left.",
+         "manas": {
+          "q": "Which audiogram symbol marks left air conduction?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-air-bone-gap-patterns",
+         "topic": "Air–bone gap patterns",
+         "note": "Conductive: normal bone, air worse (gap). Sensorineural: air and bone fall together. Mixed: both down with a gap.",
+         "manas": {
+          "q": "Describe the audiogram in sensorineural loss."
+         },
+         "children": [
+          {
+           "id": "mdhsu404ha-noise-induced-notch",
+           "topic": "Noise-induced notch",
+           "note": "Dip around 4 kHz (3–6 kHz) with recovery at 8 kHz, usually both ears.",
+           "manas": {
+            "q": "Where is the typical noise-induced notch?"
+           },
+           "children": []
+          },
+          {
+           "id": "mdhsu404ha-presbycusis-slope",
+           "topic": "Presbycusis slope",
+           "note": "Bilateral symmetrical sensorineural loss sloping down at high frequencies.",
+           "manas": {
+            "q": "What audiogram shape suggests presbycusis?"
+           },
+           "children": []
+          },
+          {
+           "id": "mdhsu404ha-carhart-notch",
+           "topic": "Carhart notch",
+           "note": "Bone-conduction dip near 2 kHz in otosclerosis; it often improves after stapes surgery.",
+           "manas": {
+            "q": "What is the Carhart notch?"
+           },
+           "children": []
+          },
+          {
+           "id": "mdhsu404ha-low-frequency-fluctuating-loss",
+           "topic": "Low-frequency fluctuating loss",
+           "note": "Typical of early Ménière disease, with episodic vertigo, tinnitus and aural fullness.",
+           "manas": {
+            "q": "Which disease gives low-frequency fluctuating loss?"
+           },
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "mdhsu404ha-asymmetric-sensorineural-loss",
+         "topic": "Asymmetric sensorineural loss",
+         "note": "Clearly worse in one ear needs MRI of the internal acoustic meatus to exclude vestibular schwannoma.",
+         "manas": {
+          "q": "What scan is needed for asymmetric sensorineural loss?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-masking",
+       "topic": "Masking",
+       "note": "Keeping the better ear out of the test.",
+       "children": [
+        {
+         "id": "mdhsu404ha-cross-hearing",
+         "topic": "Cross-hearing",
+         "note": "Loud test sounds can cross the skull to the other cochlea; interaural attenuation is about 40 dB with supra-aural headphones and near zero for bone.",
+         "manas": {
+          "q": "Why is bone conduction almost always masked?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-how-masking-works",
+         "topic": "How masking works",
+         "note": "Narrow-band noise is played into the non-test ear to raise its threshold so it cannot respond.",
+         "manas": {
+          "q": "What sound is used to mask the non-test ear?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-masking-dilemma",
+         "topic": "Masking dilemma",
+         "note": "Large bilateral conductive losses: masking noise loud enough to work may itself cross over to the test ear.",
+         "manas": {
+          "q": "When does the masking dilemma arise?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-speech-audiometry",
+       "topic": "Speech audiometry",
+       "note": "Hearing words, not tones.",
+       "children": [
+        {
+         "id": "mdhsu404ha-speech-reception-threshold",
+         "topic": "Speech reception threshold",
+         "note": "Lowest level at which half of two-syllable words are repeated; should match the pure-tone average within about 10 dB.",
+         "manas": {
+          "q": "What should the SRT agree with?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-word-recognition-score",
+         "topic": "Word recognition score",
+         "note": "Percentage of words repeated correctly at a comfortable loud level; very poor scores relative to tones suggest retrocochlear disease.",
+         "manas": {
+          "q": "What does a disproportionately poor word score suggest?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-rollover",
+         "topic": "Rollover",
+         "note": "Scores that fall as loudness rises point to a retrocochlear lesion.",
+         "manas": {
+          "q": "What is rollover in speech audiometry?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-tympanometry",
+       "topic": "Tympanometry",
+       "note": "Middle-ear compliance against pressure.",
+       "children": [
+        {
+         "id": "mdhsu404ha-principle",
+         "topic": "Principle",
+         "note": "A probe tone (226 Hz in adults) measures how easily the drum moves as canal pressure changes; it also gives canal volume.",
+         "manas": {
+          "q": "What probe tone is used for adult tympanometry?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-type-a-as-ad",
+         "topic": "Type A, As, Ad",
+         "note": "A: normal peak. As: shallow (stiff, e.g. otosclerosis). Ad: very tall (floppy drum or ossicular discontinuity).",
+         "manas": {
+          "q": "Which tympanogram suggests ossicular discontinuity?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-type-b-by-volume",
+         "topic": "Type B by volume",
+         "note": "Flat with normal volume: effusion. Flat with large volume: perforation or patent grommet. Flat with small volume: wax or probe blocked.",
+         "manas": {
+          "q": "What does a flat trace with large canal volume mean?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-type-c",
+         "topic": "Type C",
+         "note": "Peak at negative pressure: Eustachian tube dysfunction.",
+         "manas": {
+          "q": "What does a type C tympanogram show?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-young-infants",
+         "topic": "Young infants",
+         "note": "Under about 6 months a higher probe tone (1000 Hz) is used because 226 Hz results can mislead.",
+         "manas": {
+          "q": "Which probe tone is used in young infants?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-acoustic-reflex-testing",
+       "topic": "Acoustic reflex testing",
+       "note": "Stapedius reflex as a site-of-lesion clue.",
+       "children": [
+        {
+         "id": "mdhsu404ha-absent-reflex",
+         "topic": "Absent reflex",
+         "note": "A conductive loss in the probe ear usually abolishes the measured reflex; so can a facial nerve lesion above the stapedius branch.",
+         "manas": {
+          "q": "Why is the acoustic reflex absent in conductive loss?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-recruitment",
+         "topic": "Recruitment",
+         "note": "Abnormally fast loudness growth in cochlear loss; the acoustic reflex then appears at a reduced level above the hearing threshold (under about 60 dB, Metz test).",
+         "manas": {
+          "q": "What is recruitment?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-reflex-decay",
+         "topic": "Reflex decay",
+         "note": "Reflex fading during a sustained tone suggests a retrocochlear lesion.",
+         "manas": {
+          "q": "What does acoustic reflex decay suggest?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-otoacoustic-emissions",
+       "topic": "Otoacoustic emissions",
+       "note": "Sounds made by the cochlea itself.",
+       "children": [
+        {
+         "id": "mdhsu404ha-what-oae-show",
+         "topic": "What OAE show",
+         "note": "Faint sounds from outer hair cells recorded in the canal; present means a working middle ear and outer hair cells.",
+         "manas": {
+          "q": "Which cells produce otoacoustic emissions?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-teoae-and-dpoae",
+         "topic": "TEOAE and DPOAE",
+         "note": "Transient-evoked use clicks; distortion-product use two tones; both are quick and need no response from the patient.",
+         "manas": {
+          "q": "Name two types of otoacoustic emission test."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-oae-limits",
+         "topic": "OAE limits",
+         "note": "Middle-ear fluid can abolish them, and they do not test the nerve, so auditory neuropathy is missed.",
+         "manas": {
+          "q": "Which condition can OAE screening miss?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-auditory-brainstem-response",
+       "topic": "Auditory brainstem response",
+       "note": "Electrical signals from nerve and brainstem.",
+       "children": [
+        {
+         "id": "mdhsu404ha-waves-i-to-v",
+         "topic": "Waves I to V",
+         "note": "Seen within about 10 ms of a click: wave I from distal CN VIII; wave V (lateral lemniscus/inferior colliculus) is the most robust, so it is tracked to estimate thresholds.",
+         "manas": {
+          "q": "Which ABR wave is used most for thresholds?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-uses-of-abr",
+         "topic": "Uses of ABR",
+         "note": "Estimates thresholds in infants or people who cannot respond; prolonged latencies hint at a retrocochlear lesion.",
+         "manas": {
+          "q": "Why is ABR used in infants?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-auditory-neuropathy",
+         "topic": "Auditory neuropathy",
+         "note": "OAE present but ABR absent or abnormal: hair cells work but the nerve signal is disordered.",
+         "manas": {
+          "q": "What OAE and ABR pattern suggests auditory neuropathy?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-screening-newborns-and-children",
+       "topic": "Screening newborns and children",
+       "note": "Find it early, act early.",
+       "children": [
+        {
+         "id": "mdhsu404ha-screen-pathways",
+         "topic": "Screen pathways",
+         "note": "Well babies: OAE or automated ABR. Babies in NICU over 5 days (JCIH): automated ABR, because their auditory neuropathy risk is higher.",
+         "manas": {
+          "q": "Which screen is preferred for NICU babies?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-risk-factors",
+         "topic": "Risk factors",
+         "note": "NICU stay, family history, congenital CMV or rubella, severe jaundice, craniofacial anomalies, syndromes, meningitis, ototoxic drugs.",
+         "manas": {
+          "q": "List risk factors for childhood hearing loss."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-after-meningitis",
+         "topic": "After meningitis",
+         "note": "Bacterial meningitis can cause rapid cochlear ossification; test hearing promptly so implant options are not lost.",
+         "manas": {
+          "q": "Why test hearing promptly after bacterial meningitis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-behavioural-tests-by-age",
+         "topic": "Behavioural tests by age",
+         "note": "Roughly: visual reinforcement audiometry from about 6 months; play audiometry from about 2–3 years; standard audiometry later.",
+         "manas": {
+          "q": "Which hearing test suits a 1-year-old?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-grading-and-causes",
+       "topic": "Grading and causes",
+       "note": "How much, and why.",
+       "children": [
+        {
+         "id": "mdhsu404ha-who-2021-grades",
+         "topic": "WHO 2021 grades",
+         "note": "Better-ear average of 0.5, 1, 2 and 4 kHz: <20 normal; 20–<35 mild; 35–<50 moderate; 50–<65 moderately severe; 65–<80 severe; 80–<95 profound; ≥95 complete.",
+         "manas": {
+          "q": "Give the WHO 2021 range for moderate hearing loss."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-conductive-causes",
+         "topic": "Conductive causes",
+         "note": "Wax, otitis externa, effusion, chronic suppurative otitis media, perforation, cholesteatoma, otosclerosis, canal atresia.",
+         "manas": {
+          "q": "List common causes of conductive hearing loss."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-congenital-sensorineural-causes",
+         "topic": "Congenital sensorineural causes",
+         "note": "Genetic (GJB2, connexin 26, commonest non-syndromic gene), congenital CMV, rubella.",
+         "manas": {
+          "q": "Which gene is the commonest non-syndromic cause?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-acquired-sensorineural-causes",
+         "topic": "Acquired sensorineural causes",
+         "note": "Ageing, noise, ototoxic drugs (aminoglycosides, cisplatin), meningitis, Ménière disease, vestibular schwannoma.",
+         "manas": {
+          "q": "List acquired causes of sensorineural loss."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-sudden-sensorineural-loss",
+         "topic": "Sudden sensorineural loss",
+         "note": "At least 30 dB over three adjacent frequencies within 72 hours; same-day ENT or audiology referral.",
+         "manas": {
+          "q": "How is sudden sensorineural hearing loss defined?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-exam-pearls",
+       "topic": "Exam pearls",
+       "note": "Quick wins.",
+       "children": [
+        {
+         "id": "mdhsu404ha-gap-means-conduction",
+         "topic": "Gap means conduction",
+         "note": "An air–bone gap localises the problem to the outer or middle ear.",
+         "manas": {
+          "q": "What does an air–bone gap localise?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-oae-present-abr-absent",
+         "topic": "OAE present, ABR absent",
+         "note": "Think auditory neuropathy, especially after NICU care or severe jaundice.",
+         "manas": {
+          "q": "OAE present with absent ABR suggests what?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-flat-trace-check-volume",
+         "topic": "Flat trace? Check volume",
+         "note": "Always read the canal volume before calling a type B tympanogram an effusion.",
+         "manas": {
+          "q": "What must you check before calling type B an effusion?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-around-the-world",
+       "topic": "🌍 Around the world",
+       "note": "Kenya and WHO first.",
+       "children": [
+        {
+         "id": "mdhsu404ha-kenya-moh",
+         "topic": "Kenya MoH",
+         "note": "Follow MoH guidance and local ENT and audiology services; refer sudden loss, asymmetric loss and children who fail screening.",
+         "manas": {
+          "q": "Which hearing problems need prompt referral?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-who-world-report-on-hearing",
+         "topic": "WHO World report on hearing",
+         "note": "WHO (2021): about 1.5 billion people live with some hearing loss, possibly 2.5 billion by 2050; it introduced the new grading system.",
+         "manas": {
+          "q": "What does WHO estimate for hearing loss by 2050?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-ototoxic-tb-drugs",
+         "topic": "Ototoxic TB drugs",
+         "note": "Injectable aminoglycosides such as amikacin cause permanent loss; if used, audiometric monitoring is needed. WHO now favours all-oral regimens.",
+         "manas": {
+          "q": "Why monitor hearing during injectable TB treatment?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-jcih-1-2-3-goal",
+         "topic": "JCIH 1-2-3 goal",
+         "note": "The US JCIH (2019) kept 1-3-6 and encouraged programmes already meeting it to aim for screening by 1, diagnosis by 2, intervention by 3 months.",
+         "manas": {
+          "q": "What is the JCIH 1-2-3 goal?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-latest-research",
+       "topic": "🆕 Latest research",
+       "note": "Papers read 2026-12-02.",
+       "manas": {
+        "checked": "2026-12-02"
+       },
+       "children": [
+        {
+         "id": "mdhsu404ha-universal-newborn-screening-works",
+         "topic": "Universal newborn screening works",
+         "note": "Meta-analysis (5 studies, over 1 million babies): screening found permanent loss earlier and may improve later language; eventual detection was similar. Low to very low certainty, some from single studies.",
+         "manas": {
+          "q": "What did universal newborn hearing screening improve?",
+          "ref": "J Glob Health 2022"
+         },
+         "hyperLink": "https://doi.org/10.7189/jogh.12.12006",
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-mobile-audiometry",
+         "topic": "Mobile audiometry",
+         "note": "Meta-analysis (17 studies): tablet and phone audiometry thresholds differed from standard by about 1.4 dB on average, never above 10 dB; high bias and heterogeneity.",
+         "manas": {
+          "q": "How close is mobile audiometry to standard audiometry?",
+          "ref": "Clin Otolaryngol 2024"
+         },
+         "hyperLink": "https://doi.org/10.1111/coa.14107",
+         "children": []
+        },
+        {
+         "id": "mdhsu404ha-screening-guidelines-compared",
+         "topic": "Screening guidelines compared",
+         "note": "Review of 15 newborn and 6 childhood guidelines: most newborn ones use 1-3-6 and pre-discharge screening; childhood guidelines were weaker and half named no test method.",
+         "manas": {
+          "q": "What rule do most newborn hearing guidelines recommend?",
+          "ref": "BMC Pediatr 2022"
+         },
+         "hyperLink": "https://doi.org/10.1186/s12887-022-03234-0",
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu404ha-hearing-openstax",
+       "topic": "📖 Hearing (OpenStax)",
+       "note": "Free textbook chapter.",
+       "hyperLink": "https://openstax.org/books/psychology-2e/pages/5-4-hearing",
+       "children": []
+      },
+      {
+       "id": "mdhsu404ha-brain-and-sound-openstax",
+       "topic": "📖 Brain and sound (OpenStax)",
+       "note": "Free textbook chapter.",
+       "hyperLink": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/7-3-how-does-the-brain-process-acoustic-information",
+       "children": []
+      }
+     ]
+    }
+   },
+   "part": "y4"
+  },
+  {
+   "id": "med-medicine-as-a-profession-biomedical-ethics",
+   "title": "Medicine as a Profession · In depth: Principles of biomedical ethics",
+   "look": "sunrise",
+   "layout": "side",
+   "lines": "curved",
+   "created": 1796189258102,
+   "updated": 1796189258102,
+   "library": "mbchb",
+   "deepOf": "med-medicine-as-a-profession",
+   "data": {
+    "direction": 2,
+    "nodeData": {
+     "id": "mdmapbe-root",
+     "topic": "Principles of biomedical ethics in depth",
+     "note": "The four principles in practice: consent, confidentiality, harm, fairness, truth, research, other frameworks. Study aid, reviewed by AI; doctor review in progress — confirm with your lecturer and current guidelines.",
+     "children": [
+      {
+       "id": "mdmapbe-definitions",
+       "topic": "Definitions",
+       "note": "Words to use precisely.",
+       "children": [
+        {
+         "id": "mdmapbe-principlism",
+         "topic": "Principlism",
+         "note": "Analysing cases by applying and weighing a small set of mid-level principles, rather than starting from one grand theory.",
+         "manas": {
+          "q": "What is principlism?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-prima-facie-duties",
+         "topic": "Prima facie duties",
+         "note": "Each principle binds unless it clashes with a stronger duty in that case; none automatically outranks the others.",
+         "manas": {
+          "q": "Does any of the four principles always win over the others?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-specifying-and-balancing",
+         "topic": "Specifying and balancing",
+         "note": "Specifying makes a principle concrete for the case; balancing weighs competing principles and must be justified openly.",
+         "manas": {
+          "q": "What two steps turn the principles into a decision?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdmapbe-autonomy-and-consent",
+       "topic": "Autonomy and consent",
+       "note": "Self-rule turned into daily practice.",
+       "children": [
+        {
+         "id": "mdmapbe-elements-of-valid-consent",
+         "topic": "Elements of valid consent",
+         "note": "Capacity, adequate disclosure, understanding, voluntariness (no coercion), then an actual decision or authorisation.",
+         "manas": {
+          "q": "List the elements of valid informed consent."
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-consent-is-a-process",
+         "topic": "Consent is a process",
+         "note": "An ongoing conversation, not a signature; the form only records it. Check understanding again before the procedure.",
+         "manas": {
+          "q": "Why is a signed form not the same as consent?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-what-to-disclose",
+         "topic": "What to disclose",
+         "note": "Diagnosis, nature and purpose, benefits, material risks, alternatives including doing nothing, and who will do it.",
+         "manas": {
+          "q": "What must be disclosed before consent?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-material-risk-montgomery",
+         "topic": "Material risk: Montgomery",
+         "note": "UK Supreme Court, 2015: disclose risks a reasonable person in the patient's position would see as significant, or this patient would.",
+         "manas": {
+          "q": "Which UK case set the patient-centred test for disclosure of risk?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-emergency-without-consent",
+         "topic": "Emergency without consent",
+         "note": "If a patient cannot consent and delay would cause serious harm, give only the treatment needed now, in their best interests.",
+         "manas": {
+          "q": "How far can you treat an unconscious patient without consent?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-capacity",
+         "topic": "Capacity",
+         "note": "Decision-making ability for this choice, now.",
+         "children": [
+          {
+           "id": "mdmapbe-presume-capacity",
+           "topic": "Presume capacity",
+           "note": "Adults are assumed to have capacity until shown otherwise; an unwise choice alone does not prove incapacity.",
+           "manas": {
+            "q": "Does an unwise decision mean a patient lacks capacity?"
+           },
+           "children": []
+          },
+          {
+           "id": "mdmapbe-functional-test",
+           "topic": "Functional test",
+           "note": "England's Mental Capacity Act test: can the person understand, retain, use or weigh the information, and communicate a choice? Failing one, due to a mind or brain impairment, means no capacity.",
+           "manas": {
+            "q": "What four abilities make up the functional test of capacity?"
+           },
+           "children": []
+          },
+          {
+           "id": "mdmapbe-decision-and-time-specific",
+           "topic": "Decision- and time-specific",
+           "note": "Capacity may fluctuate (delirium, intoxication) and differs by decision; reassess and wait if recovery is likely.",
+           "manas": {
+            "q": "Why is capacity described as decision-specific?"
+           },
+           "children": []
+          },
+          {
+           "id": "mdmapbe-best-interests",
+           "topic": "Best interests",
+           "note": "Without capacity, act in best interests: consider past wishes, values, family views and least restrictive option.",
+           "manas": {
+            "q": "How do you decide for an adult who lacks capacity?"
+           },
+           "children": []
+          },
+          {
+           "id": "mdmapbe-competent-refusal",
+           "topic": "Competent refusal",
+           "note": "An adult with capacity may refuse any treatment, even life-saving; record the discussion and keep offering care.",
+           "manas": {
+            "q": "Can a competent adult refuse life-saving treatment?"
+           },
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "mdmapbe-children-and-young-people",
+         "topic": "Children and young people",
+         "note": "Involve them at every age.",
+         "children": [
+          {
+           "id": "mdmapbe-assent-versus-consent",
+           "topic": "Assent versus consent",
+           "note": "Assent is a child's agreement without legal authority; seek it from children able to understand, alongside parental consent.",
+           "manas": {
+            "q": "What is the difference between assent and consent?"
+           },
+           "children": []
+          },
+          {
+           "id": "mdmapbe-gillick-competence-uk",
+           "topic": "Gillick competence (UK)",
+           "note": "House of Lords, 1985: a child under 16 who fully understands a proposed treatment can consent to it without parents.",
+           "manas": {
+            "q": "What makes a child under 16 Gillick competent?"
+           },
+           "children": []
+          },
+          {
+           "id": "mdmapbe-fraser-criteria",
+           "topic": "Fraser criteria",
+           "note": "From the same case, for contraception advice to under-16s without parents: understands it, won't tell parents, likely to have sex anyway, health would suffer, best interests.",
+           "manas": {
+            "q": "What are the Fraser criteria used for?"
+           },
+           "children": []
+          },
+          {
+           "id": "mdmapbe-refusal-by-a-minor",
+           "topic": "Refusal by a minor",
+           "note": "In the UK a competent minor's refusal of life-saving care may be overridden by a court; consent and refusal are not symmetrical.",
+           "manas": {
+            "q": "Can a competent minor's refusal be overridden in the UK?"
+           },
+           "children": []
+          },
+          {
+           "id": "mdmapbe-kenya-age-of-majority",
+           "topic": "Kenya: age of majority",
+           "note": "Kenya's Constitution defines an adult as 18 or over; for younger patients involve parents or guardians and follow local law.",
+           "manas": {
+            "q": "At what age is a person an adult under Kenya's Constitution?"
+           },
+           "children": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "mdmapbe-confidentiality-and-its-limi",
+       "topic": "Confidentiality and its limits",
+       "note": "Trust makes honest histories possible.",
+       "children": [
+        {
+         "id": "mdmapbe-why-it-matters",
+         "topic": "Why it matters",
+         "note": "Without trust patients hide symptoms, avoid testing and miss care, harming themselves and, with infections, others.",
+         "manas": {
+          "q": "Why does confidentiality protect public health as well as patients?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-sharing-for-direct-care",
+         "topic": "Sharing for direct care",
+         "note": "Sharing within the treating team on a need-to-know basis is expected; tell patients this happens.",
+         "manas": {
+          "q": "When is sharing within the team acceptable?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-lawful-exceptions",
+         "topic": "Lawful exceptions",
+         "note": "Consent, a legal duty (court order, notifiable disease) or overriding public interest such as risk of serious harm to others.",
+         "manas": {
+          "q": "Name three justifications for breaching confidentiality."
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-tarasoff-case",
+         "topic": "Tarasoff case",
+         "note": "California, 1976: a therapist's duty to protect an identified person threatened by a patient can outweigh confidentiality.",
+         "manas": {
+          "q": "Which US case set a duty to protect third parties?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-disclose-the-minimum",
+         "topic": "Disclose the minimum",
+         "note": "Share only what is needed, with the right person; try to get consent or tell the patient first unless that raises risk.",
+         "manas": {
+          "q": "How much should you disclose when breaching confidentiality?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-duty-continues-after-death",
+         "topic": "Duty continues after death",
+         "note": "Confidentiality does not end when the patient dies, though some disclosures (e.g. to inquests) are allowed.",
+         "manas": {
+          "q": "Does confidentiality end when the patient dies?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdmapbe-beneficence-and-non-malefice",
+       "topic": "Beneficence and non-maleficence",
+       "note": "Doing good and avoiding harm.",
+       "children": [
+        {
+         "id": "mdmapbe-positive-versus-negative-dut",
+         "topic": "Positive versus negative duty",
+         "note": "Beneficence asks us to act for benefit; non-maleficence forbids causing harm. Not harming is usually the stricter duty.",
+         "manas": {
+          "q": "Which is usually stricter: beneficence or non-maleficence?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-paternalism",
+         "topic": "Paternalism",
+         "note": "Overriding a person's wishes for their own good; hard paternalism over a capable choice is rarely justified.",
+         "manas": {
+          "q": "What is medical paternalism?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-double-effect-conditions",
+         "topic": "Double effect conditions",
+         "note": "Act is good or neutral; only the good effect is intended; the bad effect is not the means; the good outweighs the bad.",
+         "manas": {
+          "q": "List the four conditions of the doctrine of double effect."
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-withholding-versus-withdrawi",
+         "topic": "Withholding versus withdrawing",
+         "note": "Much ethical and UK guidance treats stopping a treatment as no different from not starting it, if the reasons are the same.",
+         "manas": {
+          "q": "Is withdrawing treatment ethically different from withholding it?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-futility",
+         "topic": "Futility",
+         "note": "Treatment that cannot achieve its physiological aim need not be offered; value-based 'futility' needs shared discussion.",
+         "manas": {
+          "q": "Must a doctor provide treatment that cannot work?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-dnacpr-decisions",
+         "topic": "DNACPR decisions",
+         "note": "Made in advance about CPR only; other care continues. Discuss with the patient or family and record clearly.",
+         "manas": {
+          "q": "Does a DNACPR order mean stopping other treatment?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdmapbe-justice-and-resources",
+       "topic": "Justice and resources",
+       "note": "Fair shares when there is not enough.",
+       "children": [
+        {
+         "id": "mdmapbe-distributive-theories",
+         "topic": "Distributive theories",
+         "note": "Egalitarian (equal access), utilitarian (most benefit), libertarian (free choice and markets), and needs-based views.",
+         "manas": {
+          "q": "Name four theories of distributive justice."
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-macro-versus-micro-allocatio",
+         "topic": "Macro versus micro allocation",
+         "note": "Macro: governments set budgets and benefit packages. Micro: clinicians choose among patients at the bedside.",
+         "manas": {
+          "q": "Distinguish macro- from micro-allocation."
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-allocation-tools",
+         "topic": "Allocation tools",
+         "note": "Triage by urgency and benefit, waiting lists, and cost-effectiveness measures such as cost per QALY.",
+         "manas": {
+          "q": "Name three tools used to allocate scarce health resources."
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-irrelevant-criteria",
+         "topic": "Irrelevant criteria",
+         "note": "Social status, wealth, ethnicity, religion or personal liking must not decide who gets care.",
+         "manas": {
+          "q": "Which factors must not influence allocation of care?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdmapbe-truth-telling",
+       "topic": "Truth-telling",
+       "note": "Honesty, delivered with care.",
+       "children": [
+        {
+         "id": "mdmapbe-breaking-bad-news-spikes",
+         "topic": "Breaking bad news: SPIKES",
+         "note": "Setting, Perception, Invitation, Knowledge, Emotions with empathy, Strategy and summary (Baile and colleagues, 2000).",
+         "manas": {
+          "q": "What does SPIKES stand for?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-right-not-to-know",
+         "topic": "Right not to know",
+         "note": "Some patients prefer not to hear details; ask how much they want, and respect that wish.",
+         "manas": {
+          "q": "How do you respect a patient's wish not to know?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-family-asks-you-to-hide",
+         "topic": "Family asks you to hide",
+         "note": "Explore their fears and cultural reasons, but the capable patient has the right to their own information.",
+         "manas": {
+          "q": "Relatives ask you not to tell the patient their diagnosis — what do you do?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-therapeutic-privilege",
+         "topic": "Therapeutic privilege",
+         "note": "Withholding information because telling would cause serious harm; very narrow and never just to avoid upset.",
+         "manas": {
+          "q": "When, if ever, can information be withheld from a patient?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdmapbe-research-ethics",
+       "topic": "Research ethics",
+       "note": "Protecting people who take part in research.",
+       "children": [
+        {
+         "id": "mdmapbe-tuskegee-study",
+         "topic": "Tuskegee study",
+         "note": "US Public Health Service, 1932–1972: Black men with syphilis left untreated even after penicillin; a trigger for the Belmont Report.",
+         "manas": {
+          "q": "Which US study helped prompt the Belmont Report?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-belmont-report-1979",
+         "topic": "Belmont Report (1979)",
+         "note": "US principles: respect for persons, beneficence and justice, applied as consent, risk–benefit review and fair selection.",
+         "manas": {
+          "q": "What three principles does the Belmont Report set out?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-helsinki-core-ideas",
+         "topic": "Helsinki core ideas",
+         "note": "Participants' wellbeing comes before science; independent ethics review; placebo controls only in limited circumstances.",
+         "manas": {
+          "q": "Under Helsinki, what comes before the interests of science?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-cioms-guidelines",
+         "topic": "CIOMS guidelines",
+         "note": "International guidance (2016 version) for health research, with attention to low-resource settings and community engagement.",
+         "manas": {
+          "q": "Which international guidelines focus on research ethics in low-resource settings?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-ethics-committees",
+         "topic": "Ethics committees",
+         "note": "IRBs (US) or ERCs review protocols, consent forms and risks before a study starts and monitor it after.",
+         "manas": {
+          "q": "What does a research ethics committee review?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-equipoise",
+         "topic": "Equipoise",
+         "note": "Genuine uncertainty about which arm is better makes randomising patients ethical.",
+         "manas": {
+          "q": "Why is equipoise needed to run a trial?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-vulnerable-participants",
+         "topic": "Vulnerable participants",
+         "note": "Children, prisoners, people lacking capacity or in poverty need extra safeguards against coercion and exploitation.",
+         "manas": {
+          "q": "Which research participants need extra protection?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdmapbe-other-frameworks",
+       "topic": "Other frameworks",
+       "note": "More ways to reason through a case.",
+       "children": [
+        {
+         "id": "mdmapbe-deontology",
+         "topic": "Deontology",
+         "note": "Duty-based (Kant): some acts are right or wrong in themselves; treat people as ends, never merely as means.",
+         "manas": {
+          "q": "Which theory says to treat persons as ends, never merely as means?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-consequentialism",
+         "topic": "Consequentialism",
+         "note": "Judge acts by outcomes; utilitarianism (Bentham, Mill) seeks the greatest good for the greatest number.",
+         "manas": {
+          "q": "How does utilitarianism judge an action?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-virtue-ethics",
+         "topic": "Virtue ethics",
+         "note": "Asks what a good doctor would do: honesty, compassion, courage and practical wisdom (Aristotle).",
+         "manas": {
+          "q": "Which framework focuses on the character of the doctor?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-using-the-four-boxes",
+         "topic": "Using the four boxes",
+         "note": "Start with medical facts, then patient wishes, quality of life, then context (family, law, cost) before weighing.",
+         "manas": {
+          "q": "In what order are the four boxes usually worked through?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdmapbe-worked-dilemmas",
+       "topic": "Worked dilemmas",
+       "note": "Apply, don't just recite.",
+       "children": [
+        {
+         "id": "mdmapbe-adult-refuses-blood",
+         "topic": "Adult refuses blood",
+         "note": "A capable Jehovah's Witness declining transfusion: confirm capacity and no coercion, offer alternatives, respect refusal.",
+         "manas": {
+          "q": "How do you manage a capable adult refusing blood?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-child-needs-blood-urgently",
+         "topic": "Child needs blood urgently",
+         "note": "Parents refuse for a child in danger: give life-saving care in an emergency; otherwise seek senior and legal help.",
+         "manas": {
+          "q": "Parents refuse blood for their child in an emergency — what principle guides you?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-patient-threatens-someone",
+         "topic": "Patient threatens someone",
+         "note": "Real risk of serious harm to an identifiable person can justify telling the person at risk or police.",
+         "manas": {
+          "q": "When can a threat by a patient justify breaching confidentiality?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-one-icu-bed-two-patients",
+         "topic": "One ICU bed, two patients",
+         "note": "Decide by clinical need and likely benefit using agreed criteria, not by status or who arrived with influence.",
+         "manas": {
+          "q": "What criteria guide choosing between two patients for one ICU bed?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdmapbe-exam-pearls",
+       "topic": "Exam pearls",
+       "note": "Quick wins.",
+       "children": [
+        {
+         "id": "mdmapbe-name-the-principle",
+         "topic": "Name the principle",
+         "note": "In each OSCE answer, state which principles conflict and how you balanced them.",
+         "manas": {
+          "q": "What should every ethics OSCE answer state?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-capacity-is-not-agreement",
+         "topic": "Capacity is not agreement",
+         "note": "Assess capacity by the process of deciding, not by whether the patient agrees with you.",
+         "manas": {
+          "q": "Is a patient who disagrees with you lacking capacity?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-document-everything",
+         "topic": "Document everything",
+         "note": "Record capacity findings, information given, questions, decision and who was present.",
+         "manas": {
+          "q": "What should be documented after a consent discussion?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdmapbe-around-the-world",
+       "topic": "🌍 Around the world",
+       "note": "How guidance compares; Kenya first.",
+       "children": [
+        {
+         "id": "mdmapbe-kenya-right-to-health",
+         "topic": "Kenya: right to health",
+         "note": "Article 43 of the 2010 Constitution gives everyone the right to the highest attainable standard of health, including emergency treatment.",
+         "manas": {
+          "q": "Which article of Kenya's Constitution gives the right to health?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-kenya-kmpdc-code",
+         "topic": "Kenya: KMPDC code",
+         "note": "The KMPDC Code of Professional Conduct and Discipline sets the consent, confidentiality and conduct duties for Kenyan doctors.",
+         "manas": {
+          "q": "Which code sets ethical duties for Kenyan doctors?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-kenya-research-approval",
+         "topic": "Kenya: research approval",
+         "note": "Research needs approval from an accredited ethics review committee and a research licence from NACOSTI.",
+         "manas": {
+          "q": "Which two approvals does health research in Kenya need?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdmapbe-uk-gmc-guidance",
+         "topic": "UK: GMC guidance",
+         "note": "GMC 'Decision making and consent' (2020) and confidentiality guidance shape UK practice, with the Montgomery test.",
+         "manas": {
+          "q": "Which GMC guidance covers consent in the UK?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdmapbe-latest-research",
+       "topic": "🆕 Latest research",
+       "note": "Papers read 2026-12-02.",
+       "manas": {
+        "checked": "2026-12-02"
+       },
+       "children": [
+        {
+         "id": "mdmapbe-helsinki-2024-revision",
+         "topic": "Helsinki 2024 revision",
+         "note": "A review of the 2024 update: 'participants' replaces 'subjects', dual review for cross-border work, data and community duties; gaps remain on AI.",
+         "manas": {
+          "q": "What word replaced 'subjects' in the 2024 Declaration of Helsinki?",
+          "ref": "Postgrad Med J 2025"
+         },
+         "hyperLink": "https://doi.org/10.1093/postmj/qgae181",
+         "children": []
+        },
+        {
+         "id": "mdmapbe-children-consent-and-assent",
+         "topic": "Children: consent and assent",
+         "note": "A literature review agrees children should be involved in decisions, but when a child can consent alone stays disputed.",
+         "manas": {
+          "q": "What remains disputed about children's consent, per the 2023 review?",
+          "ref": "Br Med Bull 2023"
+         },
+         "hyperLink": "https://doi.org/10.1093/bmb/ldac038",
+         "children": []
+        },
+        {
+         "id": "mdmapbe-teach-back-for-consent",
+         "topic": "Teach-back for consent",
+         "note": "A review found teach-back helps understanding in medicine; surgical consent evidence is limited to a few early trials.",
+         "manas": {
+          "q": "How strong is the evidence for teach-back in surgical consent?",
+          "ref": "Patient Saf Surg 2022"
+         },
+         "hyperLink": "https://doi.org/10.1186/s13037-022-00322-z",
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdmapbe-ethical-dilemmas-openstax",
+       "topic": "📖 Ethical dilemmas (OpenStax)",
+       "hyperLink": "https://openstax.org/books/medical-surgical-nursing/pages/5-1-clinical-judgment-and-ethical-dilemmas",
        "children": []
       }
      ]

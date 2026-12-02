@@ -46,16 +46,16 @@
    "icon": "📿",
    "file": "lib-bdds.json",
    "root": "bdds-root",
-   "meta": "449 maps · 29,033 ideas · 21.3 MB · 27 series + index",
-   "parts": 28,
+   "meta": "462 maps · 29,734 ideas · 21.9 MB · 29 series + index",
+   "parts": 30,
    "about": {
     "by": "HH Bhakti Dhira Damodara Swami (classes, Vrindavan); maps by Manas with Maharaj’s agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
     "review": "more on the way · summaries: review in progress",
     "date": "6 Oct 2026"
    },
-   "v": 1796013149,
-   "whatsNew": "New series: Sri Brhad-Bhagavatamrta — Wonderful Qualities of Hanumana (Nashik 2023): Narada's search, Hanuman's power, his greed for service and Lanka. Tap Maharaj → Sri Brhad-Bhagavatamrta. Also new: Chanting the Holy Name — 24 talks on the holy name (2018–2026): Ajamila, the ten offences, attentive japa, Haridasa Thakura's faith, and the Florianopolis retreat. Tap Maharaj → Chanting the Holy Name. Also new: Prema Bhakti Candrika (31 classes), Vaisnava Etiquette (4), Damodarastakam (8).",
+   "v": 1796186323,
+   "whatsNew": "New series: Teachings of Srila Bhaktisiddhanta Sarasvati Thakura — 6 classes: his sayings explained one by one (a path set with thorns, chant loudly and shun gossip, chanting the name is bhakti, true mercy and looking within; 2021), plus his stories and how to follow him (2024–25). Tap Maharaj → Teachings of Bhaktisiddhanta. Also new: 12 Qualities of a Spiritual Warrior (5), Sri Brhad-Bhagavatamrta, Chanting the Holy Name (24), Prema Bhakti Candrika (31), Vaisnava Etiquette (4), Damodarastakam (8).",
    "split": "lib-bdds-index.json",
    "short": "Maharaj",
    "reviewCap": 4000
@@ -128,7 +128,7 @@
    "icon": "🩺",
    "file": "lib-mbchb.json",
    "root": "med-root",
-   "meta": "118 maps · 11,119 ideas · 5.8 MB · 6 years",
+   "meta": "124 maps · 11,576 ideas · 6.0 MB · 6 years",
    "about": {
     "by": "Manas, for Kenyan MBChB students (University of Nairobi course structure)",
     "from": "Course list from the UoN programme; key facts drafted with AI and checked twice by AI; OpenStax, Kenya MoH and WHO links",
@@ -136,8 +136,8 @@
     "date": "28 Sep 2026"
    },
    "parts": 6,
-   "v": 1796016501,
-   "whatsNew": "4 new in-depth topics (Year 4): hypertension, describing and classifying fractures, mental state examination, surgical infections and sepsis; newest research added to neonatal resuscitation and medicolegal practice",
+   "v": 1796189258,
+   "whatsNew": "6 new in-depth topics: vision and optics, hearing tests, biomedical ethics, other antibiotics, cervical screening, bone marrow failure",
    "split": "lib-mbchb-index.json",
    "short": "Med"
   },
