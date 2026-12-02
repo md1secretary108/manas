@@ -46,16 +46,16 @@
    "icon": "📿",
    "file": "lib-bdds.json",
    "root": "bdds-root",
-   "meta": "462 maps · 29,734 ideas · 21.9 MB · 29 series + index",
-   "parts": 30,
+   "meta": "449 maps · 29,033 ideas · 21.3 MB · 27 series + index",
+   "parts": 28,
    "about": {
     "by": "HH Bhakti Dhira Damodara Swami (classes, Vrindavan); maps by Manas with Maharaj’s agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
     "review": "more on the way · summaries: review in progress",
     "date": "6 Oct 2026"
    },
-   "v": 1796186323,
-   "whatsNew": "New series: Teachings of Srila Bhaktisiddhanta Sarasvati Thakura — 6 classes: his sayings explained one by one (a path set with thorns, chant loudly and shun gossip, chanting the name is bhakti, true mercy and looking within; 2021), plus his stories and how to follow him (2024–25). Tap Maharaj → Teachings of Bhaktisiddhanta. Also new: 12 Qualities of a Spiritual Warrior (5), Sri Brhad-Bhagavatamrta, Chanting the Holy Name (24), Prema Bhakti Candrika (31), Vaisnava Etiquette (4), Damodarastakam (8).",
+   "v": 1796013149,
+   "whatsNew": "New series: Sri Brhad-Bhagavatamrta — Wonderful Qualities of Hanumana (Nashik 2023): Narada's search, Hanuman's power, his greed for service and Lanka. Tap Maharaj → Sri Brhad-Bhagavatamrta. Also new: Chanting the Holy Name — 24 talks on the holy name (2018–2026): Ajamila, the ten offences, attentive japa, Haridasa Thakura's faith, and the Florianopolis retreat. Tap Maharaj → Chanting the Holy Name. Also new: Prema Bhakti Candrika (31 classes), Vaisnava Etiquette (4), Damodarastakam (8).",
    "split": "lib-bdds-index.json",
    "short": "Maharaj",
    "reviewCap": 4000
@@ -87,16 +87,16 @@
    "icon": "🪔",
    "file": "lib-bps.json",
    "root": "bps-root",
-   "meta": "32 maps · 2,801 ideas · 1.8 MB · 5 series + index",
-   "parts": 6,
+   "meta": "28 maps · 2,513 ideas · 1.6 MB · 4 series + index",
+   "parts": 5,
    "about": {
     "by": "HH Bhakti Padma Saurabha Pracharaka Swami, formerly HG Kamal Lochan Prabhu (classes); maps by Manas with his agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
     "review": "more on the way · summaries: review in progress",
     "date": "24 Nov 2026"
    },
-   "v": 1796196475,
-   "whatsNew": "⏳ New maps are waiting for review — they go live once a reviewer has checked the open points",
+   "v": 1796023842,
+   "whatsNew": "New series: Srimad Bhagavatam Canto 5 and Canto 6 classes given as HG Kamal Lochan Prabhu, 12 classes — Priyavrata to the hellish planets; Yamaraja's teaching, Daksa's prayers, Indra's sin, Citraketu and Damodara (30 Nov)",
    "split": "lib-bps-index.json",
    "short": "BPS"
   },
