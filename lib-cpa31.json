@@ -10,8 +10,8 @@
    "look": "ocean",
    "layout": "side",
    "lines": "curved",
-   "created": 1795838450943,
-   "updated": 1795838450943,
+   "created": 1796183724208,
+   "updated": 1796183724208,
    "library": "cpa31",
    "data": {
     "direction": 2,
@@ -145,8 +145,8 @@
    "look": "ocean",
    "layout": "side",
    "lines": "curved",
-   "created": 1795838450943,
-   "updated": 1795838450943,
+   "created": 1796183724208,
+   "updated": 1796183724208,
    "library": "cpa31",
    "data": {
     "direction": 2,
@@ -2286,8 +2286,8 @@
    "look": "ocean",
    "layout": "side",
    "lines": "curved",
-   "created": 1795838450943,
-   "updated": 1795838450943,
+   "created": 1796183724208,
+   "updated": 1796183724208,
    "library": "cpa31",
    "data": {
     "direction": 2,
@@ -2297,12 +2297,12 @@
      "icons": [
       "🧭"
      ],
-     "note": "What makes a leader effective: the traits and skills examiners expect you to list, eight leadership styles with their features, strengths and weaknesses, how a leader sets strategic direction, transactional versus transformational leadership, conflict resolution and ethics. Structure follows the CA31 tutorial notes shared by the reviewer (Topic 6); explanations are Manas's own words. Deeper points added 4 Nov 2026 checked against: Situational leadership theory, Thomas–Kilmann Conflict Mode Instrument, Transformational leadership and SMART criteria (en.wikipedia.org, read 4 Nov 2026). Explanations are Manas's own words, drafted with AI from CA31 tutorial notes shared by a practising accountant; his review is in progress. Spot a mistake? Select the bubble and tap Report.",
+     "note": "What makes a leader effective: the traits and skills examiners expect you to list, eight leadership styles with their features, strengths and weaknesses, how a leader sets strategic direction, transactional versus transformational leadership, conflict resolution and ethics. Structure follows the CA31 tutorial notes shared by the reviewer (Topic 6); explanations are Manas's own words. Deeper points added 4 Nov 2026 checked against: Situational leadership theory, Thomas–Kilmann Conflict Mode Instrument, Transformational leadership and SMART criteria (en.wikipedia.org, read 4 Nov 2026). Deeper points 2 Dec 2026 checked against: Trait leadership, Great man theory, Emotional intelligence (Goleman's model), Full range leadership model, Transactional leadership, Ethics and Anti-Corruption Commission (en.wikipedia.org) and the Constitution of Kenya 2010 Chapter 6 (en.wikisource.org), read 2 Dec 2026. Examples are illustrations. Explanations are Manas's own words, drafted with AI from CA31 tutorial notes shared by a practising accountant; his review is in progress. Spot a mistake? Select the bubble and tap Report.",
      "children": [
       {
        "id": "cpa31-t06-s1",
        "topic": "6.1 Leadership traits",
-       "note": "Traits are the personal qualities that make someone effective at guiding others. The exam favourite is 'discuss six traits of an effective leader' — know six with a one-line explanation each and why traits matter.",
+       "note": "Traits are the personal qualities that make someone effective at guiding others. The exam favourite is 'discuss six traits of an effective leader' — know six with a one-line explanation each and why traits matter. Also searched as: leadership traits / qualities of a leader / trait theory / great man theory / emotional intelligence / EQ / EI / Goleman / Stogdill.",
        "icons": [
         "🪪"
        ],
@@ -2465,6 +2465,70 @@
           "topics": [
            "Traits",
            "Worked example: integrity"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t06-s1-11",
+         "topic": "Origins: from \"great man\" to traits",
+         "note": "The idea that leaders are born goes back to Thomas Carlyle's 1840 lectures on heroes. Trait theory tried to pin down the qualities such people share. Name this origin before listing traits; it shows the examiner where the approach comes from.",
+         "manas": {
+          "q": "Where did the trait approach to leadership come from?",
+          "orbit": {
+           "ref": "6.1",
+           "tag": "Traits"
+          },
+          "topics": [
+           "Traits",
+           "Origins: from \"great man\" to traits"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t06-s1-12",
+         "topic": "Stogdill's 1948 review",
+         "note": "Ralph Stogdill reviewed many trait studies in 1948 and found that a person who leads well in one situation may not lead in another. Traits still mattered, but the situation did too; this pushed research toward behaviour and situational theories.",
+         "manas": {
+          "q": "What did Stogdill's 1948 review conclude about leadership traits?",
+          "orbit": {
+           "ref": "6.1",
+           "tag": "Traits"
+          },
+          "topics": [
+           "Traits",
+           "Stogdill's 1948 review"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t06-s1-13",
+         "topic": "Emotional intelligence: five parts",
+         "note": "Daniel Goleman's model splits emotional intelligence into five parts: self-awareness, self-regulation, motivation, empathy and social skill. Using the five parts turns a one-line trait into a full, well-explained point.",
+         "manas": {
+          "q": "Name the five parts of emotional intelligence in Goleman's model.",
+          "orbit": {
+           "ref": "6.1",
+           "tag": "Traits"
+          },
+          "topics": [
+           "Traits",
+           "Emotional intelligence: five parts"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t06-s1-14",
+         "topic": "Worked example: decisiveness",
+         "note": "Illustration: fuel prices jump overnight and a distribution manager re-plans delivery routes and informs customers the same morning, instead of waiting a week for a meeting. Lorries keep moving and customers know what to expect.",
+         "manas": {
+          "q": "Give a workplace example of decisiveness as a leadership trait.",
+          "orbit": {
+           "ref": "6.1",
+           "tag": "Traits"
+          },
+          "topics": [
+           "Traits",
+           "Worked example: decisiveness"
           ]
          }
         }
@@ -3142,7 +3206,7 @@
       {
        "id": "cpa31-t06-s5",
        "topic": "6.5 Transactional vs transformational",
-       "note": "A classic compare-and-contrast question. Answer it as a table with six aspects: focus, approach, time horizon, employee development, relationship, example.",
+       "note": "A classic compare-and-contrast question. Answer it as a table with six aspects: focus, approach, time horizon, employee development, relationship, example. Also searched as: transactional leadership / transformational leadership / full range leadership / laissez-faire / laissez faire / contingent reward / management by exception / four Is / Bass / Burns.",
        "icons": [
         "⚖️"
        ],
@@ -3305,6 +3369,54 @@
           "topics": [
            "Styles",
            "Worked example: both together"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t06-s5-11",
+         "topic": "Full range model: three styles",
+         "note": "Bernard Bass and Bruce Avolio (1991) placed leadership on one range: laissez-faire (leader stays out, no real leadership), then transactional, then transformational. Adding the laissez-faire end makes a comparison answer more complete.",
+         "manas": {
+          "q": "What three styles make up the full range leadership model?",
+          "orbit": {
+           "ref": "6.5",
+           "tag": "Styles"
+          },
+          "topics": [
+           "Styles",
+           "Full range model: three styles"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t06-s5-12",
+         "topic": "Two transactional tools",
+         "note": "Contingent reward: reward is promised and given for agreed effort or results. Management by exception: the leader steps in only when something goes wrong, either watching for errors (active) or waiting until problems appear (passive).",
+         "manas": {
+          "q": "Name and explain the two main behaviours of transactional leadership.",
+          "orbit": {
+           "ref": "6.5",
+           "tag": "Styles"
+          },
+          "topics": [
+           "Styles",
+           "Two transactional tools"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t06-s5-13",
+         "topic": "Common mistake: charisma is not enough",
+         "note": "Being popular or a strong speaker does not make a leader transformational. The test is the result: do followers grow, think for themselves and help change the organisation? Answer with behaviours (the four I's), not personality.",
+         "manas": {
+          "q": "Why is charisma alone not proof of transformational leadership?",
+          "orbit": {
+           "ref": "6.5",
+           "tag": "Styles"
+          },
+          "topics": [
+           "Styles",
+           "Common mistake: charisma is not enough"
           ]
          }
         }
@@ -3512,7 +3624,7 @@
       {
        "id": "cpa31-t06-s7",
        "topic": "6.7 Ethics in leadership",
-       "note": "Six principles — honesty, integrity, fairness, accountability, respect, role modelling — and four reasons they matter: trust, reputation, avoiding legal and ethical trouble, and an ethical workplace culture.",
+       "note": "Six principles — honesty, integrity, fairness, accountability, respect, role modelling — and four reasons they matter: trust, reputation, avoiding legal and ethical trouble, and an ethical workplace culture. Also searched as: ethical leadership / leadership ethics / integrity / Chapter Six / Chapter 6 / Leadership and Integrity Act / EACC / conflict of interest / accountability.",
        "icons": [
         "🕊️"
        ],
@@ -3677,6 +3789,70 @@
            "How to score a \"discuss\" point"
           ]
          }
+        },
+        {
+         "id": "cpa31-t06-s7-11",
+         "topic": "Kenya: Chapter Six of the Constitution",
+         "note": "Chapter Six of the Constitution of Kenya 2010 treats authority given to a State officer as a public trust, held to serve citizens and not to rule them. Its principles include integrity-based selection, objectivity, declaring personal interests and accountability to the public (check the current text).",
+         "manas": {
+          "q": "How does Chapter Six of Kenya's Constitution describe a State officer's authority?",
+          "orbit": {
+           "ref": "6.7",
+           "tag": "Ethics"
+          },
+          "topics": [
+           "Ethics",
+           "Kenya: Chapter Six of the Constitution"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t06-s7-12",
+         "topic": "Enforcing it: Act and Commission",
+         "note": "The Leadership and Integrity Act 2012 puts Chapter Six into practice, and the Ethics and Anti-Corruption Commission (EACC) oversees it; its commissioners themselves sign a Leadership and Integrity Code. Citing a real law lifts an ethics answer.",
+         "manas": {
+          "q": "Which Kenyan law and body put Chapter Six's leadership rules into effect?",
+          "orbit": {
+           "ref": "6.7",
+           "tag": "Ethics"
+          },
+          "topics": [
+           "Ethics",
+           "Enforcing it: Act and Commission"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t06-s7-13",
+         "topic": "Worked example: conflict of interest",
+         "note": "Illustration: a procurement officer's brother owns a firm bidding for a county tender. The ethical course is to declare the interest in writing and step out of the evaluation. Hiding it, even if the brother's bid is the best, breaks trust and the law.",
+         "manas": {
+          "q": "What should a leader do when a relative's firm bids for a tender they evaluate?",
+          "orbit": {
+           "ref": "6.7",
+           "tag": "Ethics"
+          },
+          "topics": [
+           "Ethics",
+           "Worked example: conflict of interest"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t06-s7-14",
+         "topic": "A quick test for a hard choice",
+         "note": "Before deciding, ask: would I be comfortable if this decision and my reasons were reported in tomorrow's newspaper, and would I accept it if someone did it to me? A 'no' to either signals an ethical problem worth stopping for.",
+         "manas": {
+          "q": "Give a simple test a leader can use to check whether a decision is ethical.",
+          "orbit": {
+           "ref": "6.7",
+           "tag": "Ethics"
+          },
+          "topics": [
+           "Ethics",
+           "A quick test for a hard choice"
+          ]
+         }
         }
        ],
        "manas": {
@@ -3803,8 +3979,8 @@
    "look": "ocean",
    "layout": "side",
    "lines": "curved",
-   "created": 1795838450943,
-   "updated": 1795838450943,
+   "created": 1796183724208,
+   "updated": 1796183724208,
    "library": "cpa31",
    "data": {
     "direction": 2,
@@ -3814,7 +3990,7 @@
      "icons": [
       "💡"
      ],
-     "note": "How new ventures start and grow: entrepreneurs and their types, intrapreneurship, the entrepreneurial development process, creativity versus innovation, sourcing and generating business ideas, writing a business plan (structure and critical risks) and protecting ideas through intellectual property in Kenya. Examiners ask for lists of six, process steps, and compare-and-contrast answers. Structure follows the CA31 tutorial notes shared by the reviewer (Chapter 7); explanations are Manas's own words. Deeper points added 18 Nov 2026 checked against: Intrapreneurship, Creative destruction, Creativity, Brainstorming, Synectics, Disruptive innovation, Diffusion of innovations, TRIPS Agreement, Passing off, Kenya Industrial Property Institute (en.wikipedia.org) and KIPI's Patents and FAQs pages (kipi.go.ke), read 18 Nov 2026. Deeper points 28 Nov 2026: worked examples and common mistakes in our own words (figures are illustrations, recomputed 28 Nov 2026). Explanations are Manas's own words, drafted with AI from CA31 tutorial notes shared by a practising accountant; his review is in progress. Spot a mistake? Select the bubble and tap Report.",
+     "note": "How new ventures start and grow: entrepreneurs and their types, intrapreneurship, the entrepreneurial development process, creativity versus innovation, sourcing and generating business ideas, writing a business plan (structure and critical risks) and protecting ideas through intellectual property in Kenya. Examiners ask for lists of six, process steps, and compare-and-contrast answers. Structure follows the CA31 tutorial notes shared by the reviewer (Chapter 7); explanations are Manas's own words. Deeper points added 18 Nov 2026 checked against: Intrapreneurship, Creative destruction, Creativity, Brainstorming, Synectics, Disruptive innovation, Diffusion of innovations, TRIPS Agreement, Passing off, Kenya Industrial Property Institute (en.wikipedia.org) and KIPI's Patents and FAQs pages (kipi.go.ke), read 18 Nov 2026. Deeper points 28 Nov 2026: worked examples and common mistakes in our own words (figures are illustrations, recomputed 28 Nov 2026). Deeper points 2 Dec 2026: Business plan and Elevator pitch (en.wikipedia.org), read 2 Dec 2026; worked examples are illustrations in our own words. Explanations are Manas's own words, drafted with AI from CA31 tutorial notes shared by a practising accountant; his review is in progress. Spot a mistake? Select the bubble and tap Report.",
      "children": [
       {
        "id": "cpa31-t07-s1",
@@ -4688,7 +4864,7 @@
       {
        "id": "cpa31-t07-s6",
        "topic": "7.6 Business ideas and their sources",
-       "note": "An idea is only a business idea when it can earn money. Know its five qualities and eight sources.",
+       "note": "An idea is only a business idea when it can earn money. Know its five qualities and eight sources. Also searched as: business ideas / sources of business ideas / business opportunity / idea screening / value proposition.",
        "icons": [
         "🔦"
        ],
@@ -4803,6 +4979,70 @@
           "topics": [
            "Ideas",
            "Common mistake: liking an idea"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t07-s6-8",
+         "topic": "Why: ideas start from problems",
+         "note": "Most good business ideas begin with a problem people already have and would pay to solve. The eight sources are simply places where such problems show up: at work, in hobbies, from family, in shops and in the news. Say this before listing them.",
+         "manas": {
+          "q": "Why do the sources of business ideas usually point to problems?",
+          "orbit": {
+           "ref": "7.6",
+           "tag": "Ideas"
+          },
+          "topics": [
+           "Ideas",
+           "Why: ideas start from problems"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t07-s6-9",
+         "topic": "Idea vs opportunity",
+         "note": "An idea becomes an opportunity only when there is real demand, the timing is right and the resources to act are within reach. Many ideas never become opportunities, so the entrepreneur must screen them before investing.",
+         "manas": {
+          "q": "What turns a business idea into a business opportunity?",
+          "orbit": {
+           "ref": "7.6",
+           "tag": "Ideas"
+          },
+          "topics": [
+           "Ideas",
+           "Idea vs opportunity"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t07-s6-10",
+         "topic": "Worked example: distribution channels",
+         "note": "Illustration: a hardware-shop attendant notices that customers keep asking for small solar lamps the shop does not stock. Seeing repeat unmet requests in a sales channel is the source; the idea is to supply those lamps to local shops.",
+         "manas": {
+          "q": "How can working in a distribution channel give someone a business idea?",
+          "orbit": {
+           "ref": "7.6",
+           "tag": "Ideas"
+          },
+          "topics": [
+           "Ideas",
+           "Worked example: distribution channels"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t07-s6-11",
+         "topic": "Quick screen before testing",
+         "note": "Three simple checks: market (who will pay, and how many?), money (what will it cost to start, and when does it pay back?), and fit (do I have the skills and contacts?). An idea that fails one check needs rethinking before it is tested.",
+         "manas": {
+          "q": "Give three quick checks for screening a business idea.",
+          "orbit": {
+           "ref": "7.6",
+           "tag": "Ideas"
+          },
+          "topics": [
+           "Ideas",
+           "Quick screen before testing"
           ]
          }
         }
@@ -5187,7 +5427,7 @@
       {
        "id": "cpa31-t07-s9",
        "topic": "7.9 The business plan: purpose and key statements",
-       "note": "A business plan sets out the business, its market, operations and financial outlook. Questions ask for its purpose, the five presentation components and the executive summary's topics.",
+       "note": "A business plan sets out the business, its market, operations and financial outlook. Questions ask for its purpose, the five presentation components and the executive summary's topics. Also searched as: business plan / executive summary / vision statement / mission statement / elevator pitch / investor / banker.",
        "icons": [
         "📝"
        ],
@@ -5318,6 +5558,70 @@
           "topics": [
            "Business plan",
            "Six summary topics"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t07-s9-9",
+         "topic": "Worked example: vision vs mission",
+         "note": "Illustration for a juice bar. Vision (short, inspiring): 'Healthy refreshment for every Nairobi office.' Mission (adds the edge): fresh juices made to order, delivered within 30 minutes to offices in the CBD, at the price of a soda. Keep the two distinct.",
+         "manas": {
+          "q": "Write a vision and a mission statement for a small juice bar and show the difference.",
+          "orbit": {
+           "ref": "7.9",
+           "tag": "Business plan"
+          },
+          "topics": [
+           "Business plan",
+           "Worked example: vision vs mission"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t07-s9-10",
+         "topic": "Common mistake: when to write the summary",
+         "note": "The executive summary comes first in the plan but is written last, once the market, operations and finance sections are done. Written first, it promises figures the plan later fails to support.",
+         "manas": {
+          "q": "Why is the executive summary written last even though it is placed first?",
+          "orbit": {
+           "ref": "7.9",
+           "tag": "Business plan"
+          },
+          "topics": [
+           "Business plan",
+           "Common mistake: when to write the summary"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t07-s9-11",
+         "topic": "Why \"elevator\" pitch",
+         "note": "The name comes from the time of a lift ride, roughly thirty seconds to two minutes, in which you might meet an important person. The pitch must be clear and memorable enough to be retold by the listener.",
+         "manas": {
+          "q": "Why is it called an elevator pitch, and how long should it be?",
+          "orbit": {
+           "ref": "7.9",
+           "tag": "Business plan"
+          },
+          "topics": [
+           "Business plan",
+           "Why \"elevator\" pitch"
+          ]
+         }
+        },
+        {
+         "id": "cpa31-t07-s9-12",
+         "topic": "Different readers, different questions",
+         "note": "A banker reads for cash flow and the ability to repay with security. An investor reads for growth, the management team and how they will get their money back (exit). A good plan answers both without changing the facts.",
+         "manas": {
+          "q": "How do a banker and an investor read a business plan differently?",
+          "orbit": {
+           "ref": "7.9",
+           "tag": "Business plan"
+          },
+          "topics": [
+           "Business plan",
+           "Different readers, different questions"
           ]
          }
         }
