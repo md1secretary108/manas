@@ -1416,7 +1416,10 @@
             "url": "https://vedabase.io/en/library/spl/1/8/#bb1562378"
            }
           ],
-          "q": "How did he produce and sell Back to Godhead in Delhi in 1956?"
+          "q": "How did he produce and sell Back to Godhead in Delhi in 1956?",
+          "map": "pbio-spl-1-8-deep",
+          "part": "course",
+          "library": "pbio"
          }
         }
        ],
@@ -20853,7 +20856,7 @@
    "layout": "side",
    "lines": "curved",
    "created": 1796011239998,
-   "updated": 1796011239998,
+   "updated": 1796270199377,
    "library": "pbio",
    "deepOf": "pbio-ix-sections",
    "data": {
@@ -22611,6 +22614,17 @@
          }
         },
         {
+         "id": "pbio17-ta-next8",
+         "topic": "↪ Next: Chapter 8 in depth",
+         "note": "New Delhi, about 1955–56: the Gaudiya Sangha, Back to Godhead revived and sold alone.",
+         "manas": {
+          "goto": {
+           "map": "pbio-spl-1-8-deep",
+           "node": "pbio18-root"
+          }
+         }
+        },
+        {
          "id": "pbio17-ta-all",
          "topic": "📚 All chapters in depth so far",
          "note": "Every in-depth chapter of the Līlāmṛta in this course, in order.",
@@ -22679,6 +22693,1805 @@
             "goto": {
              "map": "pbio-spl-1-6-deep",
              "node": "pbio16-root"
+            }
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "part": "course"
+  },
+  {
+   "id": "pbio-spl-1-8-deep",
+   "title": "Līlāmṛta 8 · New Delhi: alone with Back to Godhead in depth",
+   "look": "paper",
+   "layout": "side",
+   "lines": "curved",
+   "created": 1796270199383,
+   "updated": 1796270199383,
+   "library": "pbio",
+   "deepOf": "pbio-ix-sections",
+   "data": {
+    "direction": 2,
+    "nodeData": {
+     "id": "pbio18-root",
+     "topic": "Chapter 8 · New Delhi: crying alone in the wilderness",
+     "note": "In-depth map of Śrīla Prabhupāda-līlāmṛta, Volume 1, Chapter 8, “New Delhi – Crying Alone in the Wilderness” (about 1955–1956): Mathurā with Keśava Mahārāja, editing Sajjana-toṣaṇī at Bhaktisāraṅga Gosvāmī’s Gaudiya Sangha, being eased out, homeless in Delhi, the Birla Mandir meeting, a Gītā course by post, Back to Godhead revived and sold at tea stalls, the printer Kumar Jain, articles against atheism, a cow and heatstroke, and the letter to President Rajendra Prasad. Search words: Delhi, New Delhi, Back to Godhead, BTG, Sajjana-tosani, Sajjana Toshani, Harmonist, Gaudiya Sangha, Bhaktisaranga Goswami, Birla Mandir, Narain Dass, Kumar Jain, No Time, Gita-nagari, Rajendra Prasad, crying alone, wilderness, heatstroke. All notes in our own words; read the chapter on vedabase.io.",
+     "hyperLink": "https://vedabase.io/en/library/spl/1/8/",
+     "children": [
+      {
+       "id": "pbio18-epigraph",
+       "topic": "✉️ The letter that opens the chapter",
+       "note": "The chapter starts with lines he wrote to President Rajendra Prasad: he expected to return to God at death and started his paper to take everyone of his time with him.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562302",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Purpose"
+        },
+        "q": "Whom was the letter that opens Chapter 8 written to, and what did it claim?"
+       },
+       "children": [
+        {
+         "id": "pbio18-epigraph-why",
+         "topic": "Why open with it",
+         "note": "It sets the tone: one poor man in Delhi, sure of his goal, writing to the head of the nation. The full story of that letter comes near the end. (Our note.)",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562406",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Purpose"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-mathura",
+       "topic": "🛕 Mathurā: Godbrothers want his pen",
+       "note": "Leaving Jhansi, he first found shelter with Keśava Mahārāja.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562304",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Devotees"
+        },
+        "goto": {
+         "map": "pbio-ix-topics",
+         "node": "pbio-ix-topics-pl-mathura"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-deity-gift",
+         "topic": "The Deity of Lord Caitanya handed over",
+         "note": "He gave Keśava Mahārāja the Lord Caitanya Deity he had carried from Jhansi (see Chapter 7), and agreed to stay and edit the Gauḍīya Patrikā.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562304",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Faith"
+          },
+          "goto": {
+           "map": "pbio-spl-1-7-deep",
+           "node": "pbio17-mathura"
+          }
+         }
+        },
+        {
+         "id": "pbio18-first-matha",
+         "topic": "Living in a maṭha for the first time",
+         "note": "Apart from short visits, this was the first time he lived inside a Godbrother’s āśrama. As a senior devotee he taught the young, mostly unlettered brahmacārīs.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562304",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Devotees"
+          }
+         }
+        },
+        {
+         "id": "pbio18-two-offers",
+         "topic": "Two sannyāsīs ask for him",
+         "note": "Bhaktisāraṅga Gosvāmī wanted him in New Delhi to produce The Harmonist (Sajjana-toṣaṇī in Hindi). Keśava Mahārāja let him go if he kept editing the Patrikā by post.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562305",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Devotees"
+          },
+          "q": "Which two Godbrothers wanted Abhay’s help as an editor, and for which papers?"
+         }
+        },
+        {
+         "id": "pbio18-known-writer",
+         "topic": "Known as a writer in three languages",
+         "note": "Among his guru’s disciples it was accepted that he could preach and write well in English, Hindi and Bengali.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562305",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Knowledge"
+          }
+         }
+        },
+        {
+         "id": "pbio18-maybe-this",
+         "topic": "Maybe this was his life’s work",
+         "note": "After the Jhansi setback he wondered whether Kṛṣṇa wanted him to serve humbly under his Godbrothers — though his guru had once said he was better living outside their company.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562307",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Guru"
+          },
+          "q": "What question about his future did the Godbrothers’ offers seem to answer for Abhay?"
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-dreams",
+       "topic": "📰 Big plans for Sajjana-toṣaṇī",
+       "note": "Before even arriving he pictured the small journal transformed.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562308",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Preaching"
+        },
+        "goto": {
+         "map": "pbio-ix-topics",
+         "node": "pbio-ix-topics-t-writing"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-illustrated",
+         "topic": "Better than the Illustrated Weekly",
+         "note": "He wanted a scholarly but cheaply printed journal to outshine India’s glossy weekly and even Time and Life — after all, Kṛṣṇa is not poor.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562308",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Wealth"
+          },
+          "q": "Which magazines did Abhay want Sajjana-toṣaṇī to surpass?"
+         }
+        },
+        {
+         "id": "pbio18-subscribers",
+         "topic": "Rich subscribers, colour, good paper",
+         "note": "His plan: sign up Delhi’s wealthy and prominent men, then print colour photographs on quality paper, depending on Kṛṣṇa.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562308",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Wealth"
+          }
+         }
+        },
+        {
+         "id": "pbio18-manuscripts",
+         "topic": "His own books, too",
+         "note": "While collecting subscriptions he hoped to find a publisher for his manuscripts, such as Geetopanishad, which Dr Allagappa had once wanted to print (see Chapter 6).",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562308",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Knowledge"
+          },
+          "goto": {
+           "map": "pbio-spl-1-6-deep",
+           "node": "pbio16-allagappa"
+          }
+         }
+        },
+        {
+         "id": "pbio18-tanga",
+         "topic": "Travel instructions down to the anna",
+         "note": "The āśrama’s assistant wrote how to come cheaply: third-class train, then walk past the costly ṭāṅgās at the gate and share a cheaper one; look for the red flag near the crematorium.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562309",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Stories"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-sangha",
+       "topic": "😟 The Gaudiya Sangha in disarray",
+       "note": "He came to edit a magazine and found himself managing a quarrelling āśrama.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562310",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Devotees"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-neglect",
+         "topic": "Everything below standard",
+         "note": "With their guru away, the brahmacārīs argued and shirked: no preaching, poor cleanliness, worship and cooking, little collection, and no peace.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562310",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Devotees"
+          },
+          "q": "What state was the Gaudiya Sangha in when Abhay arrived in Delhi?"
+         }
+        },
+        {
+         "id": "pbio18-bicycle",
+         "topic": "The errand boy without a bicycle",
+         "note": "The lecturer had stopped lecturing, the home-kīrtana group had lapsed, and the errand boy would not run errands because his bicycle was lost.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562310",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Stories"
+          }
+         }
+        },
+        {
+         "id": "pbio18-manage",
+         "topic": "Asked to manage the whole maṭha",
+         "note": "Bhaktisāraṅga Gosvāmī wrote asking him to inspire everyone to serve and to take charge, since the money was low and another sannyāsī had declined the job.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562311",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Leaders"
+          }
+         }
+        },
+        {
+         "id": "pbio18-keys",
+         "topic": "Keys to the guru’s room",
+         "note": "A second letter gave him the use of Bhaktisāraṅga’s room as an office and told him to keep peace and guide everyone.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562314",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Leaders"
+          }
+         }
+        },
+        {
+         "id": "pbio18-rebel",
+         "topic": "Correction met with complaints",
+         "note": "When he tried to set things right, some devotees rebelled and wrote to their guru complaining about him.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562315",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Questions"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-magazine",
+       "topic": "🖨️ Producing the magazine",
+       "note": "He got Sajjana-toṣaṇī out against heavy odds.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562316",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Preaching"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-aug55",
+         "topic": "The August 1955 issue",
+         "note": "He met the deadline, but the printer’s delay meant copies only appeared in September. He sent some to Calcutta and asked for comment.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562316",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Preaching"
+          },
+          "q": "Which issue of Sajjana-toṣaṇī did Abhay produce first, and when did it actually appear?"
+         }
+        },
+        {
+         "id": "pbio18-style",
+         "topic": "Corrected on style, not thanked",
+         "note": "The reply came from the secretary Rāmānanda: a contents page done differently and the Gosvāmī’s name not printed his way. No word on whether he was pleased.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562317",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Questions"
+          }
+         }
+        },
+        {
+         "id": "pbio18-typewriter",
+         "topic": "No typewriter? Write neatly",
+         "note": "Asked for a typewriter, the secretary said clear handwriting was enough. Abhay, knowing printers work slowly from handwriting, rented one himself.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562320",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Stories"
+          }
+         }
+        },
+        {
+         "id": "pbio18-own-press",
+         "topic": "Why he wanted their own press",
+         "note": "He urged a well-equipped press of their own, in Calcutta or Delhi: Hindi to reach all of India, English to reach the world.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562319",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Purpose"
+          },
+          "q": "Why did Abhay want both Hindi and English publishing from their own press?"
+         }
+        },
+        {
+         "id": "pbio18-1000",
+         "topic": "500 copies or 1,000?",
+         "note": "He got the printer to charge the same for a thousand as for five hundred, found donated paper and cheaper postage — yet a brief postcard said: no more than five hundred.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562326",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Wealth"
+          },
+          "q": "How did Abhay try to double Sajjana-toṣaṇī’s print run, and what was the answer?"
+         }
+        },
+        {
+         "id": "pbio18-dress",
+         "topic": "Two sets of clothes to meet businessmen",
+         "note": "He wanted to visit businessmen, insurance firms and officials for subscribers and adverts, but had no presentable clothes; he asked for two sets.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562330",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Wealth"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-delhi-life",
+       "topic": "🏠 Life at the Sangha",
+       "note": "Between management and editing he kept up other work.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562322",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Family"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-brindaban",
+         "topic": "His son Brindaban stays a while",
+         "note": "Brindaban lived with him for some months, following the maṭha routine and helping — going back home was never considered.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562322",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Family"
+          },
+          "goto": {
+           "map": "pbio-ix-topics",
+           "node": "pbio-ix-topics-t-family"
+          }
+         }
+        },
+        {
+         "id": "pbio18-mahasabha",
+         "topic": "Cooking for a surprise guest",
+         "note": "When the Hindu Mahasabha president dropped in to an empty maṭha with no prasādam ready, father and son cooked and served him and explained the Sangha’s work.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562323",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Stories"
+          }
+         }
+        },
+        {
+         "id": "pbio18-hindi-cc",
+         "topic": "A Hindi Caitanya-caritāmṛta",
+         "note": "He began translating Caitanya-caritāmṛta into Hindi, because he was preaching among Hindi speakers, even though English and Bengali came easier to him.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562325",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Knowledge"
+          },
+          "q": "Why did Abhay start a Hindi Caitanya-caritāmṛta while in Delhi?"
+         }
+        },
+        {
+         "id": "pbio18-loan",
+         "topic": "A 600-rupee request",
+         "note": "Buyers had promised 25 rupees a volume, so he asked the Sangha for a 600-rupee loan for Part One; once it sold, he said, the rest would follow.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562331",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Wealth"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-dismissed",
+       "topic": "📩 A polite letter showing him the door",
+       "note": "His ambition strained the Sangha as much as the Sangha strained him.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562332",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Questions"
+        },
+        "q": "How was Abhay eased out of the Gaudiya Sangha in late 1955?"
+       },
+       "children": [
+        {
+         "id": "pbio18-flowery",
+         "topic": "Praise that meant “please go”",
+         "note": "Rāmānanda’s letter lavished praise on him while hinting he would soon be better off working independently.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562336",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Questions"
+          }
+         }
+        },
+        {
+         "id": "pbio18-excuse",
+         "topic": "The parikrama excuse",
+         "note": "It said Keśava Mahārāja might be annoyed and would need him for the Vraja parikramā. The chapter says that need was not real — it was a reason to send him away.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562341",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Questions"
+          }
+         }
+        },
+        {
+         "id": "pbio18-no-loan",
+         "topic": "No money for the Hindi book",
+         "note": "The Sangha would not invest 600 rupees; the magazine would move to Calcutta from January.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562338",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Wealth"
+          }
+         }
+        },
+        {
+         "id": "pbio18-clothes",
+         "topic": "Buy cloth from temple funds",
+         "note": "The letter allowed him to buy cloth because his were torn, and asked him to forgive any offences by the young devotees.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562339",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Mercy"
+          }
+         }
+        },
+        {
+         "id": "pbio18-alone-again",
+         "topic": "On his own again",
+         "note": "Having served dutifully under two Godbrothers, he was once more without an institution.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562341",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Surrender"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-homeless",
+       "topic": "🚶 Homeless in Delhi",
+       "note": "From week to week he lived wherever someone invited him.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562343",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Surrender"
+        },
+        "goto": {
+         "map": "pbio-ix-sections",
+         "node": "pbio-ix-sections-e-1956-alone-in-delhi"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-hardest",
+         "topic": "The hardest years for food and shelter",
+         "note": "Raised as his father’s pet and cared for by his guru, he now had no secure food, clothing or roof, and at times felt alone.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562343",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Faith"
+          },
+          "q": "How did Abhay’s Delhi years compare with his earlier life for food and shelter?"
+         }
+        },
+        {
+         "id": "pbio18-addresses",
+         "topic": "A temple room, a college room",
+         "note": "He moved between places such as a Viṣṇu temple and, for a time, the Kapoor commerce college.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562344",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Context"
+          }
+         }
+        },
+        {
+         "id": "pbio18-goal",
+         "topic": "Not a home — a press and a movement",
+         "note": "His aim was not a fixed address but to print his books and found, or join, a pure and strong movement for Kṛṣṇa consciousness.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562344",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Purpose"
+          }
+         }
+        },
+        {
+         "id": "pbio18-book-list",
+         "topic": "Six books waiting to be printed",
+         "note": "His list: Hindi Caitanya-caritāmṛta (2,000 pages), Geetopanishad (1,200), Science of Devotion, Lord Caitanya’s Saṅkīrtana Movement, Message of Godhead (300 each) and a short Bengali work.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562346",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Knowledge"
+          },
+          "q": "Which books did Abhay list for printing in Delhi, and which was longest?"
+         }
+        },
+        {
+         "id": "pbio18-donors",
+         "topic": "Five or ten rupees at a time",
+         "note": "He called on rich men at home and office with his manuscripts; few gave, and gifts were usually tiny, sometimes just a letter of praise.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562352",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Wealth"
+          }
+         }
+        },
+        {
+         "id": "pbio18-anandamoyee",
+         "topic": "Mother Anandamoyee and Hari Baba",
+         "note": "After his reading from the Hindi Caitanya-caritāmṛta, Anandamoyee gave 50 rupees and sent him to the ailing sādhu Hari Baba, who said the reading moved him to ecstasy.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562353",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Stories"
+          }
+         }
+        },
+        {
+         "id": "pbio18-narain",
+         "topic": "Narain Dass’s endorsement",
+         "note": "Narain Dass, a retired engineer who ran the Birla Mandir’s trust as secretary, wrote in December urging people to help publish his writings; Abhay showed it to other donors.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562353",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Devotees"
+          }
+         }
+        },
+        {
+         "id": "pbio18-undaunted",
+         "topic": "Two dhotīs and no address",
+         "note": "With just the cloth the Sangha gave him, few backers and nowhere fixed to live, he kept preaching in a city where ministers and judges would listen.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562354",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Faith"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-birla",
+       "topic": "🏛 The Birla Mandir proposal and meeting",
+       "note": "Half his effort was books; the other half was a world movement.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562355",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Preaching"
+        },
+        "goto": {
+         "map": "pbio-spl-1-7-deep",
+         "node": "pbio17-why-league"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-propaganda",
+         "topic": "Offer: run English preaching",
+         "note": "Through Narain Dass he proposed working under the Birla Mandir in charge of English-language propaganda, in India and abroad.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562355",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Preaching"
+          }
+         }
+        },
+        {
+         "id": "pbio18-sanatana",
+         "topic": "Real sanātana-dharma",
+         "note": "He wrote that the Gītā teaches the true eternal religion for all beings and could be applied practically — given help.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562355",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Knowledge"
+          }
+         }
+        },
+        {
+         "id": "pbio18-forty",
+         "topic": "Forty youths, a paper, a kīrtana party",
+         "note": "His plan: train 40 educated young men to go abroad as missionaries, revive Back to Godhead in magazine style, and form a saṅkīrtana party that also practised sādhana.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562356",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Purpose"
+          },
+          "q": "What three things did Abhay propose to the Birla Mandir?"
+         }
+        },
+        {
+         "id": "pbio18-move-monday",
+         "topic": "Please find me a room",
+         "note": "He admitted he had to leave his temporary room by the next Monday and asked for a place to live. The directors declined.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562357",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Faith"
+          }
+         }
+        },
+        {
+         "id": "pbio18-dec22",
+         "topic": "22 December: a League meeting",
+         "note": "He booked the Birla Mandir for an open League meeting, with the Delhi Municipal Committee president to preside, and printed 500 notices and 200 invitations.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562358",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Leaders"
+          },
+          "q": "What did Abhay organise at the Birla Mandir on 22 December, and who presided?"
+         }
+        },
+        {
+         "id": "pbio18-culture",
+         "topic": "Delhi as a world cultural centre",
+         "note": "His notice said spiritual science is the highest culture, India holds the best of it, and it should be organised by society’s leaders rather than left to scattered sādhus.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562359",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Knowledge"
+          }
+         }
+        },
+        {
+         "id": "pbio18-ht",
+         "topic": "Listed beside the Rotary Club",
+         "note": "The Hindustan Times put the League’s meeting in its day’s engagements, next to the Rotary Club, Tagore Society and others.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562360",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Context"
+          }
+         }
+        },
+        {
+         "id": "pbio18-resolutions",
+         "topic": "Kīrtana, talk, resolutions",
+         "note": "After kīrtana he explained the League’s aims; Narain Dass read resolutions asking the government to back it as a peace movement on Gandhian lines; kīrtana and prasādam closed it.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562361",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Chanting"
+          }
+         }
+        },
+        {
+         "id": "pbio18-jolly",
+         "topic": "Results are up to Kṛṣṇa",
+         "note": "He knew most goodwill would end with the meeting, but stayed cheerful: his job was to present Kṛṣṇa consciousness, and serving his guru already satisfied him.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562362",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Surrender"
+          },
+          "q": "How did Abhay feel about the likely results of the Birla Mandir meeting?"
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-course-ad",
+       "topic": "📮 A Gītā course by post",
+       "note": "Moving so often his letters could hardly find him, he still advertised a home-study course.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562363",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Preaching"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-fee",
+         "topic": "Rs 50 for the full course",
+         "note": "The newspaper notice offered study of the Gītā by correspondence, open to all communities and nations, for fifty rupees.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562365",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Knowledge"
+          },
+          "q": "What did Abhay’s correspondence-course advert offer?"
+         }
+        },
+        {
+         "id": "pbio18-parampara",
+         "topic": "Taught in paramparā, not by opinion",
+         "note": "It promised teaching through the line of disciplic succession rather than private interpretation (compare BG 4.34 on approaching a teacher).",
+         "hyperLink": "https://vedabase.io/en/library/bg/4/34/",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Guru"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-btg",
+       "topic": "📄 Back to Godhead comes back (1956)",
+       "note": "After four years’ gap he revived his paper and gave it everything.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562367",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Preaching"
+        },
+        "q": "When did Abhay revive Back to Godhead in Delhi, after how long a gap?",
+        "goto": {
+         "map": "pbio-ix-topics",
+         "node": "pbio-ix-topics-w-btg"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-all-alone",
+         "topic": "One man, every job",
+         "note": "He raised the money, wrote the articles, saw to printing and distributed a thousand copies of each issue.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562367",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Preaching"
+          }
+         }
+        },
+        {
+         "id": "pbio18-mishra",
+         "topic": "Justice Bipin Chandra Mishra",
+         "note": "A Supreme Court judge who gave him a monthly donation remembered a simple, smiling, humble man whose four-page paper showed real study and devotion.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562368",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Devotees"
+          }
+         }
+        },
+        {
+         "id": "pbio18-mishra-limits",
+         "topic": "Why he made little stir then",
+         "note": "The judge also noted Abhay wrote for English readers, not the Hindi public, and had no money or fame; what stood out was his plain faith in the holy name.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562369",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Faith"
+          }
+         }
+        },
+        {
+         "id": "pbio18-press-mrdanga",
+         "topic": "The press as a great drum",
+         "note": "Writing flowed by his guru’s grace. Printing one message a thousand times — the bṛhad-mṛdaṅga — felt like speaking to everyone, and it absorbed him like meditation.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562370",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Chanting"
+          },
+          "q": "What did the press (bṛhad-mṛdaṅga) mean to Abhay?",
+          "goto": {
+           "map": "pbio-ix-topics",
+           "node": "pbio-ix-topics-t-writing"
+          }
+         }
+        },
+        {
+         "id": "pbio18-sb224",
+         "topic": "SB 2.2.4–5: nature provides",
+         "note": "Śukadeva’s advice he lived by: ground for a bed, arms for a pillow, cast-off cloth, fruit from trees, caves for shelter — so why flatter the rich?",
+         "hyperLink": "https://vedabase.io/en/library/sb/2/2/5/",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Surrender"
+          },
+          "q": "Which Bhāgavatam teaching about bare needs did Abhay follow in Delhi?"
+         }
+        },
+        {
+         "id": "pbio18-why-poor",
+         "topic": "Poverty for the paper, not for show",
+         "note": "He lived this way not as penance or to look pure, but because poverty was the price of printing regularly.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562371",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Surrender"
+          }
+         }
+        },
+        {
+         "id": "pbio18-paper-first",
+         "topic": "Paper before breakfast",
+         "note": "Buying paper came before eating. Working alone was easy and pleasant compared with managing the Sangha; the real trouble was the state of the world.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562372",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Faith"
+          },
+          "goto": {
+           "map": "pbio-ix-topics",
+           "node": "pbio-ix-topics-t-struggle"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-kali",
+       "topic": "🌆 Delhi in Kali-yuga",
+       "note": "What he saw around him became the subject of his articles.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562373",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Knowledge"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-hastinapura",
+         "topic": "Once Yudhiṣṭhira’s capital",
+         "note": "Delhi was ancient Hastināpura, where Kṛṣṇa’s friend King Yudhiṣṭhira ruled a protected, prosperous people; now it was the capital of a newly free India.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562373",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Stories"
+          }
+         }
+        },
+        {
+         "id": "pbio18-decline",
+         "topic": "Sixty years of decline",
+         "note": "In his own lifetime he watched culture fall: the tea, cigarettes, meat-eating and mills the British brought stayed after independence as Indians copied the West.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562374",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Context"
+          }
+         }
+        },
+        {
+         "id": "pbio18-nuts-bolts",
+         "topic": "Can the poor eat nuts and bolts?",
+         "note": "He asked whether factory goods, cinema and radio could feed people, and linked rising corruption, unruly youth and scarcity to dropping spiritual life.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562375",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Science"
+          }
+         }
+        },
+        {
+         "id": "pbio18-nehru",
+         "topic": "A “crisis of the spirit” — and more factories",
+         "note": "In February the Prime Minister spoke of a spiritual crisis while launching a new Five-Year Plan; Abhay saw everyone treating symptoms, not the missing God consciousness beneath them.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562376",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Leaders"
+          }
+         }
+        },
+        {
+         "id": "pbio18-drop",
+         "topic": "A drop of water in the desert",
+         "note": "His four-page paper felt tiny against the need, and his Godbrothers’ maṭhas lacked the will for big preaching — so he worked alone, content.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562377",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Purpose"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-printer",
+       "topic": "🧾 The printer’s story: Kumar Jain",
+       "note": "Surendra Kumar Jain printed Back to Godhead and later remembered him.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562378",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Devotees"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-winter",
+         "topic": "Walking in winter to read proofs",
+         "note": "He walked through cold early mornings in a thin cotton jacket, rubber shoes and a cap tied under the chin, saving the fare; a ricksha only for carrying paper.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562378",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Surrender"
+          },
+          "q": "How did Abhay get to the printer, and why?"
+         }
+        },
+        {
+         "id": "pbio18-breakfast",
+         "topic": "“Did you eat this morning?”",
+         "note": "He came without breakfast, saying he only came for the proofs, so the printer would order food; then they worked for hours across one table.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562379",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Stories"
+          },
+          "q": "What did the printer Kumar Jain often do for Abhay?"
+         }
+        },
+        {
+         "id": "pbio18-friend",
+         "topic": "More friend than customer",
+         "note": "Jain found him well-read, straightforward and simple; talk always turned to religion.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562381",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Devotees"
+          }
+         }
+        },
+        {
+         "id": "pbio18-my-mission",
+         "topic": "“It is my mission”",
+         "note": "Asked why he kept going in such difficulty, he said this was his mission and he would keep at it as long as possible.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562382",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Faith"
+          }
+         }
+        },
+        {
+         "id": "pbio18-bills",
+         "topic": "Bills paid late, never dodged",
+         "note": "When bills ran on he assured the printer the money would come; Jain never pressed him, seeing his embarrassment.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562384",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Wealth"
+          }
+         }
+        },
+        {
+         "id": "pbio18-peace",
+         "topic": "The Gītā as the way to peace",
+         "note": "Jain saw his conviction that the Gītā’s teaching was a movement and the only way to world peace.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562385",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Purpose"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-selling",
+       "topic": "☕ Selling Back to Godhead",
+       "note": "He was an unusual newspaper seller.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562386",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Preaching"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-tea-stalls",
+         "topic": "At tea stalls, offices and homes",
+         "note": "He sat at tea stands and offered the paper to whoever sat beside him, and called on donors, discussing the last issue and writing on topics they asked for.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562386",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Preaching"
+          },
+          "q": "Where and how did Abhay sell Back to Godhead?"
+         }
+        },
+        {
+         "id": "pbio18-obligation",
+         "topic": "Seen out of duty, not interest",
+         "note": "Many received him from habit of respecting sādhus, took the paper, and did not read it. One householder shouted at him to go away.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562386",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Questions"
+          }
+         }
+        },
+        {
+         "id": "pbio18-no-time",
+         "topic": "“NO TIME”: a chronic disease",
+         "note": "Answering the common brush-off, he wrote that busy men cannot say what the soul is, and death will not wait for their schedules.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562387",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Soul"
+          },
+          "q": "What was Abhay’s article “No Time” about?"
+         },
+         "children": [
+          {
+           "id": "pbio18-saha",
+           "topic": "Examples: Saha and Ansari",
+           "note": "He told of the scientist Meghnath Saha dying on the way to a Planning Commission meeting, and Dr Ansari dying on a train without treatment.",
+           "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562390",
+           "manas": {
+            "orbit": {
+             "ref": "Līlāmṛta 1.8",
+             "tag": "Stories"
+            }
+           }
+          },
+          {
+           "id": "pbio18-dress-soul",
+           "topic": "Caring for the dress, ignoring the wearer",
+           "note": "The body is only a garment; the real person is the soul; tending only the clothes is foolish (the Gītā’s garment image, BG 2.22).",
+           "hyperLink": "https://vedabase.io/en/library/bg/2/22/",
+           "manas": {
+            "orbit": {
+             "ref": "Līlāmṛta 1.8",
+             "tag": "Soul"
+            }
+           }
+          }
+         ]
+        },
+        {
+         "id": "pbio18-headlines",
+         "topic": "Odd headlines on a tabloid",
+         "note": "It looked like an ordinary paper, but its bold headlines were about the lowest of mankind, suffering and nationalism seen spiritually.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562393",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Preaching"
+          }
+         }
+        },
+        {
+         "id": "pbio18-six-paisa",
+         "topic": "Six paisa for the Vedas",
+         "note": "With a smile and a gentlemanly manner he offered Vedic truth as a six-paisa newspaper — Lord Caitanya’s mercy made easy.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562394",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Mercy"
+          },
+          "q": "How much did a copy of Back to Godhead cost in 1956 Delhi?"
+         }
+        },
+        {
+         "id": "pbio18-never-shrill",
+         "topic": "Never shrill",
+         "note": "However poor and urgent, he wrote calmly and logically, backed by scripture, appealing to the questions everyone asks at some time: God, person, suffering.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562395",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Knowledge"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-principle",
+       "topic": "📌 “As a matter of principle” (May 1956)",
+       "note": "Spring brought world headlines; he kept printing.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562396",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Preaching"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-spring",
+         "topic": "Dulles, Mountbatten, Holi, strikes",
+         "note": "Visiting statesmen, Holi, Nehru touring the slums, atomic plans, a border clash and a rail strike — meanwhile he preached on.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562396",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Context"
+          }
+         }
+        },
+        {
+         "id": "pbio18-sixth",
+         "topic": "Sixth issue of 1956: 20 May",
+         "note": "The front page told readers the contents came from liberated sages, not his own ideas, and asked them to subscribe for a tiny yearly sum.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562397",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Preaching"
+          },
+          "q": "What did the front-page notice of the 20 May 1956 Back to Godhead say?"
+         }
+        },
+        {
+         "id": "pbio18-gita-nagari",
+         "topic": "Gītā-nagarī: a village of the Gītā",
+         "note": "In one article he proposed a model community living by the Gītā and preaching it worldwide, a remedy for leaders with demoniac principles.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562400",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Purpose"
+          },
+          "q": "What was Gītā-nagarī in Abhay’s 1956 article?"
+         }
+        },
+        {
+         "id": "pbio18-serious-paper",
+         "topic": "Scripture dressed as news",
+         "note": "People left scripture unread on the shelf; he delivered it in newspaper form, no less than scripture, hoping they might read it.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562401",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Preaching"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-world",
+       "topic": "🌍 Abroad, and to the President",
+       "note": "He aimed beyond Delhi from the start.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562403",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Purpose"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-mail-abroad",
+         "topic": "Free copies to the West",
+         "note": "He mailed as many free issues as he could afford to libraries, universities and offices abroad, with a letter for Western readers.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562403",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Preaching"
+          },
+          "q": "Whom did Abhay mail free copies of Back to Godhead to abroad?"
+         }
+        },
+        {
+         "id": "pbio18-west-letter",
+         "topic": "Rich but without peace",
+         "note": "He told Western readers that India’s leaders were dazzled by the West, while the West had science and comfort but no peace — so they might listen better.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562405",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Science"
+          }
+         }
+        },
+        {
+         "id": "pbio18-prasad",
+         "topic": "21 Nov letter to Rajendra Prasad",
+         "note": "He sent the President a dozen issues, warned of a society led by asuras, and asked for an interview and a ministry for spiritual affairs.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562406",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Leaders"
+          },
+          "q": "What did Abhay ask President Rajendra Prasad for?"
+         }
+        },
+        {
+         "id": "pbio18-wilderness",
+         "topic": "“Crying alone in the wilderness”",
+         "note": "His own phrase in that letter, which gives the chapter its title. The President never replied.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562408",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Faith"
+          },
+          "q": "Where does the chapter title “Crying Alone in the Wilderness” come from?"
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-atheists",
+       "topic": "🗣 Answering the atheists",
+       "note": "His articles argued with the people he met.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562409",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Questions"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-hope",
+         "topic": "“Hope Against Hope”: 80% atheists",
+         "note": "He wrote that about four in five people he approached with the paper were atheists, some blaming faith in God for India’s poverty.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562409",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Questions"
+          },
+          "q": "What share of people Abhay met did he call atheists in “Hope Against Hope”?"
+         }
+        },
+        {
+         "id": "pbio18-unemployed",
+         "topic": "120,000 jobless in Delhi",
+         "note": "He replied that godless schooling was not making India richer: Delhi alone had 120,000 unemployed and most citizens struggled.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562412",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Science"
+          }
+         }
+        },
+        {
+         "id": "pbio18-truman",
+         "topic": "Truman on independence",
+         "note": "He quoted Harry Truman that independence means a comfortable life for citizens — then where was India’s? Without accepting God as owner, peace cannot come.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562414",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Leaders"
+          }
+         }
+        },
+        {
+         "id": "pbio18-lust",
+         "topic": "“Progressive Ambition and Unsatiated Lust”",
+         "note": "Plenty of money, no peace: easy money funds terrible weapons, and ill-gotten wealth is taken back by tax, doctors, lawyers, courts and disasters.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562416",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Wealth"
+          }
+         },
+         "children": [
+          {
+           "id": "pbio18-misers",
+           "topic": "The miser and the lawsuit",
+           "note": "His examples: a man too stingy to buy the paper spent 20,000 rupees on a week’s illness and died; another lost 30,000 in a family court fight.",
+           "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562418",
+           "manas": {
+            "orbit": {
+             "ref": "Līlāmṛta 1.8",
+             "tag": "Stories"
+            }
+           }
+          }
+         ]
+        },
+        {
+         "id": "pbio18-postmaster",
+         "topic": "The Arya Samaji at the post office",
+         "note": "A postal worker asked why worship God if we are honest and moral. Abhay answered that without God consciousness honesty, morality and duty cannot last.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562420",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Questions"
+          },
+          "q": "How did Abhay answer the post-office worker who said morality was enough without God?"
+         }
+        },
+        {
+         "id": "pbio18-where-god",
+         "topic": "“Where is Godhead? Show me!”",
+         "note": "He wrote that if freedom from Britain cost great sacrifice, seeing God cannot be cheap; God is not a servant who appears on demand.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562422",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Questions"
+          },
+          "q": "How did Abhay answer “Can you show me God?” in his article?"
+         },
+         "children": [
+          {
+           "id": "pbio18-secretariat",
+           "topic": "The Secretariat inscription",
+           "note": "He opened with the stone at the Secretariat saying liberty must be earned before it is enjoyed.",
+           "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562423",
+           "manas": {
+            "orbit": {
+             "ref": "Līlāmṛta 1.8",
+             "tag": "Knowledge"
+            }
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "pbio18-hardship",
+       "topic": "🔥 Body pushed to the limit",
+       "note": "He ignored hardship, and it caught up with him.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562424",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Surrender"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-cow",
+         "topic": "Gored by a stray cow",
+         "note": "On a quiet street a wandering cow ran at him, gored him in the side and threw him to the ground; no one helped, and he lay wondering why.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562424",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Stories"
+          },
+          "q": "What happened to Abhay on a quiet Delhi street while he was out with Back to Godhead?"
+         }
+        },
+        {
+         "id": "pbio18-heat",
+         "topic": "110 degrees and still out",
+         "note": "Summer heat closed the street stalls and killed a man by heatstroke; Abhay kept making his rounds.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562425",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Surrender"
+          }
+         }
+        },
+        {
+         "id": "pbio18-heatstroke",
+         "topic": "Rescued in a passing car",
+         "note": "He began reeling and half fainted; an acquaintance driving by took him to a doctor, who diagnosed heatstroke and ordered rest.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562426",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Mercy"
+          },
+          "q": "Who helped Abhay when he collapsed from heatstroke?"
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-family-article",
+       "topic": "🏡 On family life and renunciation (20 June 1956)",
+       "note": "About two years after leaving home, he wrote on both false paths.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562427",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Family"
+        },
+        "goto": {
+         "map": "pbio-ix-sections",
+         "node": "pbio-ix-sections-e-1954-leaves-home"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-eighth",
+         "topic": "Eighth fortnightly issue",
+         "note": "By 20 June he had brought out eight issues in a row that year, two weeks apart.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562427",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Preaching"
+          }
+         }
+        },
+        {
+         "id": "pbio18-sb755",
+         "topic": "SB 7.5.5: Prahlāda on household life",
+         "note": "He quoted Prahlāda: a home full of worry is like a dark well; leave it and take shelter of the Lord.",
+         "hyperLink": "https://vedabase.io/en/library/sb/7/5/5/",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Family"
+          },
+          "q": "Which Bhāgavatam verse on household life did Abhay quote in June 1956?"
+         }
+        },
+        {
+         "id": "pbio18-empire",
+         "topic": "Harder than running an empire",
+         "note": "He admitted that managing a family is harder than managing an empire.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562429",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Family"
+          }
+         }
+        },
+        {
+         "id": "pbio18-monkey",
+         "topic": "“Monkey renunciation”",
+         "note": "Running to the jungle without real detachment is no better than the monkeys there, who go naked, eat fruit and keep mates.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562430",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Surrender"
+          },
+          "q": "What did Abhay call renunciation without real detachment?"
+         }
+        },
+        {
+         "id": "pbio18-real-remedy",
+         "topic": "Service is the real cure",
+         "note": "Serving the Lord frees one from household anxiety, even while still dressed as a householder.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562432",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Surrender"
+          },
+          "goto": {
+           "map": "pbio-ix-topics",
+           "node": "pbio-ix-topics-t-renunciation"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-one-soul",
+       "topic": "🌱 World news and one sincere soul",
+       "note": "The chapter closes on scale: huge world problems, one small man.",
+       "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562433",
+       "manas": {
+        "orbit": {
+         "ref": "Līlāmṛta 1.8",
+         "tag": "Faith"
+        }
+       },
+       "children": [
+        {
+         "id": "pbio18-suez",
+         "topic": "Bomb tests, Suez, the atom",
+         "note": "He heard the 1956 news — nuclear tests, the Suez crisis, a new UN atom agency — and told his hosts that without Kṛṣṇa such peace promises were fantasy.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562433",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Leaders"
+          }
+         }
+        },
+        {
+         "id": "pbio18-one-devotee",
+         "topic": "If one soul becomes pure",
+         "note": "His guru said making even one pure devotee would make the mission a success. Still, Abhay sometimes felt overwhelmed by how small he was and how much remained.",
+         "hyperLink": "https://vedabase.io/en/library/spl/1/8/#bb1562434",
+         "manas": {
+          "orbit": {
+           "ref": "Līlāmṛta 1.8",
+           "tag": "Guru"
+          },
+          "q": "What did Bhaktisiddhānta Sarasvatī say would make his mission a success?"
+         }
+        }
+       ]
+      },
+      {
+       "id": "pbio18-takeaway",
+       "topic": "🎯 Take-away: why this chapter matters",
+       "note": "What a newcomer should carry forward from Chapter 8.",
+       "manas": {},
+       "children": [
+        {
+         "id": "pbio18-ta-alone",
+         "topic": "Alone, but not idle",
+         "note": "Turned out by two Godbrothers’ āśramas, he did the whole paper himself — writing, printing, selling. (Our note.)",
+         "manas": {}
+        },
+        {
+         "id": "pbio18-ta-press",
+         "topic": "The press as his kīrtana",
+         "note": "His later book distribution grew from this: printed words as a great drum for the holy name.",
+         "manas": {
+          "goto": {
+           "map": "pbio-ix-topics",
+           "node": "pbio-ix-topics-w-btg"
+          }
+         }
+        },
+        {
+         "id": "pbio18-ta-ideas",
+         "topic": "Seeds of ISKCON already there",
+         "note": "Forty trainees for abroad, a saṅkīrtana party with sādhana, Gītā-nagarī, mailing to the West — all ten years before New York. (Our note.)",
+         "manas": {
+          "goto": {
+           "map": "pbio-ix-sections",
+           "node": "pbio-ix-sections-e-1966-iskcon-incorporated"
+          }
+         }
+        },
+        {
+         "id": "pbio18-ta-poverty",
+         "topic": "Poverty accepted for the mission",
+         "note": "He lived like Śukadeva’s renunciant not for show but so the paper could come out.",
+         "manas": {}
+        },
+        {
+         "id": "pbio18-ta-course",
+         "topic": "Course event: Alone in Delhi with his magazine",
+         "note": "The course’s short version of these years.",
+         "manas": {
+          "goto": {
+           "map": "pbio-ix-sections",
+           "node": "pbio-ix-sections-e-1956-alone-in-delhi"
+          }
+         }
+        },
+        {
+         "id": "pbio18-ta-course2",
+         "topic": "Course event: Back to Godhead begins (1944)",
+         "note": "Where the paper first started, in Calcutta.",
+         "manas": {
+          "goto": {
+           "map": "pbio-ix-sections",
+           "node": "pbio-ix-sections-e-1944-back-to-godhead"
+          }
+         }
+        },
+        {
+         "id": "pbio18-ta-delhi",
+         "topic": "Place: Delhi",
+         "note": "Everything in the course that happens in Delhi.",
+         "manas": {
+          "goto": {
+           "map": "pbio-ix-topics",
+           "node": "pbio-ix-topics-pl-delhi"
+          }
+         }
+        },
+        {
+         "id": "pbio18-ta-period",
+         "topic": "Course period 3: preaching alone in India",
+         "note": "The course’s list of events from 1936 to 1959.",
+         "manas": {
+          "goto": {
+           "map": "pbio-ix-sections",
+           "node": "pbio-ix-sections-s-s3"
+          }
+         }
+        },
+        {
+         "id": "pbio18-ta-back",
+         "topic": "Back: Chapter 7, Jhansi and the League",
+         "note": "The in-depth map of 1952–55: the League of Devotees, leaving home, on to Mathurā.",
+         "manas": {
+          "goto": {
+           "map": "pbio-spl-1-7-deep",
+           "node": "pbio17-root"
+          }
+         }
+        },
+        {
+         "id": "pbio18-ta-next",
+         "topic": "Next: Sannyāsa in 1959 (course)",
+         "note": "The story moves toward Vṛndāvana and sannyāsa (course event; next chapter in depth soon).",
+         "manas": {
+          "goto": {
+           "map": "pbio-ix-sections",
+           "node": "pbio-ix-sections-e-1959-sannyasa"
+          }
+         }
+        },
+        {
+         "id": "pbio18-ta-all",
+         "topic": "📚 All chapters in depth so far",
+         "note": "Every in-depth chapter of the Līlāmṛta in this course, in order.",
+         "manas": {},
+         "children": [
+          {
+           "id": "pbio18-ta-ch1",
+           "topic": "Chapter 1 · Childhood",
+           "note": "Calcutta from 1896: his family, Ratha-yātrā as a boy.",
+           "manas": {
+            "goto": {
+             "map": "pbio-spl-1-1-deep",
+             "node": "pbio11-root"
+            }
+           }
+          },
+          {
+           "id": "pbio18-ta-ch2",
+           "topic": "Chapter 2 · College, marriage and Gandhi",
+           "note": "Scottish Churches’ College, marriage, the Gandhi movement.",
+           "manas": {
+            "goto": {
+             "map": "pbio-spl-1-2-deep",
+             "node": "pbio12-root"
+            }
+           }
+          },
+          {
+           "id": "pbio18-ta-ch3",
+           "topic": "Chapter 3 · Meeting his spiritual master",
+           "note": "1922: Śrīla Bhaktisiddhānta and the order to preach in English.",
+           "manas": {
+            "goto": {
+             "map": "pbio-spl-1-3-deep",
+             "node": "pbio13-root"
+            }
+           }
+          },
+          {
+           "id": "pbio18-ta-ch4",
+           "topic": "Chapter 4 · “How shall I serve you?”",
+           "note": "Initiation in 1932 and service to his guru.",
+           "manas": {
+            "goto": {
+             "map": "pbio-spl-1-4-deep",
+             "node": "pbio14-root"
+            }
+           }
+          },
+          {
+           "id": "pbio18-ta-ch5",
+           "topic": "Chapter 5 · The war",
+           "note": "The Gaudiya Math split, wartime and the first Back to Godhead.",
+           "manas": {
+            "goto": {
+             "map": "pbio-spl-1-5-deep",
+             "node": "pbio15-root"
+            }
+           }
+          },
+          {
+           "id": "pbio18-ta-ch6",
+           "topic": "Chapter 6 · An unknown friend",
+           "note": "Partition, the Gandhi letter, losses, BTG revived.",
+           "manas": {
+            "goto": {
+             "map": "pbio-spl-1-6-deep",
+             "node": "pbio16-root"
+            }
+           }
+          },
+          {
+           "id": "pbio18-ta-ch7",
+           "topic": "Chapter 7 · Jhansi: the League of Devotees",
+           "note": "The League, the Radha Memorial, leaving home, Mathurā.",
+           "manas": {
+            "goto": {
+             "map": "pbio-spl-1-7-deep",
+             "node": "pbio17-root"
             }
            }
           }
