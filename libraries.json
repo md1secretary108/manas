@@ -46,16 +46,16 @@
    "icon": "📿",
    "file": "lib-bdds.json",
    "root": "bdds-root",
-   "meta": "449 maps · 29,033 ideas · 21.3 MB · 27 series + index",
-   "parts": 28,
+   "meta": "470 maps · 30,177 ideas · 22.2 MB · 30 series + index",
+   "parts": 31,
    "about": {
     "by": "HH Bhakti Dhira Damodara Swami (classes, Vrindavan); maps by Manas with Maharaj’s agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
     "review": "more on the way · summaries: review in progress",
     "date": "6 Oct 2026"
    },
-   "v": 1796013149,
-   "whatsNew": "New series: Sri Brhad-Bhagavatamrta — Wonderful Qualities of Hanumana (Nashik 2023): Narada's search, Hanuman's power, his greed for service and Lanka. Tap Maharaj → Sri Brhad-Bhagavatamrta. Also new: Chanting the Holy Name — 24 talks on the holy name (2018–2026): Ajamila, the ten offences, attentive japa, Haridasa Thakura's faith, and the Florianopolis retreat. Tap Maharaj → Chanting the Holy Name. Also new: Prema Bhakti Candrika (31 classes), Vaisnava Etiquette (4), Damodarastakam (8).",
+   "v": 1796272597,
+   "whatsNew": "New series: Navadvipa Mahatmya — 7 classes in Mayapur (2024) on Srila Bhaktivinoda Thakura's Navadvipa-dhama-mahatmya: how the dhama was revealed, Nityananda's free gift, measuring the unlimited dhama, Nityananda leaves home, Jiva Gosvami's eagerness, Mayapur and Antardvipa, living truly in the dhama. Tap Maharaj → Navadvipa Mahatmya. Also new: Teachings of Bhaktisiddhanta (6), 12 Qualities of a Spiritual Warrior (5), Sri Brhad-Bhagavatamrta, Chanting the Holy Name (24), Prema Bhakti Candrika (31), Vaisnava Etiquette (4), Damodarastakam (8).",
    "split": "lib-bdds-index.json",
    "short": "Maharaj",
    "reviewCap": 4000
@@ -87,16 +87,16 @@
    "icon": "🪔",
    "file": "lib-bps.json",
    "root": "bps-root",
-   "meta": "28 maps · 2,513 ideas · 1.6 MB · 4 series + index",
-   "parts": 5,
+   "meta": "32 maps · 2,801 ideas · 1.8 MB · 5 series + index",
+   "parts": 6,
    "about": {
     "by": "HH Bhakti Padma Saurabha Pracharaka Swami, formerly HG Kamal Lochan Prabhu (classes); maps by Manas with his agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
     "review": "more on the way · summaries: review in progress",
     "date": "24 Nov 2026"
    },
-   "v": 1796023842,
-   "whatsNew": "New series: Srimad Bhagavatam Canto 5 and Canto 6 classes given as HG Kamal Lochan Prabhu, 12 classes — Priyavrata to the hellish planets; Yamaraja's teaching, Daksa's prayers, Indra's sin, Citraketu and Damodara (30 Nov)",
+   "v": 1796196475,
+   "whatsNew": "⏳ New maps are waiting for review — they go live once a reviewer has checked the open points",
    "split": "lib-bps-index.json",
    "short": "BPS"
   },
@@ -301,7 +301,7 @@
   {
    "id": "igcse",
    "title": "Accessible learning — IGCSE essentials · draft",
-   "subtitle": "Draft for review: Edexcel International GCSE English Language A, Mathematics A (Foundation and Higher 1H and 2H), Biology, Chemistry and Physics — each exam question type as a short, spoken, step-by-step map (read, find key words, plan, write, check where marks are lost, test yourself aloud), linked to the official pages.",
+   "subtitle": "Draft for review: Edexcel International GCSE English Language A, Mathematics A (Foundation and Higher 1H and 2H), Biology (with practicals and data), Chemistry and Physics — each exam question type as a short, spoken, step-by-step map (read, find key words, plan, write, check where marks are lost, test yourself aloud), linked to the official pages.",
    "icon": "🧩",
    "file": "lib-igcse.json",
    "root": "igcse-root",
@@ -312,10 +312,10 @@
     "review": "Draft · review in progress",
     "date": "5 Nov 2026"
    },
-   "whatsNew": "Deeper: English Language A Papers 1 and 2 — how the marks are judged (every level of the reading and writing grids in plain words, best fit, the one-text cap in Question 5) and the 20 Anthology texts, 83 new ideas, linked to the Pearson spec and sample mark scheme (Thu 26 Nov)",
-   "meta": "18 maps · 1,613 ideas · 707 KB · 5 subjects",
+   "whatsNew": "New: Biology practicals and data — plan an investigation (CORMS), variables, apparatus and food tests, tables and units, graphs, calculations, explaining and evaluating results, linked to the June 2024 examiners' reports (Thu 3 Dec)",
+   "meta": "19 maps · 1,751 ideas · 767 KB · 5 subjects",
    "parts": 5,
-   "v": 1795692635,
+   "v": 1796297120,
    "split": "lib-igcse-index.json",
    "short": "IGCSE"
   },
