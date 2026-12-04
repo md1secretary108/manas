@@ -19139,7 +19139,12 @@
         }
        ],
        "note": "Biochemical diagnosis of Cushing syndrome, adrenal insufficiency, hyperaldosteronism, phaeochromocytoma and CAH.",
-       "expanded": false
+       "expanded": false,
+       "manas": {
+        "map": "med-hhp303-adrenal-function-tests",
+        "part": "y3",
+        "library": "mbchb"
+       }
       },
       {
        "id": "med-medhhp303-2",
@@ -24499,7 +24504,12 @@
         }
        ],
        "note": "HIV virology, diagnosis, antiretroviral therapy and prevention according to Kenyan guidelines.",
-       "expanded": false
+       "expanded": false,
+       "manas": {
+        "map": "med-hmm300-hiv-retroviruses",
+        "part": "y3",
+        "library": "mbchb"
+       }
       },
       {
        "id": "med-medhmm300-2",
@@ -29048,7 +29058,12 @@
         }
        ],
        "note": "IgE-mediated allergy and emergency management of anaphylaxis, including antivenom reactions.",
-       "expanded": false
+       "expanded": false,
+       "manas": {
+        "map": "med-hhp302-type-i-hypersensitivity-anaphylaxis",
+        "part": "y3",
+        "library": "mbchb"
+       }
       },
       {
        "id": "med-medhhp302-2",
@@ -37898,7 +37913,12 @@
         }
        ],
        "note": "Assessing fitness for anaesthesia with history, examination, ASA grading and medicine review.",
-       "expanded": false
+       "expanded": false,
+       "manas": {
+        "map": "med-hsu305-preoperative-assessment",
+        "part": "y3",
+        "library": "mbchb"
+       }
       },
       {
        "id": "med-medhsu305-2",
@@ -77927,7 +77947,12 @@
         }
        ],
        "note": "Expected patterns of weight, length and head growth, and how growth charts and z-scores identify malnutrition.",
-       "expanded": false
+       "expanded": false,
+       "manas": {
+        "map": "med-hpd300-normal-growth-anthropometry",
+        "part": "y3",
+        "library": "mbchb"
+       }
       },
       {
        "id": "med-medhpd300-2",
@@ -82384,7 +82409,12 @@
         }
        ],
        "note": "The hypothalamic-pituitary-ovarian axis and the ovarian and endometrial changes of the menstrual cycle.",
-       "expanded": false
+       "expanded": false,
+       "manas": {
+        "map": "med-hog300-menstrual-cycle-physiology",
+        "part": "y3",
+        "library": "mbchb"
+       }
       },
       {
        "id": "med-medhog300-2",
@@ -141084,6 +141114,4338 @@
     }
    },
    "part": "y4"
+  },
+  {
+   "id": "med-hhp302-type-i-hypersensitivity-anaphylaxis",
+   "title": "HHP 302 · In depth: Type I hypersensitivity and anaphylaxis",
+   "look": "forest",
+   "layout": "side",
+   "lines": "curved",
+   "created": 1796362109671,
+   "updated": 1796362109671,
+   "library": "mbchb",
+   "deepOf": "med-hhp302",
+   "data": {
+    "direction": 2,
+    "nodeData": {
+     "id": "mdhhp302an-root",
+     "topic": "Type I hypersensitivity and anaphylaxis in depth",
+     "note": "IgE allergy from mechanism to bedside: features, tests, emergency care and prevention. Study aid, reviewed by AI; doctor review in progress — confirm with your lecturer and current guidelines.",
+     "children": [
+      {
+       "id": "mdhhp302an-definitions-and-overview",
+       "topic": "Definitions and overview",
+       "note": "What type I reactions and anaphylaxis are.",
+       "children": [
+        {
+         "id": "mdhhp302an-type-i-hypersensitivity",
+         "topic": "Type I hypersensitivity",
+         "note": "An immediate, IgE-mediated reaction to a harmless antigen (allergen) in a person already sensitised; starts within minutes of re-exposure.",
+         "manas": {
+          "q": "What defines a type I hypersensitivity reaction?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-atopy",
+         "topic": "Atopy",
+         "note": "An inherited tendency to make IgE to common environmental allergens; asthma, allergic rhinitis, eczema and food allergy cluster in atopic families.",
+         "manas": {
+          "q": "What is atopy?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-anaphylaxis",
+         "topic": "Anaphylaxis",
+         "note": "A severe, life-threatening systemic hypersensitivity reaction of rapid onset, with airway, breathing or circulation problems, usually with skin or mucosal changes.",
+         "manas": {
+          "q": "How is anaphylaxis defined?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-allergic-vs-non-allergic-ana",
+         "topic": "Allergic vs non-allergic anaphylaxis",
+         "note": "Most is IgE-mediated; some drugs (e.g. opioids, radiocontrast) trigger mast cells directly, without prior sensitisation. Emergency treatment is the same.",
+         "manas": {
+          "q": "Can anaphylaxis occur without IgE? Give examples."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-common-triggers",
+         "topic": "Common triggers",
+         "note": "Foods (peanut, tree nuts, milk, egg, fish, shellfish), drugs (beta-lactams, NSAIDs, neuromuscular blockers), insect stings, latex; some cases are idiopathic.",
+         "manas": {
+          "q": "Name the main trigger groups for anaphylaxis."
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp302an-immunopathogenesis",
+       "topic": "Immunopathogenesis",
+       "note": "From sensitisation to mediator release.",
+       "children": [
+        {
+         "id": "mdhhp302an-sensitisation-phase",
+         "topic": "Sensitisation phase",
+         "note": "Dendritic cells present allergen to naive CD4 T cells, which become Th2 cells; Th2 help drives B cells to switch to IgE. No symptoms at this stage.",
+         "manas": {
+          "q": "What happens during the sensitisation phase?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-th2-cytokines",
+         "topic": "Th2 cytokines",
+         "note": "IL-4 and IL-13 drive B-cell class switching to IgE; IL-5 recruits and activates eosinophils.",
+         "manas": {
+          "q": "Which cytokines drive IgE class switching, and which recruits eosinophils?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-fc-ri-receptor",
+         "topic": "FcεRI receptor",
+         "note": "High-affinity IgE receptor on mast cells and basophils; bound IgE 'arms' these cells so they respond fast on re-exposure.",
+         "manas": {
+          "q": "Which receptor binds IgE on mast cells?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-cross-linking-and-degranulat",
+         "topic": "Cross-linking and degranulation",
+         "note": "A multivalent allergen bridges two or more bound IgE molecules, triggering signalling, calcium influx and release of granule contents within minutes.",
+         "manas": {
+          "q": "What triggers mast cell degranulation in type I reactions?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-preformed-mediators",
+         "topic": "Preformed mediators",
+         "note": "Stored in granules and released at once: histamine, tryptase, chymase, heparin and some TNF.",
+         "manas": {
+          "q": "Name three preformed mast cell mediators."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-newly-made-mediators",
+         "topic": "Newly made mediators",
+         "note": "Made within minutes from membrane lipids: leukotrienes C4/D4/E4 (strong bronchoconstriction), prostaglandin D2 and platelet-activating factor.",
+         "manas": {
+          "q": "Which lipid mediators are newly synthesised by mast cells?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-histamine-actions",
+         "topic": "Histamine actions",
+         "note": "H1: vasodilation, leaky capillaries, bronchoconstriction, itch, urticaria. H2: gastric acid and some vasodilation.",
+         "manas": {
+          "q": "What effects does histamine cause through H1 receptors?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-late-phase-reaction",
+         "topic": "Late-phase reaction",
+         "note": "Hours after the early phase, recruited eosinophils, basophils and Th2 cells cause renewed inflammation, e.g. ongoing airway narrowing in asthma.",
+         "manas": {
+          "q": "Which cells drive the late-phase reaction?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-why-shock-develops",
+         "topic": "Why shock develops",
+         "note": "Widespread vasodilation plus capillary leak shift fluid out of vessels, causing distributive and hypovolaemic shock; the heart may also be depressed.",
+         "manas": {
+          "q": "Why does anaphylaxis cause shock?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp302an-clinical-features",
+       "topic": "Clinical features",
+       "note": "How anaphylaxis presents.",
+       "children": [
+        {
+         "id": "mdhhp302an-skin-and-mucosa",
+         "topic": "Skin and mucosa",
+         "note": "Urticaria, flushing, itch, angioedema of lips, tongue, eyes. Skin signs may be absent or appear late, so their absence does not exclude anaphylaxis.",
+         "manas": {
+          "q": "Does absence of a rash exclude anaphylaxis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-airway",
+         "topic": "Airway",
+         "note": "Throat tightness, hoarse voice, stridor and difficulty swallowing from laryngeal and tongue swelling.",
+         "manas": {
+          "q": "What airway signs suggest anaphylaxis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-breathing",
+         "topic": "Breathing",
+         "note": "Shortness of breath, wheeze, cough, tiring, hypoxia and cyanosis; may mimic acute asthma.",
+         "manas": {
+          "q": "List the breathing features of anaphylaxis."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-circulation",
+         "topic": "Circulation",
+         "note": "Pale, clammy, tachycardia, hypotension, faintness, collapse, arrhythmia and cardiac arrest.",
+         "manas": {
+          "q": "List the circulation features of anaphylaxis."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-gut-features",
+         "topic": "Gut features",
+         "note": "Crampy abdominal pain, vomiting and diarrhoea, especially after food or insect stings.",
+         "manas": {
+          "q": "Which gut symptoms occur in anaphylaxis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-speed-of-onset",
+         "topic": "Speed of onset",
+         "note": "Fatal reactions progress fastest after IV drugs, then insect stings, then foods.",
+         "manas": {
+          "q": "Which trigger route leads to the fastest fatal reactions?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-biphasic-reaction",
+         "topic": "Biphasic reaction",
+         "note": "Symptoms return hours after full recovery without new exposure; one reason patients are observed after treatment.",
+         "manas": {
+          "q": "What is a biphasic anaphylactic reaction?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-diagnostic-criteria",
+         "topic": "Diagnostic criteria",
+         "note": "Acute skin/mucosal signs plus breathing, circulation or severe gut compromise; or hypotension, bronchospasm or laryngeal involvement after a likely allergen, even without skin signs.",
+         "manas": {
+          "q": "Summarise the clinical criteria for anaphylaxis."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-severity-risk-factors",
+         "topic": "Severity risk factors",
+         "note": "Asthma (especially poorly controlled), heart disease, mastocytosis, delayed adrenaline and standing or sitting up suddenly during the reaction.",
+         "manas": {
+          "q": "Name factors that raise the risk of severe anaphylaxis."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-differential-diagnosis",
+         "topic": "Differential diagnosis",
+         "note": "Vasovagal faint, acute asthma, panic attack, hereditary or ACE-inhibitor angioedema, septic shock and scombroid fish poisoning.",
+         "manas": {
+          "q": "Give four differentials of anaphylaxis."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-vasovagal-vs-anaphylaxis",
+         "topic": "Vasovagal vs anaphylaxis",
+         "note": "Vasovagal: pallor, bradycardia, nausea, quick recovery lying flat, no urticaria or wheeze. Anaphylaxis: usually tachycardia with skin or airway signs.",
+         "manas": {
+          "q": "How do you tell a faint from anaphylaxis?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp302an-investigations",
+       "topic": "Investigations",
+       "note": "Diagnosis is clinical; tests confirm and find the cause.",
+       "children": [
+        {
+         "id": "mdhhp302an-do-not-delay-treatment",
+         "topic": "Do not delay treatment",
+         "note": "Anaphylaxis is a clinical diagnosis; give adrenaline first and take samples once resuscitation is under way.",
+         "manas": {
+          "q": "Should treatment wait for tryptase results?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-tryptase-sample-timing",
+         "topic": "Tryptase sample timing",
+         "note": "First sample as soon as possible after treatment starts, a second about 1–2 h after onset (no later than 4 h), and a baseline at least 24 h after recovery.",
+         "manas": {
+          "q": "When should tryptase samples be taken?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-interpreting-tryptase",
+         "topic": "Interpreting tryptase",
+         "note": "A rise above baseline supports mast cell activation; a normal value does not exclude anaphylaxis, especially food reactions.",
+         "manas": {
+          "q": "Does a normal tryptase exclude anaphylaxis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-raised-baseline-tryptase",
+         "topic": "Raised baseline tryptase",
+         "note": "A high baseline tryptase raises suspicion of an underlying mast cell disorder such as mastocytosis.",
+         "manas": {
+          "q": "What does a raised baseline tryptase suggest?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-skin-prick-testing",
+         "topic": "Skin prick testing",
+         "note": "Allergen put on skin and pricked; a wheal and flare shows sensitisation. Stop antihistamines beforehand; done where resuscitation is available.",
+         "manas": {
+          "q": "What must patients stop before skin prick testing?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-specific-ige-blood-test",
+         "topic": "Specific IgE blood test",
+         "note": "Measures IgE to a named allergen; useful when skin tests are not possible (eczema, antihistamines, dermographism).",
+         "manas": {
+          "q": "When is specific IgE preferred to skin testing?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-sensitisation-is-not-allergy",
+         "topic": "Sensitisation is not allergy",
+         "note": "A positive skin or IgE test shows sensitisation only; it must match the clinical history to mean true allergy.",
+         "manas": {
+          "q": "Does a positive specific IgE prove clinical allergy?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-component-resolved-diagnosti",
+         "topic": "Component-resolved diagnostics",
+         "note": "Measures IgE to single allergen proteins, e.g. peanut Ara h 2, which better predicts true peanut allergy than whole-extract tests.",
+         "manas": {
+          "q": "What does component-resolved diagnostics measure?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-oral-food-challenge",
+         "topic": "Oral food challenge",
+         "note": "Gradually rising doses of the food under supervision; the gold standard to confirm or exclude food allergy.",
+         "manas": {
+          "q": "What is the gold-standard test for food allergy?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-drug-and-venom-testing",
+         "topic": "Drug and venom testing",
+         "note": "Specialist intradermal tests and supervised drug challenges, e.g. to confirm or remove a penicillin allergy label.",
+         "manas": {
+          "q": "How is a suspected drug allergy confirmed?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp302an-acute-management",
+       "topic": "Acute management",
+       "note": "ABCDE, adrenaline first.",
+       "children": [
+        {
+         "id": "mdhhp302an-call-for-help-remove-trigger",
+         "topic": "Call for help, remove trigger",
+         "note": "Use an ABCDE approach, call for help early and stop the suspected trigger, e.g. stop a running infusion.",
+         "manas": {
+          "q": "What are the first steps when anaphylaxis is suspected?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-how-adrenaline-works",
+         "topic": "How adrenaline works",
+         "note": "α1: vasoconstriction, less oedema. β1: stronger, faster heart. β2: bronchodilation and reduced mediator release from mast cells.",
+         "manas": {
+          "q": "How does adrenaline reverse anaphylaxis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-why-im-thigh-not-sc",
+         "topic": "Why IM thigh, not SC",
+         "note": "IM injection into the anterolateral thigh gives faster, more reliable absorption than subcutaneous; IM is safer than an IV bolus.",
+         "manas": {
+          "q": "Why is adrenaline given IM into the thigh?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-positioning",
+         "topic": "Positioning",
+         "note": "Lie flat with legs raised; sit up if breathing is hard; left side if pregnant. Do not stand the patient up suddenly — this can cause cardiac arrest.",
+         "manas": {
+          "q": "How should a patient with anaphylaxis be positioned?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-oxygen-and-fluids",
+         "topic": "Oxygen and fluids",
+         "note": "High-flow oxygen; rapid IV crystalloid bolus for shock, repeated as needed — large volumes may be required.",
+         "manas": {
+          "q": "Which supportive treatments are given in anaphylaxis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-bronchospasm",
+         "topic": "Bronchospasm",
+         "note": "After IM adrenaline, give inhaled bronchodilator (e.g. salbutamol) for persisting wheeze.",
+         "manas": {
+          "q": "What is added for persistent wheeze after adrenaline?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-refractory-anaphylaxis",
+         "topic": "Refractory anaphylaxis",
+         "note": "Breathing or circulation problems despite two IM adrenaline doses: start a low-dose IV adrenaline infusion with expert (critical care) help.",
+         "manas": {
+          "q": "What defines refractory anaphylaxis, and how is it treated?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-patients-on-beta-blockers",
+         "topic": "Patients on beta-blockers",
+         "note": "Adrenaline may work poorly; IV glucagon is used if response is inadequate.",
+         "manas": {
+          "q": "Which drug helps adrenaline-resistant anaphylaxis in beta-blocked patients?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-antihistamines-and-steroids",
+         "topic": "Antihistamines and steroids",
+         "note": "Not life-saving: antihistamines ease skin symptoms after stabilisation; steroids are no longer routine in some guidelines. Never replace adrenaline.",
+         "manas": {
+          "q": "What role do antihistamines and steroids play in anaphylaxis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-observation",
+         "topic": "Observation",
+         "note": "Watch for deterioration and biphasic reactions; observe longer after severe reactions or if more than one dose of adrenaline was needed.",
+         "manas": {
+          "q": "Why are patients observed after anaphylaxis treatment?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-before-discharge",
+         "topic": "Before discharge",
+         "note": "Adrenaline autoinjectors with training, written emergency plan, allergy clinic referral and clear advice on the trigger.",
+         "manas": {
+          "q": "What should every patient have before discharge after anaphylaxis?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp302an-long-term-care-and-preventio",
+       "topic": "Long-term care and prevention",
+       "note": "Stop it happening again.",
+       "children": [
+        {
+         "id": "mdhhp302an-avoidance-and-education",
+         "topic": "Avoidance and education",
+         "note": "Identify and avoid the trigger: read food labels, record drug allergies in notes, wear an alert bracelet.",
+         "manas": {
+          "q": "What is the main long-term measure after anaphylaxis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-carry-two-autoinjectors",
+         "topic": "Carry two autoinjectors",
+         "note": "Carry two at all times, since a second dose may be needed; teach the patient and family how and when to use them.",
+         "manas": {
+          "q": "Why should patients carry two adrenaline autoinjectors?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-venom-immunotherapy",
+         "topic": "Venom immunotherapy",
+         "note": "Repeated, gradually increasing doses of insect venom greatly reduce the risk of future sting anaphylaxis.",
+         "manas": {
+          "q": "Which treatment prevents future insect-sting anaphylaxis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-food-immunotherapy",
+         "topic": "Food immunotherapy",
+         "note": "Oral immunotherapy (e.g. peanut) raises the reaction threshold (desensitisation) but needs ongoing daily dosing.",
+         "manas": {
+          "q": "What does oral immunotherapy for food allergy achieve?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-omalizumab",
+         "topic": "Omalizumab",
+         "note": "Anti-IgE monoclonal antibody: lowers free IgE and FcεRI on mast cells; used for severe allergic asthma and chronic spontaneous urticaria.",
+         "manas": {
+          "q": "How does omalizumab work?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-penicillin-allergy-labels",
+         "topic": "Penicillin allergy labels",
+         "note": "Most penicillin allergy labels are wrong; specialist testing can remove them and allow first-line antibiotics.",
+         "manas": {
+          "q": "Why does penicillin allergy delabelling matter?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp302an-complications-and-prognosis",
+       "topic": "Complications and prognosis",
+       "note": "What can go wrong.",
+       "children": [
+        {
+         "id": "mdhhp302an-causes-of-death",
+         "topic": "Causes of death",
+         "note": "Airway obstruction, bronchospasm with hypoxia, or cardiovascular collapse and cardiac arrest.",
+         "manas": {
+          "q": "What are the mechanisms of death in anaphylaxis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-kounis-syndrome",
+         "topic": "Kounis syndrome",
+         "note": "Acute coronary syndrome triggered by an allergic reaction (mast cell mediators cause coronary spasm or plaque rupture).",
+         "manas": {
+          "q": "What is Kounis syndrome?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-adrenaline-dosing-errors",
+         "topic": "Adrenaline dosing errors",
+         "note": "Giving 1 mg/mL adrenaline IV by mistake, or a large IV bolus, can cause severe hypertension, arrhythmia and myocardial ischaemia.",
+         "manas": {
+          "q": "What harm follows inappropriate IV adrenaline?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-fear-and-quality-of-life",
+         "topic": "Fear and quality of life",
+         "note": "Anxiety about future reactions is common in patients and families; an action plan and education help.",
+         "manas": {
+          "q": "Why is psychological support part of anaphylaxis care?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp302an-exam-pearls",
+       "topic": "Exam pearls",
+       "note": "High-yield points.",
+       "children": [
+        {
+         "id": "mdhhp302an-no-absolute-contraindication",
+         "topic": "No absolute contraindication",
+         "note": "There is no absolute contraindication to adrenaline in anaphylaxis, including in older people and heart disease.",
+         "manas": {
+          "q": "Is there an absolute contraindication to adrenaline in anaphylaxis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-im-1-1000-vs-arrest-1-10-000",
+         "topic": "IM 1:1000 vs arrest 1:10,000",
+         "note": "Anaphylaxis: IM 1 mg/mL (1:1000). Cardiac arrest: IV adrenaline as 1 mg in 10 mL (1:10,000). Do not mix them up.",
+         "manas": {
+          "q": "Which adrenaline strength is used IM in anaphylaxis vs IV in cardiac arrest?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-angioedema-without-urticaria",
+         "topic": "Angioedema without urticaria",
+         "note": "Think hereditary angioedema or ACE-inhibitor angioedema (bradykinin-mediated); responds poorly to adrenaline and antihistamines.",
+         "manas": {
+          "q": "What should angioedema without urticaria make you think of?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-type-i-is-fast",
+         "topic": "Type I is fast",
+         "note": "Type I occurs within minutes; type IV (e.g. contact dermatitis) appears 48–72 h after exposure.",
+         "manas": {
+          "q": "How does the timing of type I differ from type IV hypersensitivity?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp302an-around-the-world",
+       "topic": "🌍 Around the world",
+       "note": "IM adrenaline is first line everywhere; other steps differ a little.",
+       "children": [
+        {
+         "id": "mdhhp302an-kenya",
+         "topic": "Kenya",
+         "note": "Kenya MoH clinical guidelines put IM adrenaline first, with ABC support. Keep adrenaline ready whenever high-risk drugs such as antivenom are given.",
+         "manas": {
+          "q": "What is first-line anaphylaxis treatment in Kenyan guidelines?"
+         },
+         "hyperLink": "https://health.go.ke/sites/default/files/2025-04/Clinical%20Guidelines%20for%20Management%20Level%204%20Primary%20Care%20Hospitals%20Level%205%20Secondary%20Hospitals%20Level%206%20Tertiary%20Hospitals%20%E2%80%93%20National%20Hospitals.pdf",
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-world-allergy-organization",
+         "topic": "World Allergy Organization",
+         "note": "WAO anaphylaxis guidance sets clinical diagnostic criteria and names IM adrenaline as first-line treatment.",
+         "manas": {
+          "q": "Which global body publishes anaphylaxis diagnostic criteria?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-resuscitation-council-uk",
+         "topic": "Resuscitation Council UK",
+         "note": "Its 2021 guideline: IM adrenaline, a low-dose IV adrenaline infusion if no response after two IM doses; steroids not routine.",
+         "manas": {
+          "q": "What does Resuscitation Council UK advise after two failed IM adrenaline doses?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-eaaci-europe",
+         "topic": "EAACI (Europe)",
+         "note": "European anaphylaxis guidelines also place IM adrenaline first; antihistamines and steroids are only second-line.",
+         "manas": {
+          "q": "How do EAACI guidelines rank antihistamines and steroids?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-us-practice-parameter",
+         "topic": "US practice parameter",
+         "note": "AAAAI/ACAAI 2023: if adrenaline works promptly, fully and durably, immediate emergency services may not always be needed.",
+         "manas": {
+          "q": "What did the US 2023 parameter say about EMS after a good adrenaline response?"
+         },
+         "hyperLink": "https://doi.org/10.1016/j.anai.2023.09.015",
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp302an-latest-research",
+       "topic": "🆕 Latest research",
+       "note": "Papers read 2026-12-04.",
+       "children": [
+        {
+         "id": "mdhhp302an-2023-us-practice-parameter",
+         "topic": "2023 US practice parameter",
+         "note": "Revised diagnostic criteria; tryptase helps diagnosis and finds mast cell disorders; for most indications, stopping beta-blockers/ACE inhibitors may carry more risk than continuing.",
+         "manas": {
+          "q": "What did the 2023 parameter say about beta-blockers and ACE inhibitors?",
+          "ref": "Ann Allergy Asthma Immunol 2024"
+         },
+         "hyperLink": "https://doi.org/10.1016/j.anai.2023.09.015",
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-wao-grading-update",
+         "topic": "WAO grading update",
+         "note": "WAO proposed a modified grading system for systemic allergic reactions, aligned with the CoFAR food allergy scale, aiming at one grading for allergen immunotherapy reactions whatever the allergen or route.",
+         "manas": {
+          "q": "What was the aim of the updated WAO grading system?",
+          "ref": "World Allergy Organ J 2024"
+         },
+         "hyperLink": "https://doi.org/10.1016/j.waojou.2024.100876",
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-needle-free-adrenaline",
+         "topic": "Needle-free adrenaline",
+         "note": "Nasal spray, nasal powder and sublingual film adrenaline gave drug levels comparable to 0.3 mg autoinjector or IM injection; may help injection fear and carriage.",
+         "manas": {
+          "q": "How do needle-free adrenaline forms compare with IM injection?",
+          "ref": "Ann Allergy Asthma Immunol 2023"
+         },
+         "hyperLink": "https://doi.org/10.1016/j.anai.2023.05.033",
+         "children": []
+        },
+        {
+         "id": "mdhhp302an-who-needs-epinephrine",
+         "topic": "Who needs epinephrine?",
+         "note": "Poor response to adrenaline, especially after 2 doses, marks severity and need for urgent escalation; patients must not rely on autoinjectors alone.",
+         "manas": {
+          "q": "What marks severe anaphylaxis needing urgent escalation?",
+          "ref": "J Allergy Clin Immunol Pract 2023"
+         },
+         "hyperLink": "https://doi.org/10.1016/j.jaip.2023.02.002",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "part": "y3"
+  },
+  {
+   "id": "med-hhp303-adrenal-function-tests",
+   "title": "HHP 303 · In depth: Adrenal function tests",
+   "look": "forest",
+   "layout": "side",
+   "lines": "curved",
+   "created": 1796362109677,
+   "updated": 1796362109677,
+   "library": "mbchb",
+   "deepOf": "med-hhp303",
+   "data": {
+    "direction": 2,
+    "nodeData": {
+     "id": "mdhhp303af-root",
+     "topic": "Adrenal function tests in depth",
+     "note": "Testing the adrenal glands: physiology, low and high cortisol, aldosterone, catecholamines, CAH and pitfalls. Study aid, reviewed by AI; doctor review in progress — confirm with your lecturer and current guidelines.",
+     "children": [
+      {
+       "id": "mdhhp303af-physiology-and-hpa-axis",
+       "topic": "Physiology and HPA axis",
+       "note": "What the tests measure.",
+       "children": [
+        {
+         "id": "mdhhp303af-adrenal-zones",
+         "topic": "Adrenal zones",
+         "note": "Cortex: glomerulosa makes aldosterone, fasciculata cortisol, reticularis androgens ('salt, sugar, sex'). Medulla makes adrenaline and noradrenaline.",
+         "manas": {
+          "q": "Which hormone does each adrenal cortex zone make?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-hpa-axis",
+         "topic": "HPA axis",
+         "note": "Hypothalamic CRH drives pituitary ACTH (cut from POMC), which drives adrenal cortisol; cortisol feeds back to suppress CRH and ACTH.",
+         "manas": {
+          "q": "Describe the HPA axis and its feedback."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-aldosterone-control",
+         "topic": "Aldosterone control",
+         "note": "Mainly renin–angiotensin and plasma potassium; ACTH has only a minor role, so pituitary failure spares aldosterone.",
+         "manas": {
+          "q": "Why is aldosterone preserved in secondary adrenal insufficiency?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-cortisol-in-blood",
+         "topic": "Cortisol in blood",
+         "note": "Most cortisol is bound to cortisol-binding globulin (CBG) and albumin; only free cortisol is active, but routine assays measure total cortisol.",
+         "manas": {
+          "q": "Which form of cortisol do routine assays measure?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-cortisol-actions",
+         "topic": "Cortisol actions",
+         "note": "Raises glucose (gluconeogenesis), breaks down protein, dampens inflammation and immunity, and supports vascular tone and blood pressure.",
+         "manas": {
+          "q": "List the main actions of cortisol."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-stress-and-pulses",
+         "topic": "Stress and pulses",
+         "note": "Cortisol is released in pulses and rises with illness, surgery and stress, so a single random value is hard to interpret.",
+         "manas": {
+          "q": "Why is a random cortisol hard to interpret?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-steroid-pathway",
+         "topic": "Steroid pathway",
+         "note": "Cholesterol → pregnenolone → progesterone/17-OHP; 21-hydroxylase then 11β-hydroxylase make cortisol (and, via DOC, aldosterone).",
+         "manas": {
+          "q": "Which two enzymes convert 17-OHP to cortisol?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-catecholamine-pathway",
+         "topic": "Catecholamine pathway",
+         "note": "Tyrosine → DOPA → dopamine → noradrenaline → adrenaline (PNMT, induced by cortisol). COMT turns them into metanephrines.",
+         "manas": {
+          "q": "Which enzyme turns catecholamines into metanephrines?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp303af-adrenal-insufficiency-tests",
+       "topic": "Adrenal insufficiency tests",
+       "note": "Is cortisol too low, and where is the fault?",
+       "children": [
+        {
+         "id": "mdhhp303af-primary-secondary-tertiary",
+         "topic": "Primary, secondary, tertiary",
+         "note": "Primary: adrenal failure, high ACTH. Secondary: pituitary, low ACTH. Tertiary: hypothalamic. Long-term glucocorticoids (suppressing CRH and ACTH) are the commonest cause overall.",
+         "manas": {
+          "q": "How do primary and secondary adrenal insufficiency differ in ACTH?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-morning-cortisol",
+         "topic": "Morning cortisol",
+         "note": "Taken about 8–9 am at the natural peak: very low strongly suggests insufficiency, high makes it unlikely; cut-offs are assay-specific and middle values need a dynamic test.",
+         "manas": {
+          "q": "How is an early-morning cortisol interpreted?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-plasma-acth",
+         "topic": "Plasma ACTH",
+         "note": "Paired with cortisol: high ACTH means primary, low or normal means secondary. Collect in EDTA, on ice, and separate quickly.",
+         "manas": {
+          "q": "How should an ACTH sample be handled?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-short-synacthen-protocol",
+         "topic": "Short Synacthen protocol",
+         "note": "Cortisol at baseline, then 30 (± 60) min after 250 µg tetracosactide IM or IV; failure to reach the assay-specific threshold confirms insufficiency.",
+         "manas": {
+          "q": "Describe the short Synacthen test."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-synacthen-after-recent-pitui",
+         "topic": "Synacthen after recent pituitary injury",
+         "note": "May be falsely normal in the first weeks after acute pituitary damage, because the adrenals have not yet atrophied.",
+         "manas": {
+          "q": "When can a short Synacthen test be falsely normal?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-low-dose-synacthen",
+         "topic": "Low-dose Synacthen",
+         "note": "A 1 µg test has been used for suspected secondary insufficiency, but accuracy varies with dose, route, timing and assay.",
+         "manas": {
+          "q": "Why is the low-dose Synacthen test debated?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-insulin-tolerance-test",
+         "topic": "Insulin tolerance test",
+         "note": "Insulin-induced hypoglycaemia tests the whole HPA axis (and GH); the gold standard, but unsafe in ischaemic heart disease or epilepsy; needs close supervision.",
+         "manas": {
+          "q": "What is the gold-standard HPA axis test, and its contraindications?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-renin-and-aldosterone",
+         "topic": "Renin and aldosterone",
+         "note": "In primary insufficiency renin is high and aldosterone low (mineralocorticoid loss); both are normal in secondary.",
+         "manas": {
+          "q": "What do renin and aldosterone show in primary adrenal insufficiency?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-finding-the-cause",
+         "topic": "Finding the cause",
+         "note": "Adrenal (21-hydroxylase) antibodies for autoimmune Addison; adrenal CT for TB (calcification), haemorrhage or metastases.",
+         "manas": {
+          "q": "Which tests find the cause of primary adrenal insufficiency?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-crisis-treat-first",
+         "topic": "Crisis: treat first",
+         "note": "Take blood for cortisol and ACTH, then give IV hydrocortisone at once; never delay treatment for a test.",
+         "manas": {
+          "q": "In suspected adrenal crisis, should hydrocortisone wait for test results?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp303af-cushing-syndrome-tests",
+       "topic": "Cushing syndrome tests",
+       "note": "Confirm excess, find the source.",
+       "children": [
+        {
+         "id": "mdhhp303af-step-1-exclude-steroid-use",
+         "topic": "Step 1: exclude steroid use",
+         "note": "Ask about oral, inhaled, topical, injected and herbal steroids before any test — exogenous steroids are the commonest cause.",
+         "manas": {
+          "q": "What must be excluded before testing for Cushing syndrome?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-1-mg-overnight-dst",
+         "topic": "1 mg overnight DST",
+         "note": "Dexamethasone 1 mg at 11 pm, cortisol at 8–9 am; normal people suppress to below 50 nmol/L (1.8 µg/dL).",
+         "manas": {
+          "q": "What cortisol level after 1 mg dexamethasone counts as normal suppression?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-24-h-urinary-free-cortisol",
+         "topic": "24-h urinary free cortisol",
+         "note": "Measures free cortisol over a day; collect at least two. Errors from incomplete collection, high fluid intake or kidney impairment.",
+         "manas": {
+          "q": "Name pitfalls of 24-hour urinary free cortisol."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-late-night-salivary-cortisol",
+         "topic": "Late-night salivary cortisol",
+         "note": "Saliva at about 11 pm when cortisol should be lowest; easy at home, repeat twice. Upset by smoking, liquorice, shift work, bleeding gums.",
+         "manas": {
+          "q": "Why is salivary cortisol taken late at night?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-48-h-low-dose-dst",
+         "topic": "48-h low-dose DST",
+         "note": "0.5 mg dexamethasone 6-hourly for 48 h; failure to suppress cortisol supports Cushing syndrome.",
+         "manas": {
+          "q": "Describe the 48-hour low-dose dexamethasone test."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-pseudo-cushing-states",
+         "topic": "Pseudo-Cushing states",
+         "note": "Alcohol excess, depression, severe obesity and poorly controlled diabetes can mildly raise cortisol and give false positives.",
+         "manas": {
+          "q": "Name causes of pseudo-Cushing."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-step-2-plasma-acth",
+         "topic": "Step 2: plasma ACTH",
+         "note": "Once endogenous excess is proven: suppressed ACTH means an adrenal cause; normal or high means ACTH-dependent (pituitary or ectopic).",
+         "manas": {
+          "q": "What does a suppressed ACTH mean in Cushing syndrome?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-high-dose-dst",
+         "topic": "High-dose DST",
+         "note": "Pituitary adenomas usually keep partial feedback and suppress cortisol; ectopic ACTH tumours usually do not. Less accurate than the CRH test.",
+         "manas": {
+          "q": "How does the high-dose dexamethasone test separate pituitary from ectopic ACTH?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-crh-stimulation-test",
+         "topic": "CRH stimulation test",
+         "note": "ACTH and cortisol rise after CRH in Cushing disease but not usually in ectopic ACTH.",
+         "manas": {
+          "q": "What does the CRH test show in Cushing disease?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-bipss",
+         "topic": "BIPSS",
+         "note": "Inferior petrosal sinus sampling: a central-to-peripheral ACTH gradient (≥2 basal, ≥3 after CRH) points to a pituitary source.",
+         "manas": {
+          "q": "What does bilateral inferior petrosal sinus sampling show?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-imaging-after-biochemistry",
+         "topic": "Imaging after biochemistry",
+         "note": "Pituitary MRI (small adenomas may be invisible), adrenal CT if ACTH suppressed, chest/abdomen CT for ectopic tumours.",
+         "manas": {
+          "q": "Which imaging follows each Cushing biochemical result?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-clues-to-ectopic-acth",
+         "topic": "Clues to ectopic ACTH",
+         "note": "Very high cortisol and ACTH, marked hypokalaemia and rapid onset; sources include small cell lung cancer and bronchial carcinoid.",
+         "manas": {
+          "q": "What clues suggest ectopic ACTH secretion?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp303af-aldosterone-and-renin",
+       "topic": "Aldosterone and renin",
+       "note": "Primary aldosteronism work-up.",
+       "children": [
+        {
+         "id": "mdhhp303af-main-causes",
+         "topic": "Main causes",
+         "note": "Bilateral adrenal hyperplasia and aldosterone-producing adenoma (Conn); a common, treatable cause of hypertension.",
+         "manas": {
+          "q": "What are the two main causes of primary aldosteronism?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-preparing-for-the-ratio",
+         "topic": "Preparing for the ratio",
+         "note": "Correct low potassium first; take a mid-morning sample after the patient has been up for about 2 h and seated for 5–15 min.",
+         "manas": {
+          "q": "How should a patient be prepared for an aldosterone–renin ratio?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-drugs-that-distort-the-ratio",
+         "topic": "Drugs that distort the ratio",
+         "note": "Beta-blockers lower renin (false positive); diuretics, ACE inhibitors, ARBs and spironolactone raise renin (false negative). Interpret in context; specialists advise which drugs to pause.",
+         "manas": {
+          "q": "How do beta-blockers and ACE inhibitors affect the aldosterone–renin ratio?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-confirmatory-tests",
+         "topic": "Confirmatory tests",
+         "note": "Saline infusion, oral salt loading, fludrocortisone suppression or captopril challenge: aldosterone fails to suppress in primary aldosteronism.",
+         "manas": {
+          "q": "Name confirmatory tests for primary aldosteronism."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-subtyping",
+         "topic": "Subtyping",
+         "note": "Adrenal CT, then adrenal vein sampling: unilateral disease → adrenalectomy; bilateral → mineralocorticoid antagonist.",
+         "manas": {
+          "q": "How is unilateral separated from bilateral aldosteronism?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-secondary-hyperaldosteronism",
+         "topic": "Secondary hyperaldosteronism",
+         "note": "Renin and aldosterone both high: renal artery stenosis, diuretics, heart failure, cirrhosis.",
+         "manas": {
+          "q": "What pattern do renin and aldosterone show in secondary hyperaldosteronism?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-low-renin-low-aldosterone",
+         "topic": "Low renin, low aldosterone",
+         "note": "With hypertension and low potassium, think liquorice (blocks 11β-HSD2), Liddle syndrome or some CAH forms.",
+         "manas": {
+          "q": "What does hypertension with low renin and low aldosterone suggest?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp303af-catecholamines-and-phaeochro",
+       "topic": "Catecholamines and phaeochromocytoma",
+       "note": "Metanephrines first, imaging second.",
+       "children": [
+        {
+         "id": "mdhhp303af-why-metanephrines",
+         "topic": "Why metanephrines",
+         "note": "Tumours turn catecholamines into metanephrines continuously, while catecholamine release is episodic — so metanephrines are more sensitive.",
+         "manas": {
+          "q": "Why are metanephrines better than catecholamines for phaeochromocytoma?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-plasma-sample-conditions",
+         "topic": "Plasma sample conditions",
+         "note": "Plasma free metanephrines are most accurate drawn supine after a rest of about 30 minutes.",
+         "manas": {
+          "q": "How should plasma metanephrines be collected?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-interfering-drugs",
+         "topic": "Interfering drugs",
+         "note": "Tricyclics, MAO inhibitors, levodopa, sympathomimetics and phenoxybenzamine; also severe illness and stress.",
+         "manas": {
+          "q": "Name drugs that raise metanephrines falsely."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-reading-the-result",
+         "topic": "Reading the result",
+         "note": "Several-fold rises make a tumour very likely; mild rises are often false positives — repeat, or do a clonidine suppression test.",
+         "manas": {
+          "q": "How is a mildly raised metanephrine followed up?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-methoxytyramine",
+         "topic": "Methoxytyramine",
+         "note": "Dopamine metabolite; raised in some paragangliomas and suggests higher risk of metastatic disease.",
+         "manas": {
+          "q": "What does a raised methoxytyramine suggest?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-imaging-and-genetics",
+         "topic": "Imaging and genetics",
+         "note": "CT/MRI after positive biochemistry, then functional scans if needed; offer genetic testing (e.g. MEN2, VHL, NF1, SDH genes).",
+         "manas": {
+          "q": "Which genetic syndromes are linked to phaeochromocytoma?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-alpha-before-beta",
+         "topic": "Alpha before beta",
+         "note": "Before surgery give alpha-blockade first; a beta-blocker alone can cause unopposed alpha vasoconstriction and a hypertensive crisis.",
+         "manas": {
+          "q": "Why must alpha-blockade come before beta-blockade?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp303af-congenital-adrenal-hyperplas",
+       "topic": "Congenital adrenal hyperplasia",
+       "note": "17-OHP is the key test.",
+       "children": [
+        {
+         "id": "mdhhp303af-21-hydroxylase-deficiency",
+         "topic": "21-hydroxylase deficiency",
+         "note": "The large majority of CAH: low cortisol (and aldosterone in the salt-wasting form), high ACTH, high 17-OHP and excess adrenal androgens.",
+         "manas": {
+          "q": "What hormone pattern is seen in 21-hydroxylase deficiency?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-salt-wasting-crisis",
+         "topic": "Salt-wasting crisis",
+         "note": "In classic CAH, usually in the first weeks of life: vomiting, hyponatraemia, hyperkalaemia, high renin, shock — boys may have normal genitalia.",
+         "manas": {
+          "q": "When and how does a CAH salt-wasting crisis present?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-newborn-17-ohp-screening",
+         "topic": "Newborn 17-OHP screening",
+         "note": "Heel-prick 17-OHP screening is used in many countries; preterm, sick or very early samples give false positives.",
+         "manas": {
+          "q": "What causes false-positive newborn 17-OHP screens?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-non-classic-cah",
+         "topic": "Non-classic CAH",
+         "note": "Basal 17-OHP may be normal; an ACTH-stimulated 17-OHP rise confirms it. Presents later with hirsutism, acne or irregular periods.",
+         "manas": {
+          "q": "How is non-classic CAH confirmed?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-11-hydroxylase-deficiency",
+         "topic": "11β-hydroxylase deficiency",
+         "note": "Virilisation with hypertension and low potassium: raised 11-deoxycortisol and DOC (a mineralocorticoid).",
+         "manas": {
+          "q": "Which CAH form causes hypertension?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-steroid-profiling",
+         "topic": "Steroid profiling",
+         "note": "Mass spectrometry (LC-MS/MS) measures several steroids at once and is more specific than immunoassay.",
+         "manas": {
+          "q": "Why is LC-MS/MS preferred for steroid profiling?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp303af-pitfalls",
+       "topic": "Pitfalls",
+       "note": "Why results mislead.",
+       "children": [
+        {
+         "id": "mdhhp303af-oestrogen-raises-cbg",
+         "topic": "Oestrogen raises CBG",
+         "note": "Oral oestrogen (pill, HRT, pregnancy) raises CBG and total cortisol, causing false-positive DST; stop oral oestrogen about 6 weeks before if possible.",
+         "manas": {
+          "q": "How does the oral contraceptive pill affect the dexamethasone suppression test?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-low-cbg-states",
+         "topic": "Low CBG states",
+         "note": "Critical illness, nephrotic syndrome and cirrhosis lower CBG and albumin, so total cortisol looks low and insufficiency is overcalled.",
+         "manas": {
+          "q": "Which conditions make total cortisol falsely low?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-enzyme-inducers",
+         "topic": "Enzyme inducers",
+         "note": "Rifampicin, carbamazepine and phenytoin speed dexamethasone breakdown, so cortisol fails to suppress — a false-positive DST.",
+         "manas": {
+          "q": "Why can rifampicin cause a false-positive dexamethasone test?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-ritonavir-and-steroids",
+         "topic": "Ritonavir and steroids",
+         "note": "Ritonavir or azole antifungals block CYP3A4; with inhaled, nasal or injected steroids this can cause iatrogenic Cushing then adrenal suppression.",
+         "manas": {
+          "q": "Which HIV drug interaction can cause iatrogenic Cushing syndrome?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-steroid-cross-reaction",
+         "topic": "Steroid cross-reaction",
+         "note": "Prednisolone cross-reacts in many cortisol immunoassays, and hydrocortisone is cortisol; dexamethasone does not interfere.",
+         "manas": {
+          "q": "Which glucocorticoid does not interfere with cortisol assays?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-assay-specific-cut-offs",
+         "topic": "Assay-specific cut-offs",
+         "note": "Newer specific immunoassays and LC-MS/MS read lower than older assays, so pass thresholds must match the local assay.",
+         "manas": {
+          "q": "Why must Synacthen cut-offs match the local assay?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-timing-and-stress",
+         "topic": "Timing and stress",
+         "note": "Wrong sample time, acute illness, pain or a difficult blood draw can raise cortisol and mask insufficiency.",
+         "manas": {
+          "q": "Which factors can falsely raise a cortisol result?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp303af-exam-pearls",
+       "topic": "Exam pearls",
+       "note": "High-yield points.",
+       "children": [
+        {
+         "id": "mdhhp303af-pigmentation-and-potassium",
+         "topic": "Pigmentation and potassium",
+         "note": "Pigmentation and hyperkalaemia point to primary insufficiency (high ACTH, aldosterone loss); both absent in secondary.",
+         "manas": {
+          "q": "Which two features separate primary from secondary adrenal insufficiency?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-order-of-cushing-work-up",
+         "topic": "Order of Cushing work-up",
+         "note": "Confirm excess cortisol → measure ACTH → localise with dynamic tests and imaging. Never image first.",
+         "manas": {
+          "q": "What is the order of Cushing syndrome investigation?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-adrenal-incidentaloma",
+         "topic": "Adrenal incidentaloma",
+         "note": "Every adrenal incidentaloma needs a 1 mg DST; check metanephrines unless imaging shows a clearly benign lipid-rich adenoma; add aldosterone–renin ratio if hypertensive or hypokalaemic.",
+         "manas": {
+          "q": "Which tests does an adrenal incidentaloma need?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp303af-around-the-world",
+       "topic": "🌍 Around the world",
+       "note": "Major endocrine guidance; Kenya in general terms.",
+       "children": [
+        {
+         "id": "mdhhp303af-endocrine-society-cushing",
+         "topic": "Endocrine Society: Cushing",
+         "note": "Its 2008 guideline recommends one or two first-line tests (UFC, late-night salivary cortisol, 1 mg DST) and testing only those with suggestive features.",
+         "manas": {
+          "q": "Which first-line tests does the Endocrine Society recommend for Cushing syndrome?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-endocrine-society-primary-in",
+         "topic": "Endocrine Society: primary insufficiency",
+         "note": "Its 2016 guideline makes the short Synacthen test the diagnostic test of choice, with ACTH, renin and aldosterone to show the cause.",
+         "manas": {
+          "q": "What is the preferred diagnostic test for primary adrenal insufficiency?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-endocrine-society-phaeochrom",
+         "topic": "Endocrine Society: phaeochromocytoma",
+         "note": "Its 2014 guideline starts with plasma free or urinary fractionated metanephrines and advises considering genetic testing in all patients.",
+         "manas": {
+          "q": "Which first test does the Endocrine Society advise for phaeochromocytoma?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-ese-es-steroid-withdrawal",
+         "topic": "ESE/ES steroid withdrawal",
+         "note": "The 2024 joint European–US guideline covers glucocorticoid-induced adrenal insufficiency: taper faster in supraphysiological range, slower near physiological doses.",
+         "manas": {
+          "q": "How should glucocorticoid tapering change near physiological doses?"
+         },
+         "hyperLink": "https://doi.org/10.1210/clinem/dgae250",
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-kenya-practical-points",
+         "topic": "Kenya: practical points",
+         "note": "TB and HIV are important causes of Addison disease, and rifampicin is widely used — remember its effect on dexamethasone tests.",
+         "manas": {
+          "q": "Why is rifampicin especially relevant to adrenal testing in Kenya?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhhp303af-latest-research",
+       "topic": "🆕 Latest research",
+       "note": "Papers read 2026-12-04.",
+       "children": [
+        {
+         "id": "mdhhp303af-glucocorticoid-induced-insuf",
+         "topic": "Glucocorticoid-induced insufficiency",
+         "note": "At least 1% of people take chronic glucocorticoids; risk depends on dose, duration, potency, route and the person; withdrawal symptoms mimic insufficiency.",
+         "manas": {
+          "q": "What determines the risk of glucocorticoid-induced adrenal insufficiency?",
+          "ref": "J Clin Endocrinol Metab 2024"
+         },
+         "hyperLink": "https://doi.org/10.1210/clinem/dgae250",
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-approach-to-cushing-diagnosi",
+         "topic": "Approach to Cushing diagnosis",
+         "note": "Exclude steroids, screen with DST, UFC or salivary cortisol; ACTH splits ACTH-dependent (80–85%) from independent (15–20%); hair cortisol shows long-term exposure.",
+         "manas": {
+          "q": "What proportion of endogenous Cushing syndrome is ACTH-dependent?",
+          "ref": "J Clin Endocrinol Metab 2022"
+         },
+         "hyperLink": "https://doi.org/10.1210/clinem/dgac492",
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-dynamic-tests-meta-analysis",
+         "topic": "Dynamic tests meta-analysis",
+         "note": "62 studies: CRH test was most sensitive for Cushing disease (86.9%) and most specific against ectopic ACTH (93.9%); HDDST and desmopressin less accurate.",
+         "manas": {
+          "q": "Which dynamic test best separated Cushing disease from ectopic ACTH?",
+          "ref": "J Clin Endocrinol Metab 2023"
+         },
+         "hyperLink": "https://doi.org/10.1210/clinem/dgac686",
+         "children": []
+        },
+        {
+         "id": "mdhhp303af-synacthen-for-secondary-insu",
+         "topic": "Synacthen for secondary insufficiency",
+         "note": "ITT is the gold standard but limited by safety; Synacthen is safer, yet its accuracy varies with dose, route, timing and assay, so pretest probability matters.",
+         "manas": {
+          "q": "Why does pretest probability matter when using Synacthen for secondary insufficiency?",
+          "ref": "Biomedicines 2023"
+         },
+         "hyperLink": "https://doi.org/10.3390/biomedicines11030904",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "part": "y3"
+  },
+  {
+   "id": "med-hmm300-hiv-retroviruses",
+   "title": "HMM 300 · In depth: HIV and retroviruses",
+   "look": "forest",
+   "layout": "side",
+   "lines": "curved",
+   "created": 1796362109755,
+   "updated": 1796362109755,
+   "library": "mbchb",
+   "deepOf": "med-hmm300",
+   "data": {
+    "direction": 2,
+    "nodeData": {
+     "id": "mdhmm300hiv-root",
+     "topic": "HIV and retroviruses in depth",
+     "note": "Retrovirus structure, genome, replication, tropism, pathogenesis, diagnosis, drugs and resistance, plus HTLV-1. Study aid, reviewed by AI; doctor review in progress — confirm with your lecturer and current guidelines.",
+     "children": [
+      {
+       "id": "mdhmm300hiv-retroviruses-overview",
+       "topic": "Retroviruses overview",
+       "note": "Family and types.",
+       "children": [
+        {
+         "id": "mdhmm300hiv-what-defines-a-retrovirus",
+         "topic": "What defines a retrovirus",
+         "note": "Enveloped virus carrying two copies of positive-sense ssRNA plus reverse transcriptase, which copies the RNA into DNA that integrates into host chromosomes as a provirus.",
+         "manas": {
+          "q": "What defines a retrovirus?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-lentivirus-genus",
+         "topic": "Lentivirus genus",
+         "note": "HIV-1 and HIV-2 are lentiviruses: chronic infection with long clinical latency. HTLV-1 is a deltaretrovirus and transforms cells instead.",
+         "manas": {
+          "q": "To which retroviral genus does HIV belong?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-hiv-1-versus-hiv-2",
+         "topic": "HIV-1 versus HIV-2",
+         "note": "HIV-2 is largely confined to West Africa, transmits less efficiently, progresses more slowly, and is intrinsically resistant to NNRTIs.",
+         "manas": {
+          "q": "How does HIV-2 differ from HIV-1?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-hiv-1-groups-and-subtypes",
+         "topic": "HIV-1 groups and subtypes",
+         "note": "Group M causes the pandemic and splits into subtypes (A–D, F–H, J, K) plus circulating recombinant forms; groups N, O and P are rare.",
+         "manas": {
+          "q": "Which HIV-1 group causes the global pandemic?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-virion-structure",
+       "topic": "Virion structure",
+       "note": "What the particle is made of.",
+       "children": [
+        {
+         "id": "mdhmm300hiv-envelope-glycoproteins",
+         "topic": "Envelope glycoproteins",
+         "note": "Env is cleaved into gp120 (surface, receptor binding) and gp41 (transmembrane, fusion), held together as trimeric spikes on a host-derived lipid envelope.",
+         "manas": {
+          "q": "Which two glycoproteins form the HIV envelope spike?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-matrix-and-capsid",
+         "topic": "Matrix and capsid",
+         "note": "p17 matrix lines the inner envelope; p24 capsid forms the cone-shaped core and is the antigen detected by fourth-generation tests.",
+         "manas": {
+          "q": "Which HIV protein is the p24 antigen test detecting?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-core-contents",
+         "topic": "Core contents",
+         "note": "Two ssRNA copies with nucleocapsid p7, plus the three virion enzymes: reverse transcriptase, integrase and protease.",
+         "manas": {
+          "q": "What enzymes are carried inside the HIV virion?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-genome-organisation",
+       "topic": "Genome organisation",
+       "note": "Genes and what they make.",
+       "children": [
+        {
+         "id": "mdhmm300hiv-gag",
+         "topic": "gag",
+         "note": "Encodes the structural core polyprotein, cleaved by protease into matrix p17, capsid p24 and nucleocapsid p7.",
+         "manas": {
+          "q": "What does the gag gene encode?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-pol",
+         "topic": "pol",
+         "note": "Encodes the enzymes: reverse transcriptase (with RNase H), integrase and protease — the targets of most antiretroviral classes.",
+         "manas": {
+          "q": "What does the pol gene encode?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-env",
+         "topic": "env",
+         "note": "Encodes gp160, cleaved by a host protease into gp120 and gp41.",
+         "manas": {
+          "q": "What does the env gene encode?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-tat-and-rev",
+         "topic": "tat and rev",
+         "note": "Tat greatly increases transcription from the LTR promoter; Rev exports unspliced viral RNA from the nucleus.",
+         "manas": {
+          "q": "What are the roles of Tat and Rev?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-nef-vif-vpr-vpu",
+         "topic": "nef, vif, vpr, vpu",
+         "note": "Accessory proteins: Nef down-regulates CD4 and MHC I, Vif counteracts the host APOBEC3G, Vpr aids nuclear import, Vpu helps release.",
+         "manas": {
+          "q": "Name the HIV accessory genes and one function."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-long-terminal-repeats",
+         "topic": "Long terminal repeats",
+         "note": "LTRs flank the integrated provirus and contain the promoter and enhancer elements that host transcription factors such as NF-kB act on.",
+         "manas": {
+          "q": "What is the function of the HIV LTR?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-replication-cycle",
+       "topic": "Replication cycle",
+       "note": "Step by step — each step is a drug target.",
+       "children": [
+        {
+         "id": "mdhmm300hiv-1-attachment",
+         "topic": "1 Attachment",
+         "note": "gp120 binds CD4, then undergoes a conformational change that exposes the co-receptor binding site.",
+         "manas": {
+          "q": "What is the first receptor HIV binds?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-2-co-receptor-binding",
+         "topic": "2 Co-receptor binding",
+         "note": "gp120 then engages a chemokine co-receptor, CCR5 or CXCR4, which is required for entry.",
+         "manas": {
+          "q": "Which co-receptors can HIV use?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-3-fusion",
+         "topic": "3 Fusion",
+         "note": "gp41 inserts its fusion peptide into the cell membrane and collapses into a six-helix bundle, pulling the membranes together.",
+         "manas": {
+          "q": "Which protein mediates HIV membrane fusion?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-4-reverse-transcription",
+         "topic": "4 Reverse transcription",
+         "note": "RNA is copied into double-stranded DNA; the error rate and lack of proofreading generate resistance mutations.",
+         "manas": {
+          "q": "Which enzyme converts HIV RNA into DNA?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-5-integration",
+         "topic": "5 Integration",
+         "note": "Integrase inserts the viral DNA into host chromatin, creating a provirus that persists for the life of the cell.",
+         "manas": {
+          "q": "Which enzyme inserts HIV DNA into the host genome?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-6-transcription-and-translat",
+         "topic": "6 Transcription and translation",
+         "note": "Host RNA polymerase II transcribes the provirus; Tat amplifies this and Rev exports full-length transcripts for structural proteins.",
+         "manas": {
+          "q": "Which polymerase transcribes the HIV provirus?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-7-assembly-and-budding",
+         "topic": "7 Assembly and budding",
+         "note": "Gag polyproteins assemble at the membrane with genomic RNA and bud off, taking host lipid as envelope.",
+         "manas": {
+          "q": "Where does the HIV particle assemble?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-8-maturation",
+         "topic": "8 Maturation",
+         "note": "Protease cleaves Gag and Gag-Pol in the budded particle; without this the virion is immature and non-infectious.",
+         "manas": {
+          "q": "What does HIV protease do?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-tropism-and-reservoirs",
+       "topic": "Tropism and reservoirs",
+       "note": "Which cells, and where the virus hides.",
+       "children": [
+        {
+         "id": "mdhmm300hiv-r5-versus-x4-strains",
+         "topic": "R5 versus X4 strains",
+         "note": "R5 (macrophage-tropic) strains use CCR5 and dominate in transmission and early disease; X4 strains use CXCR4, emerge later and are linked to faster CD4 loss.",
+         "manas": {
+          "q": "How do R5 and X4 strains differ?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-ccr5-delta32",
+         "topic": "CCR5 delta32",
+         "note": "Homozygous CCR5-delta32 deletion gives strong resistance to R5 HIV infection — evidence that the co-receptor is essential.",
+         "manas": {
+          "q": "Why are CCR5-delta32 homozygotes resistant to HIV?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-latent-reservoir",
+         "topic": "Latent reservoir",
+         "note": "Integrated provirus in resting memory CD4 T cells is transcriptionally silent, invisible to immunity and to drugs, so ART suppresses but does not cure.",
+         "manas": {
+          "q": "Why does ART not cure HIV?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-pathogenesis-and-cd4-decline",
+       "topic": "Pathogenesis and CD4 decline",
+       "note": "How immunity is destroyed.",
+       "children": [
+        {
+         "id": "mdhmm300hiv-mechanisms-of-cd4-loss",
+         "topic": "Mechanisms of CD4 loss",
+         "note": "Direct lysis of infected cells, syncytium formation, cytotoxic T-cell killing of infected cells, apoptosis of uninfected cells and damage to thymus and lymphoid architecture.",
+         "manas": {
+          "q": "By what mechanisms does HIV reduce CD4 counts?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-early-gut-damage",
+         "topic": "Early gut damage",
+         "note": "Massive depletion of CD4 cells in gut-associated lymphoid tissue occurs within weeks, with mucosal breakdown and microbial translocation.",
+         "manas": {
+          "q": "Which compartment loses CD4 cells earliest?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-chronic-immune-activation",
+         "topic": "Chronic immune activation",
+         "note": "Persistent activation and inflammation drive immune exhaustion and contribute to cardiovascular, renal and neurocognitive disease even on ART.",
+         "manas": {
+          "q": "Why does inflammation persist in treated HIV?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-set-point-viral-load",
+         "topic": "Set point viral load",
+         "note": "After acute infection, viraemia settles at a set point determined by host immunity and virus fitness; a higher set point predicts faster progression.",
+         "manas": {
+          "q": "What is the HIV set point viral load?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-natural-history-and-staging",
+       "topic": "Natural history and staging",
+       "note": "The clinical course.",
+       "children": [
+        {
+         "id": "mdhmm300hiv-acute-seroconversion-illness",
+         "topic": "Acute seroconversion illness",
+         "note": "Two to four weeks after exposure: fever, pharyngitis, generalised lymphadenopathy, rash, myalgia; high viraemia and high transmissibility.",
+         "manas": {
+          "q": "How does acute HIV infection present?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-clinical-latency",
+         "topic": "Clinical latency",
+         "note": "Years of relative wellbeing with ongoing replication and slow CD4 decline; persistent generalised lymphadenopathy may be the only sign.",
+         "manas": {
+          "q": "What happens during HIV clinical latency?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-symptomatic-stage",
+         "topic": "Symptomatic stage",
+         "note": "Oral candidiasis, oral hairy leukoplakia, herpes zoster, weight loss, chronic diarrhoea and recurrent respiratory infections.",
+         "manas": {
+          "q": "Name intermediate-stage HIV conditions."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-aids-defining-illnesses",
+         "topic": "AIDS-defining illnesses",
+         "note": "WHO stage 4 conditions include extrapulmonary TB, Pneumocystis pneumonia, cryptococcal meningitis, cerebral toxoplasmosis, CMV retinitis, Kaposi sarcoma and HIV wasting.",
+         "manas": {
+          "q": "Name some AIDS-defining (WHO stage 4) conditions."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-who-clinical-staging",
+         "topic": "WHO clinical staging",
+         "note": "WHO defines four clinical stages, from asymptomatic (stage 1) to severe disease (stage 4), usable where CD4 testing is unavailable.",
+         "manas": {
+          "q": "How many WHO clinical stages of HIV are there?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-laboratory-diagnosis",
+       "topic": "Laboratory diagnosis",
+       "note": "Tests and when to use which.",
+       "children": [
+        {
+         "id": "mdhmm300hiv-serial-rapid-testing-algorit",
+         "topic": "Serial rapid testing algorithm",
+         "note": "Adults are diagnosed with rapid tests in a set national algorithm: a reactive screening test must be confirmed by different assays before a positive result; WHO advises three reactive tests.",
+         "manas": {
+          "q": "How is adult HIV diagnosis confirmed with rapid tests?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-fourth-generation-assays",
+         "topic": "Fourth-generation assays",
+         "note": "Combined antigen/antibody immunoassays detect p24 antigen as well as antibody, shortening the window period compared with antibody-only tests.",
+         "manas": {
+          "q": "What does a fourth-generation HIV assay detect?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-early-infant-diagnosis",
+         "topic": "Early infant diagnosis",
+         "note": "Infants under 18 months are tested by nucleic acid testing (HIV DNA/RNA PCR), because transplacental maternal antibody makes antibody tests unreliable.",
+         "manas": {
+          "q": "Which test diagnoses HIV in a 6-week-old infant?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-viral-load-monitoring",
+         "topic": "Viral load monitoring",
+         "note": "Plasma HIV RNA is the preferred test of ART response; undetectable means suppression, and a repeat value ≥1000 copies/mL after adherence support means treatment failure.",
+         "manas": {
+          "q": "Which test monitors response to ART?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-cd4-count-role",
+         "topic": "CD4 count role",
+         "note": "Now used mainly to assess advanced disease and the need for prophylaxis and opportunistic infection screening, not for deciding when to start ART.",
+         "manas": {
+          "q": "What is the role of the CD4 count today?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-drug-classes-by-replication",
+       "topic": "Drug classes by replication step",
+       "note": "Match the class to the step it blocks.",
+       "children": [
+        {
+         "id": "mdhmm300hiv-entry-and-attachment-inhibit",
+         "topic": "Entry and attachment inhibitors",
+         "note": "CCR5 antagonists (maraviroc) block co-receptor binding and work only against R5 virus; attachment inhibitors bind gp120.",
+         "manas": {
+          "q": "Which drug class blocks the CCR5 co-receptor?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-fusion-inhibitors",
+         "topic": "Fusion inhibitors",
+         "note": "Enfuvirtide is a gp41-derived peptide that prevents the six-helix bundle forming, so membranes cannot fuse; given by injection.",
+         "manas": {
+          "q": "How does enfuvirtide work?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-nrtis",
+         "topic": "NRTIs",
+         "note": "Nucleoside/nucleotide analogues lacking a 3' hydroxyl: incorporated by reverse transcriptase, they terminate the DNA chain. Examples: tenofovir, lamivudine, zidovudine, abacavir.",
+         "manas": {
+          "q": "How do NRTIs stop reverse transcription?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-nnrtis",
+         "topic": "NNRTIs",
+         "note": "Bind a hydrophobic pocket near the reverse transcriptase active site and change its shape; non-competitive, and inactive against HIV-2. Examples: efavirenz, nevirapine, doravirine.",
+         "manas": {
+          "q": "How do NNRTIs differ from NRTIs in mechanism?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-integrase-inhibitors",
+         "topic": "Integrase inhibitors",
+         "note": "INSTIs (dolutegravir, bictegravir, raltegravir) block strand transfer, so viral DNA cannot join host DNA; rapid viral load fall and generally well tolerated.",
+         "manas": {
+          "q": "What step do integrase inhibitors block?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-protease-inhibitors",
+         "topic": "Protease inhibitors",
+         "note": "Atazanavir, lopinavir and darunavir block Gag-Pol cleavage, giving immature virions; ritonavir or cobicistat boost them by blocking CYP3A4, raising PI levels.",
+         "manas": {
+          "q": "Why are protease inhibitors boosted?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-why-combination-therapy",
+         "topic": "Why combination therapy",
+         "note": "Combining active drugs (usually three, from at least two classes) suppresses replication enough to stop resistant variants being selected.",
+         "manas": {
+          "q": "Why is HIV always treated with combination therapy?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-resistance",
+       "topic": "Resistance",
+       "note": "How drugs stop working.",
+       "children": [
+        {
+         "id": "mdhmm300hiv-how-resistance-arises",
+         "topic": "How resistance arises",
+         "note": "Error-prone reverse transcription plus ongoing replication under incomplete drug pressure selects pre-existing resistant variants; poor adherence is the main driver.",
+         "manas": {
+          "q": "What is the main driver of acquired HIV drug resistance?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-k65r-and-m184v",
+         "topic": "K65R and M184V",
+         "note": "Signature NRTI mutations: M184V confers lamivudine/emtricitabine resistance (with reduced viral fitness), K65R affects tenofovir.",
+         "manas": {
+          "q": "Which mutation confers lamivudine resistance?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-nnrti-resistance",
+         "topic": "NNRTI resistance",
+         "note": "A single mutation such as K103N causes high-level resistance to efavirenz and nevirapine — a low genetic barrier.",
+         "manas": {
+          "q": "Why do NNRTIs have a low genetic barrier to resistance?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-high-barrier-drugs",
+         "topic": "High-barrier drugs",
+         "note": "Dolutegravir and boosted darunavir need several mutations before resistance emerges, so they are robust first- and second-line options.",
+         "manas": {
+          "q": "Which antiretrovirals have a high genetic barrier?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-resistance-testing",
+         "topic": "Resistance testing",
+         "note": "Genotypic sequencing of reverse transcriptase, protease and integrase guides regimen change after confirmed virological failure; availability is limited and adherence is checked first.",
+         "manas": {
+          "q": "When is HIV genotypic resistance testing used?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-htlv-1-in-brief",
+       "topic": "HTLV-1 in brief",
+       "note": "The other human retrovirus.",
+       "children": [
+        {
+         "id": "mdhmm300hiv-htlv-1-transmission",
+         "topic": "HTLV-1 transmission",
+         "note": "Spread by breastfeeding, sexual contact and blood; needs cell-to-cell contact, so cell-free plasma is much less infectious.",
+         "manas": {
+          "q": "How is HTLV-1 transmitted?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-htlv-1-diseases",
+         "topic": "HTLV-1 diseases",
+         "note": "Adult T-cell leukaemia/lymphoma and HTLV-1-associated myelopathy (tropical spastic paraparesis); most carriers remain asymptomatic for life.",
+         "manas": {
+          "q": "Which two diseases does HTLV-1 cause?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-tax-protein",
+         "topic": "Tax protein",
+         "note": "The regulatory protein Tax drives host cell proliferation and genomic instability — transformation rather than cell killing.",
+         "manas": {
+          "q": "Which HTLV-1 protein drives transformation?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-around-the-world",
+       "topic": "🌍 Around the world",
+       "note": "How guidance compares.",
+       "children": [
+        {
+         "id": "mdhmm300hiv-kenya-and-who-first-line",
+         "topic": "Kenya and WHO first line",
+         "note": "Per current Kenya MoH and WHO guidance, the preferred first-line regimen for adults and adolescents is TLD: tenofovir disoproxil fumarate + lamivudine + dolutegravir, as a single daily fixed-dose tablet.",
+         "manas": {
+          "q": "What is the preferred first-line ART regimen in Kenya?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-treat-all",
+         "topic": "Treat all",
+         "note": "WHO and Kenya recommend ART for everyone with HIV regardless of CD4 count or stage, with same-day or rapid start where the person is ready.",
+         "manas": {
+          "q": "Who is eligible for ART under current guidance?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-ias-usa-2024-panel",
+         "topic": "IAS-USA 2024 panel",
+         "note": "The IAS-USA panel recommends ART for all and most initial regimens as an INSTI (bictegravir or dolutegravir) with two (sometimes one) NRTIs.",
+         "manas": {
+          "q": "What does the IAS-USA panel recommend for initial ART?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-where-high-income-guidance-d",
+         "topic": "Where high-income guidance differs",
+         "note": "Resource-rich settings commonly use tenofovir alafenamide and bictegravir and routinely offer baseline resistance testing and long-acting injectables, options less widely available in public programmes.",
+         "manas": {
+          "q": "How does high-income HIV guidance differ from WHO's?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-exam-pearls",
+       "topic": "Exam pearls",
+       "note": "High-yield checks.",
+       "children": [
+        {
+         "id": "mdhmm300hiv-each-enzyme-each-drug-class",
+         "topic": "Each enzyme, each drug class",
+         "note": "Reverse transcriptase to NRTIs and NNRTIs, integrase to INSTIs, protease to PIs, gp41 to fusion inhibitors, CCR5 to maraviroc.",
+         "manas": {
+          "q": "Match each HIV enzyme or protein to its drug class."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-which-test-for-which-age",
+         "topic": "Which test for which age",
+         "note": "Under 18 months use nucleic acid testing; from 18 months the antibody-based serial rapid algorithm applies; viral load follows treatment, not diagnosis.",
+         "manas": {
+          "q": "Which HIV test is used at which age?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-tuberculosis-is-the-key-coin",
+         "topic": "Tuberculosis is the key coinfection",
+         "note": "TB is the commonest serious opportunistic infection and a leading cause of death in people with HIV; screen for TB symptoms at every visit.",
+         "manas": {
+          "q": "Which opportunistic infection matters most in Kenyan HIV care?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-latest-research",
+       "topic": "🆕 Latest research",
+       "note": "Papers read 2026-12-04.",
+       "manas": {
+        "checked": "2026-12-04"
+       },
+       "children": [
+        {
+         "id": "mdhmm300hiv-insti-based-initial-therapy",
+         "topic": "INSTI-based initial therapy",
+         "note": "IAS-USA 2024 panel: ART for all with HIV; most initial regimens are an INSTI (bictegravir or dolutegravir) with two, in some cases one, NRTIs. Statins advised for CVD prevention.",
+         "manas": {
+          "q": "What does the IAS-USA 2024 panel advise for initial ART?",
+          "ref": "JAMA 2025"
+         },
+         "hyperLink": "https://doi.org/10.1001/jama.2024.24543",
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-long-acting-injectable-art",
+         "topic": "Long-acting injectable ART",
+         "note": "Review: intramuscular cabotegravir plus rilpivirine is approved as a fully suppressive regimen given monthly or two-monthly; more data and policy are needed for equitable use in low- and middle-income countries.",
+         "manas": {
+          "q": "What is the approved long-acting injectable ART regimen?",
+          "ref": "Lancet HIV 2023"
+         },
+         "hyperLink": "https://doi.org/10.1016/s2352-3018(23)00051-6",
+         "children": []
+        },
+        {
+         "id": "mdhmm300hiv-emergent-dolutegravir-resist",
+         "topic": "Emergent dolutegravir resistance",
+         "note": "Scoping review, 88 studies: emergent INSTI resistance on DTG was low — median 1.5% for DTG+2 NRTIs after earlier failure, 3.4% with DTG monotherapy, ≤0.1% in other scenarios.",
+         "manas": {
+          "q": "How often does INSTI resistance emerge on dolutegravir?",
+          "ref": "Viruses 2024"
+         },
+         "hyperLink": "https://doi.org/10.3390/v16030399",
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhmm300hiv-hiv-chapter-openstax",
+       "topic": "📖 HIV chapter (OpenStax)",
+       "hyperLink": "https://openstax.org/books/microbiology/pages/25-3-viral-infections-of-the-circulatory-and-lymphatic-systems",
+       "children": []
+      },
+      {
+       "id": "mdhmm300hiv-kenya-hiv-prevention-and-tre",
+       "topic": "📋 Kenya HIV Prevention and Treatment Guidelines",
+       "hyperLink": "https://www.differentiatedservicedelivery.org/wp-content/uploads/Kenya-ARV-Guidelines-2022-Final-1.pdf",
+       "children": []
+      }
+     ]
+    }
+   },
+   "part": "y3"
+  },
+  {
+   "id": "med-hog300-menstrual-cycle-physiology",
+   "title": "HOG 300 · In depth: Menstrual cycle physiology",
+   "look": "forest",
+   "layout": "side",
+   "lines": "curved",
+   "created": 1796362109776,
+   "updated": 1796362109776,
+   "library": "mbchb",
+   "deepOf": "med-hog300",
+   "data": {
+    "direction": 2,
+    "nodeData": {
+     "id": "mdhog300mc-root",
+     "topic": "Menstrual cycle physiology in depth",
+     "note": "HPO axis, ovarian phases, endometrial cycle, normal limits and clinical uses. Study aid, reviewed by AI; doctor review in progress — confirm with your lecturer and current guidelines.",
+     "children": [
+      {
+       "id": "mdhog300mc-overview-of-the-cycle",
+       "topic": "Overview of the cycle",
+       "note": "The frame to hang everything on.",
+       "children": [
+        {
+         "id": "mdhog300mc-two-cycles-one-rhythm",
+         "topic": "Two cycles, one rhythm",
+         "note": "The ovarian cycle (follicular, ovulatory, luteal) and the endometrial cycle (menstrual, proliferative, secretory) run together and are driven by the same hormones.",
+         "manas": {
+          "q": "Which two cycles make up the menstrual cycle?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-day-1-definition",
+         "topic": "Day 1 definition",
+         "note": "Day 1 is the first day of menstrual bleeding, so all cycle days and tests are dated from the onset of the period, not its end.",
+         "manas": {
+          "q": "How is day 1 of the cycle defined?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-ovulation-splits-the-cycle",
+         "topic": "Ovulation splits the cycle",
+         "note": "Ovulation divides the cycle into a variable follicular phase and a relatively fixed luteal phase of about 14 days.",
+         "manas": {
+          "q": "Which event divides the menstrual cycle into its two phases?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-oestrogen-then-progesterone",
+         "topic": "Oestrogen then progesterone",
+         "note": "The follicular phase is oestrogen-dominant and the luteal phase progesterone-dominant — most cycle physiology follows from this switch.",
+         "manas": {
+          "q": "Which hormone dominates each half of the cycle?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhog300mc-hypothalamic-pituitary-ovari",
+       "topic": "Hypothalamic-pituitary-ovarian axis",
+       "note": "Who signals whom.",
+       "children": [
+        {
+         "id": "mdhog300mc-three-levels-of-the-axis",
+         "topic": "Three levels of the axis",
+         "note": "Hypothalamic GnRH stimulates pituitary gonadotrophs to release FSH and LH, which act on the ovary; ovarian steroids and peptides feed back on both.",
+         "manas": {
+          "q": "Name the three levels of the HPO axis."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-gnrh-pulse-generator",
+         "topic": "GnRH pulse generator",
+         "note": "Arcuate (infundibular) KNDy kisspeptin neurones are thought to act as the pulse generator, driving synchronised GnRH bursts into the hypophyseal portal circulation.",
+         "manas": {
+          "q": "Where is the GnRH pulse generator thought to lie?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-kisspeptin-neurones",
+         "topic": "Kisspeptin neurones",
+         "note": "Kisspeptin neurones relay oestrogen feedback to GnRH neurones and are essential for puberty and for generating the pulses.",
+         "manas": {
+          "q": "Which neurones relay oestrogen feedback to GnRH neurones?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-pulse-frequency-codes-the-ou",
+         "topic": "Pulse frequency codes the output",
+         "note": "Slow pulses favour FSH release, fast pulses favour LH; frequency rises through the follicular phase and slows in the luteal phase under progesterone.",
+         "manas": {
+          "q": "How does GnRH pulse frequency change FSH versus LH?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-why-pulsatility-matters",
+         "topic": "Why pulsatility matters",
+         "note": "Continuous GnRH exposure down-regulates and desensitises pituitary receptors, suppressing FSH and LH — the basis of GnRH agonist therapy.",
+         "manas": {
+          "q": "Why must GnRH be delivered in pulses?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-negative-feedback",
+         "topic": "Negative feedback",
+         "note": "Through most of the cycle oestradiol, progesterone and inhibin restrain GnRH, FSH and LH secretion.",
+         "manas": {
+          "q": "Which ovarian products exert negative feedback?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-switch-to-positive-feedback",
+         "topic": "Switch to positive feedback",
+         "note": "Sustained high oestradiol from the dominant follicle flips feedback to positive, triggering the LH surge.",
+         "manas": {
+          "q": "What converts oestrogen feedback from negative to positive?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhog300mc-ovarian-steroidogenesis",
+       "topic": "Ovarian steroidogenesis",
+       "note": "How the follicle makes its hormones.",
+       "children": [
+        {
+         "id": "mdhog300mc-two-cell-two-gonadotrophin-t",
+         "topic": "Two-cell two-gonadotrophin theory",
+         "note": "Theca cells under LH convert cholesterol to androgens; granulosa cells under FSH aromatise those androgens to oestradiol. Neither cell can do it alone.",
+         "manas": {
+          "q": "Explain the two-cell two-gonadotrophin theory."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-theca-cell-step",
+         "topic": "Theca cell step",
+         "note": "LH drives cholesterol side-chain cleavage and the pathway to androstenedione and testosterone, which diffuse across the basement membrane.",
+         "manas": {
+          "q": "What does LH do in theca cells?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-granulosa-cell-step",
+         "topic": "Granulosa cell step",
+         "note": "FSH induces aromatase, converting theca androgens into oestradiol, and later induces LH receptors on granulosa cells.",
+         "manas": {
+          "q": "Which enzyme does FSH induce in granulosa cells?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-inhibin-and-activin",
+         "topic": "Inhibin and activin",
+         "note": "Granulosa inhibin B selectively suppresses pituitary FSH; activin increases FSH release and granulosa FSH responsiveness.",
+         "manas": {
+          "q": "What does inhibin B do?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-anti-mullerian-hormone",
+         "topic": "Anti-Mullerian hormone",
+         "note": "Secreted by small growing follicles; it restrains recruitment of further primordial follicles and is used clinically as a marker of ovarian reserve.",
+         "manas": {
+          "q": "Which follicles secrete anti-Mullerian hormone?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-luteal-steroid-output",
+         "topic": "Luteal steroid output",
+         "note": "After ovulation, granulosa-lutein cells take up LDL cholesterol and make large amounts of progesterone, with some oestradiol.",
+         "manas": {
+          "q": "Which hormone does the corpus luteum mainly secrete?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhog300mc-follicular-phase",
+       "topic": "Follicular phase",
+       "note": "From recruitment to a single dominant follicle.",
+       "children": [
+        {
+         "id": "mdhog300mc-falling-steroids-open-the-wi",
+         "topic": "Falling steroids open the window",
+         "note": "Luteolysis in the previous cycle removes oestradiol, progesterone and inhibin, so FSH rises and a cohort of antral follicles is recruited.",
+         "manas": {
+          "q": "Why does FSH rise at the start of the cycle?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-follicle-stages",
+         "topic": "Follicle stages",
+         "note": "Primordial to primary to secondary (preantral) to antral (tertiary) to preovulatory Graafian follicle; only the antral stages are gonadotrophin-dependent.",
+         "manas": {
+          "q": "Which follicle stages depend on gonadotrophins?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-selection-of-the-dominant-fo",
+         "topic": "Selection of the dominant follicle",
+         "note": "The follicle with the most FSH receptors and highest aromatase grows fastest, makes most oestradiol, and acquires LH receptors.",
+         "manas": {
+          "q": "How is the dominant follicle selected?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-atresia-of-the-rest",
+         "topic": "Atresia of the rest",
+         "note": "Rising oestradiol and inhibin lower FSH; the cohort's less developed follicles lose their survival signal and undergo atresia.",
+         "manas": {
+          "q": "Why do the non-dominant follicles undergo atresia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-endocrine-profile",
+         "topic": "Endocrine profile",
+         "note": "Oestradiol climbs steeply in the late follicular phase while FSH falls and LH slowly rises; progesterone stays low.",
+         "manas": {
+          "q": "What is the hormone profile of the late follicular phase?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhog300mc-ovulatory-phase",
+       "topic": "Ovulatory phase",
+       "note": "The surge and release.",
+       "children": [
+        {
+         "id": "mdhog300mc-the-lh-surge",
+         "topic": "The LH surge",
+         "note": "Oestradiol above a threshold for about two days triggers a large LH surge, with a smaller FSH rise; ovulation follows some 24-36 hours later.",
+         "manas": {
+          "q": "What triggers the LH surge and how soon is ovulation?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-what-the-surge-does",
+         "topic": "What the surge does",
+         "note": "The oocyte completes meiosis I and arrests at metaphase II; granulosa cells luteinise; prostaglandins and proteolytic enzymes are induced.",
+         "manas": {
+          "q": "What are the effects of the LH surge?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-follicle-rupture",
+         "topic": "Follicle rupture",
+         "note": "Enzymes and prostaglandins digest the follicle wall and the stigma ruptures, releasing the oocyte with its cumulus mass into the peritoneal cavity.",
+         "manas": {
+          "q": "How does the follicle rupture at ovulation?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-oocyte-pick-up",
+         "topic": "Oocyte pick-up",
+         "note": "Fimbrial cilia and tubal muscular activity sweep the cumulus-oocyte complex into the ampulla, where fertilisation occurs.",
+         "manas": {
+          "q": "Where does fertilisation normally take place?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-mittelschmerz",
+         "topic": "Mittelschmerz",
+         "note": "Mid-cycle unilateral pelvic pain from follicle rupture and peritoneal irritation; a small amount of bleeding may occur.",
+         "manas": {
+          "q": "What is mittelschmerz?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhog300mc-luteal-phase",
+       "topic": "Luteal phase",
+       "note": "Supporting a possible pregnancy.",
+       "children": [
+        {
+         "id": "mdhog300mc-forming-the-corpus-luteum",
+         "topic": "Forming the corpus luteum",
+         "note": "The collapsed follicle's granulosa and theca cells luteinise, become vascularised, and accumulate lutein pigment.",
+         "manas": {
+          "q": "What becomes of the follicle after ovulation?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-progesterone-actions",
+         "topic": "Progesterone actions",
+         "note": "Converts the endometrium to a secretory state, thickens cervical mucus, raises basal body temperature and suppresses further ovulation.",
+         "manas": {
+          "q": "List the main actions of luteal progesterone."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-fixed-lifespan",
+         "topic": "Fixed lifespan",
+         "note": "Without rescue the corpus luteum functions for about 14 days, which is why the luteal phase is the constant part of the cycle.",
+         "manas": {
+          "q": "Why is the luteal phase of fixed length?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-luteolysis",
+         "topic": "Luteolysis",
+         "note": "Falling LH support leads to regression into the fibrous corpus albicans; progesterone and oestradiol fall and menstruation follows.",
+         "manas": {
+          "q": "What is luteolysis and what follows it?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-hcg-rescue",
+         "topic": "hCG rescue",
+         "note": "If implantation occurs, trophoblast hCG acts on the luteal LH receptor, maintaining progesterone output until the placenta takes over at about 7-9 weeks.",
+         "manas": {
+          "q": "How is the corpus luteum rescued in pregnancy?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-luteo-placental-shift",
+         "topic": "Luteo-placental shift",
+         "note": "Progesterone production shifts from corpus luteum to placenta at about 7-9 weeks, so by about 10 weeks the ovary is no longer essential.",
+         "manas": {
+          "q": "When does the placenta take over progesterone production?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhog300mc-endometrial-cycle",
+       "topic": "Endometrial cycle",
+       "note": "What the lining does.",
+       "children": [
+        {
+         "id": "mdhog300mc-two-endometrial-layers",
+         "topic": "Two endometrial layers",
+         "note": "The basal layer persists and regenerates; the functional layer, supplied by spiral arterioles, is shed each month.",
+         "manas": {
+          "q": "Which endometrial layer is shed at menstruation?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-proliferative-phase",
+         "topic": "Proliferative phase",
+         "note": "Oestradiol drives mitosis: glands become long and straight, stroma thickens, and spiral arterioles elongate.",
+         "manas": {
+          "q": "What does oestrogen do to the endometrium?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-secretory-phase",
+         "topic": "Secretory phase",
+         "note": "Progesterone stops proliferation and makes glands tortuous and secretory with glycogen, stroma oedematous and arterioles coiled.",
+         "manas": {
+          "q": "What does progesterone do to the endometrium?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-decidualisation",
+         "topic": "Decidualisation",
+         "note": "Late secretory stromal cells enlarge and become decidua-like, preparing for implantation; this proceeds if pregnancy occurs.",
+         "manas": {
+          "q": "What is decidualisation?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-window-of-implantation",
+         "topic": "Window of implantation",
+         "note": "Receptivity is limited to roughly days 20-24 of a 28-day cycle, about 6-10 days after ovulation.",
+         "manas": {
+          "q": "When is the endometrium receptive to implantation?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-menstrual-phase",
+         "topic": "Menstrual phase",
+         "note": "Progesterone withdrawal releases prostaglandins, causing spiral arteriole spasm, ischaemic necrosis and shedding of the functional layer.",
+         "manas": {
+          "q": "What mechanism produces menstrual bleeding?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhog300mc-cervix-tube-and-other-signs",
+       "topic": "Cervix, tube and other signs",
+       "note": "Peripheral effects you can observe.",
+       "children": [
+        {
+         "id": "mdhog300mc-periovulatory-cervical-mucus",
+         "topic": "Periovulatory cervical mucus",
+         "note": "Oestrogen makes mucus copious, clear, watery and stretchy (spinnbarkeit), with ferning on drying — favourable to sperm transport.",
+         "manas": {
+          "q": "How does oestrogen change cervical mucus?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-luteal-cervical-mucus",
+         "topic": "Luteal cervical mucus",
+         "note": "Progesterone makes mucus scanty, thick and opaque, forming a barrier to sperm and to ascending infection.",
+         "manas": {
+          "q": "How does progesterone change cervical mucus?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-basal-body-temperature",
+         "topic": "Basal body temperature",
+         "note": "Progesterone raises resting temperature by roughly 0.3-0.5 degrees Celsius after ovulation; the biphasic chart suggests an ovulatory cycle.",
+         "manas": {
+          "q": "Why does basal body temperature rise after ovulation?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhog300mc-normal-parameters",
+       "topic": "Normal parameters",
+       "note": "What counts as normal.",
+       "children": [
+        {
+         "id": "mdhog300mc-frequency",
+         "topic": "Frequency",
+         "note": "By FIGO's normal limits, menstrual frequency is normal at 24-38 days; more often is frequent and less often infrequent bleeding.",
+         "manas": {
+          "q": "What is the normal range for menstrual frequency?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-duration",
+         "topic": "Duration",
+         "note": "Normal menstrual duration is up to about 8 days; longer than this is prolonged bleeding.",
+         "manas": {
+          "q": "What is the normal duration of menstruation?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-volume",
+         "topic": "Volume",
+         "note": "Normal loss is one the woman does not find excessive; clinically heavy menstrual bleeding is loss interfering with quality of life, with over 80 ml the older research threshold.",
+         "manas": {
+          "q": "How is heavy menstrual bleeding now defined?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-regularity",
+         "topic": "Regularity",
+         "note": "FIGO calls cycles regular if shortest-to-longest variation is up to 7-9 days (age-dependent); wider variation suggests anovulation, as after menarche and before menopause.",
+         "manas": {
+          "q": "What cycle variation is normal, and what does more suggest?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhog300mc-clinical-applications",
+       "topic": "Clinical applications",
+       "note": "Using the physiology.",
+       "children": [
+        {
+         "id": "mdhog300mc-day-21-progesterone",
+         "topic": "Day 21 progesterone",
+         "note": "A mid-luteal progesterone, about 7 days before the expected period (day 21 of a 28-day cycle), confirms ovulation; in longer cycles the day must be adjusted.",
+         "manas": {
+          "q": "Why is progesterone measured on day 21?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-day-2-to-5-hormones",
+         "topic": "Day 2 to 5 hormones",
+         "note": "Early follicular FSH, LH and oestradiol assess ovarian reserve and distinguish hypogonadotrophic from primary ovarian causes of amenorrhoea.",
+         "manas": {
+          "q": "When in the cycle are baseline FSH and LH measured?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-tracking-ovulation",
+         "topic": "Tracking ovulation",
+         "note": "Urinary LH kits detect the surge; follicular tracking by ultrasound shows growth then collapse of the dominant follicle.",
+         "manas": {
+          "q": "How can ovulation be detected prospectively?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-combined-contraception",
+         "topic": "Combined contraception",
+         "note": "Steroid negative feedback suppresses FSH and LH, so no dominant follicle or LH surge develops; mucus and endometrial effects add to this.",
+         "manas": {
+          "q": "How does combined hormonal contraception prevent ovulation?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-progestogen-only-methods",
+         "topic": "Progestogen-only methods",
+         "note": "Act mainly by thickening cervical mucus and thinning the endometrium; DMPA, implants and the desogestrel pill also suppress ovulation.",
+         "manas": {
+          "q": "How do progestogen-only methods work?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-natural-family-planning",
+         "topic": "Natural family planning",
+         "note": "Mucus changes, calendar rules and basal temperature identify the fertile window; the ovum survives about 24 hours and sperm several days.",
+         "manas": {
+          "q": "Which signs define the fertile window?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-pcos-and-the-axis",
+         "topic": "PCOS and the axis",
+         "note": "In polycystic ovary syndrome, fast LH pulses, high LH relative to FSH and raised ovarian androgens block selection of a dominant follicle, causing anovulation and irregular cycles.",
+         "manas": {
+          "q": "How does PCOS disturb the HPO axis?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-hypothalamic-amenorrhoea",
+         "topic": "Hypothalamic amenorrhoea",
+         "note": "Low energy availability, weight loss, heavy exercise or stress slow GnRH pulses, so FSH and LH fall and cycles stop with low oestradiol.",
+         "manas": {
+          "q": "What causes functional hypothalamic amenorrhoea?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-perimenopause-and-menopause",
+         "topic": "Perimenopause and menopause",
+         "note": "Follicle depletion lowers inhibin B and anti-Mullerian hormone, so FSH rises first; cycles shorten then become irregular and finally stop with low oestradiol and high FSH and LH.",
+         "manas": {
+          "q": "Which hormone changes first in the perimenopause?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-dysmenorrhoea",
+         "topic": "Dysmenorrhoea",
+         "note": "Primary dysmenorrhoea comes from prostaglandin-driven myometrial contraction and ischaemia, which is why NSAIDs and ovulation suppression help.",
+         "manas": {
+          "q": "Why do NSAIDs relieve primary dysmenorrhoea?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhog300mc-exam-pearls",
+       "topic": "Exam pearls",
+       "note": "High-yield checks.",
+       "children": [
+        {
+         "id": "mdhog300mc-count-backwards-not-forwards",
+         "topic": "Count backwards, not forwards",
+         "note": "Ovulation is about 14 days before the next period, not 14 days after the last, so mid-luteal tests are dated from the expected period.",
+         "manas": {
+          "q": "How do you date ovulation in a long cycle?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-follicular-phase-explains-va",
+         "topic": "Follicular phase explains variation",
+         "note": "A 35-day cycle has a longer follicular phase with a normal 14-day luteal phase.",
+         "manas": {
+          "q": "Which phase lengthens in a long cycle?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-oestrogen-proliferates-proge",
+         "topic": "Oestrogen proliferates, progesterone secretes",
+         "note": "Link each ovarian phase to its endometrial phase: follicular to proliferative, luteal to secretory.",
+         "manas": {
+          "q": "Match each ovarian phase to its endometrial phase."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-progesterone-withdrawal-caus",
+         "topic": "Progesterone withdrawal causes bleeding",
+         "note": "Menstruation is a withdrawal bleed; sustained progesterone (pregnancy, progestogens) prevents it.",
+         "manas": {
+          "q": "What immediately causes menstruation?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-one-surge-two-feedbacks",
+         "topic": "One surge, two feedbacks",
+         "note": "Oestrogen feedback is negative except at high sustained concentrations in the late follicular phase, when it becomes positive.",
+         "manas": {
+          "q": "When is oestrogen feedback positive?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhog300mc-latest-research",
+       "topic": "🆕 Latest research",
+       "note": "Papers read 2026-12-04.",
+       "manas": {
+        "checked": "2026-12-04"
+       },
+       "children": [
+        {
+         "id": "mdhog300mc-cycle-phase-and-performance",
+         "topic": "Cycle phase and performance",
+         "note": "Systems-physiology review: phase effects are subtle, with no marked difference in exercise performance or hypertrophy between phases and no meta-analytic difference in substrate oxidation.",
+         "manas": {
+          "q": "Does cycle phase affect exercise performance?",
+          "ref": "J Appl Physiol 2023"
+         },
+         "hyperLink": "https://doi.org/10.1152/japplphysiol.00346.2023",
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-strength-across-the-cycle",
+         "topic": "Strength across the cycle",
+         "note": "Umbrella review: findings are highly variable and cycle-phase verification poor, so it is premature to say hormone fluctuations appreciably alter acute strength or training adaptation.",
+         "manas": {
+          "q": "What does the umbrella review say about strength and cycle phase?",
+          "ref": "Front Sports Act Living 2023"
+         },
+         "hyperLink": "https://doi.org/10.3389/fspor.2023.1054542",
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-psychiatric-symptoms-by-phas",
+         "topic": "Psychiatric symptoms by phase",
+         "note": "Review: the premenstrual and menstrual phases are most consistently linked to worsening across diagnoses, with strong evidence for more psychosis, mania, depression, suicide/attempts and alcohol use.",
+         "manas": {
+          "q": "Which cycle phases carry most psychiatric symptom worsening?",
+          "ref": "Harv Rev Psychiatry 2022"
+         },
+         "hyperLink": "https://doi.org/10.1097/hrp.0000000000000329",
+         "children": []
+        },
+        {
+         "id": "mdhog300mc-immune-changes-by-phase",
+         "topic": "Immune changes by phase",
+         "note": "Meta-analysis of 110 studies: at rest the luteal phase had higher leukocytes, monocytes, granulocytes, neutrophils and leptin than the follicular phase, while adaptive cells and cytokines showed no systematic difference.",
+         "manas": {
+          "q": "Which immune cells are higher in the luteal phase?",
+          "ref": "Acta Physiol 2023"
+         },
+         "hyperLink": "https://doi.org/10.1111/apha.14013",
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhog300mc-ovarian-physiology-openstax",
+       "topic": "📖 Ovarian physiology (OpenStax)",
+       "hyperLink": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+       "children": []
+      },
+      {
+       "id": "mdhog300mc-female-reproductive-review-o",
+       "topic": "📖 Female reproductive review (OpenStax)",
+       "hyperLink": "https://openstax.org/books/pharmacology/pages/36-1-review-of-the-female-reproductive-system",
+       "children": []
+      }
+     ]
+    }
+   },
+   "part": "y3"
+  },
+  {
+   "id": "med-hpd300-normal-growth-anthropometry",
+   "title": "HPD 300 · In depth: Normal growth and anthropometry",
+   "look": "forest",
+   "layout": "side",
+   "lines": "curved",
+   "created": 1796362109822,
+   "updated": 1796362109822,
+   "library": "mbchb",
+   "deepOf": "med-hpd300",
+   "data": {
+    "direction": 2,
+    "nodeData": {
+     "id": "mdhpd300ng-root",
+     "topic": "Normal growth and anthropometry in depth",
+     "note": "Phases, rules of thumb, measuring, WHO z-scores, velocity, bone age and short stature. Study aid, reviewed by AI; doctor review in progress — confirm with your lecturer and current guidelines.",
+     "children": [
+      {
+       "id": "mdhpd300ng-what-growth-and-anthropometry",
+       "topic": "What growth and anthropometry mean",
+       "note": "Growth is increase in body size; anthropometry is its measurement (weight, length/height, head circumference, MUAC).",
+       "manas": {
+        "q": "What is anthropometry?"
+       },
+       "children": [
+        {
+         "id": "mdhpd300ng-why-growth-is-measured",
+         "topic": "Why growth is measured",
+         "note": "Growth is a sensitive marker of a child's overall health and nutrition; faltering often appears before other signs of illness.",
+         "manas": {
+          "q": "Why is growth a useful marker of child health?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-phases-of-growth",
+       "topic": "Phases of growth",
+       "note": "Growth is fastest before birth and in infancy, slows steadily in childhood, then spurts at puberty before stopping.",
+       "manas": {
+        "q": "Describe the overall pattern of human growth."
+       },
+       "children": [
+        {
+         "id": "mdhpd300ng-fetal-growth",
+         "topic": "Fetal growth",
+         "note": "Fastest phase; driven mainly by placental nutrient supply, insulin and IGF-2 rather than growth hormone.",
+         "manas": {
+          "q": "What mainly drives fetal growth?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-low-birth-weight",
+         "topic": "Low birth weight",
+         "note": "WHO defines low birth weight as under 2500 g, whether from preterm birth, fetal growth restriction or both.",
+         "manas": {
+          "q": "What is the WHO definition of low birth weight?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-infancy",
+         "topic": "Infancy",
+         "note": "Rapid but decelerating growth; largely nutrition-dependent. Length rises about 25 cm in the first year.",
+         "manas": {
+          "q": "What mainly drives growth in infancy?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-childhood",
+         "topic": "Childhood",
+         "note": "Steady growth of about 5–6 cm per year until puberty; depends mainly on growth hormone and thyroid hormone.",
+         "manas": {
+          "q": "What is the usual height velocity in mid-childhood?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-puberty",
+         "topic": "Puberty",
+         "note": "Sex steroids plus growth hormone cause the growth spurt; girls spurt about two years earlier than boys.",
+         "manas": {
+          "q": "What hormones drive the pubertal growth spurt?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-end-of-growth",
+         "topic": "End of growth",
+         "note": "Oestrogen (in both sexes) closes the epiphyseal growth plates, so linear growth stops.",
+         "manas": {
+          "q": "Which hormone fuses the growth plates in both sexes?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-rules-of-thumb",
+       "topic": "Rules of thumb",
+       "note": "Rough checks at the bedside; always confirm on a growth chart.",
+       "children": [
+        {
+         "id": "mdhpd300ng-weight-in-first-weeks",
+         "topic": "Weight in first weeks",
+         "note": "Newborns may lose up to about 10% of birth weight in the first week and normally regain it by about 2 weeks.",
+         "manas": {
+          "q": "How much weight may a newborn lose, and when is it regained?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-average-term-birth-weight",
+         "topic": "Average term birth weight",
+         "note": "About 3–3.5 kg at term (2.5–4 kg is the usual range).",
+         "manas": {
+          "q": "What is the average term birth weight?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-length-milestones",
+         "topic": "Length milestones",
+         "note": "About 50 cm at birth, about 75 cm at 1 year, and about double birth length (≈100 cm) by 4 years.",
+         "manas": {
+          "q": "What are typical lengths at birth, 1 year and 4 years?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-height-at-2-years",
+         "topic": "Height at 2 years",
+         "note": "Height at 2 years is roughly half of final adult height.",
+         "manas": {
+          "q": "What proportion of adult height is reached by 2 years?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-head-circumference",
+       "topic": "Head circumference",
+       "note": "Reflects brain growth; measure routinely in the first 2 years.",
+       "children": [
+        {
+         "id": "mdhpd300ng-head-growth-in-first-year",
+         "topic": "Head growth in first year",
+         "note": "About 2 cm/month for 0–3 months, 1 cm/month for 3–6 months and 0.5 cm/month for 6–12 months (≈12 cm in total).",
+         "manas": {
+          "q": "How fast does head circumference grow in the first year?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-how-to-measure-it",
+         "topic": "How to measure it",
+         "note": "Non-stretch tape around the widest occipito-frontal circumference, above the brows and ears; take the largest of three readings.",
+         "manas": {
+          "q": "How is head circumference measured?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-microcephaly",
+         "topic": "Microcephaly",
+         "note": "Head circumference below −2 SD (severe below −3 SD); causes include genetic, congenital infection (CMV, rubella, Zika), alcohol and birth asphyxia.",
+         "manas": {
+          "q": "How is microcephaly defined and what causes it?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-macrocephaly",
+         "topic": "Macrocephaly",
+         "note": "Head circumference above +2 SD; consider hydrocephalus, subdural collections, megalencephaly or familial big heads (measure the parents).",
+         "manas": {
+          "q": "How is macrocephaly defined and what are its causes?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-rapidly-rising-head-size",
+         "topic": "Rapidly rising head size",
+         "note": "Crossing centiles upwards suggests hydrocephalus: check for a bulging fontanelle, split sutures and sunsetting eyes.",
+         "manas": {
+          "q": "What should a head circumference crossing centiles upwards suggest?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-measurement-technique",
+       "topic": "Measurement technique",
+       "note": "Accurate, standard technique matters more than the equipment.",
+       "children": [
+        {
+         "id": "mdhpd300ng-weighing",
+         "topic": "Weighing",
+         "note": "Use a calibrated, zeroed scale; infants naked, older children in light clothes; record to the nearest 0.1 kg.",
+         "manas": {
+          "q": "How should a child be weighed?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-length-under-2-years",
+         "topic": "Length under 2 years",
+         "note": "Recumbent length on a length board with two people: head against the headboard, knees straight, feet flat on the footboard.",
+         "manas": {
+          "q": "How is a child under 2 years measured for length?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-height-from-2-years",
+         "topic": "Height from 2 years",
+         "note": "Standing height on a stadiometer, no shoes: heels, buttocks, shoulders and head touching; eyes and ears level.",
+         "manas": {
+          "q": "How is standing height measured in a child aged 2 or over?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-length-height-adjustment",
+         "topic": "Length–height adjustment",
+         "note": "WHO: standing height is about 0.7 cm less than lying length; adjust if the wrong method was used for age.",
+         "manas": {
+          "q": "What adjustment does WHO make between length and height?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-muac-technique",
+         "topic": "MUAC technique",
+         "note": "Left arm, midpoint between acromion and olecranon (elbow at 90°); then arm relaxed, tape snug not tight; read to 0.1 cm.",
+         "manas": {
+          "q": "How is MUAC measured?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-check-for-oedema",
+         "topic": "Check for oedema",
+         "note": "Press both feet for 3 seconds; bilateral pitting oedema means severe acute malnutrition whatever the measurements.",
+         "manas": {
+          "q": "What does bilateral pitting oedema indicate in a malnourished child?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-preterm-infants",
+         "topic": "Preterm infants",
+         "note": "Plot by corrected age (subtract weeks born early) until about 2 years.",
+         "manas": {
+          "q": "How should a preterm baby's measurements be plotted?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-who-standards-and-z-scores",
+       "topic": "WHO standards and z-scores",
+       "note": "How a measurement is compared with healthy children of the same age and sex.",
+       "children": [
+        {
+         "id": "mdhpd300ng-who-2006-child-growth-standard",
+         "topic": "WHO 2006 Child Growth Standards",
+         "note": "From the Multicentre Growth Reference Study: breastfed children in good conditions in Brazil, Ghana, India, Norway, Oman and USA.",
+         "manas": {
+          "q": "On what study are the WHO 2006 growth standards based?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-standard-not-reference",
+         "topic": "Standard, not reference",
+         "note": "They show how children should grow under optimal conditions (prescriptive), not just how a population did grow.",
+         "manas": {
+          "q": "Why are the WHO 2006 charts called a 'standard'?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-what-a-z-score-is",
+         "topic": "What a z-score is",
+         "note": "z = (child's value − reference median) ÷ reference SD; it says how many SDs a child is from the median.",
+         "manas": {
+          "q": "How is a z-score calculated?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-z-scores-and-centiles",
+         "topic": "Z-scores and centiles",
+         "note": "−2 z ≈ 2nd centile and +2 z ≈ 98th centile; z-scores still work for values far off the chart.",
+         "manas": {
+          "q": "Which centiles roughly match −2 and +2 z-scores?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-nutritional-indicators",
+       "topic": "Nutritional indicators",
+       "note": "WHO index cut-offs: below −2 SD = moderate, below −3 SD = severe.",
+       "children": [
+        {
+         "id": "mdhpd300ng-stunting-chronic",
+         "topic": "Stunting = chronic",
+         "note": "Low height-for-age reflects long-term undernutrition and repeated infection; hard to reverse after the first 1000 days, though some catch-up can occur.",
+         "manas": {
+          "q": "What does stunting reflect?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-wasting-acute",
+         "topic": "Wasting = acute",
+         "note": "Low weight-for-height reflects recent weight loss; it carries the highest short-term risk of death.",
+         "manas": {
+          "q": "What does wasting reflect?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-underweight-composite",
+         "topic": "Underweight = composite",
+         "note": "Low weight-for-age can reflect stunting, wasting or both, so it cannot separate acute from chronic.",
+         "manas": {
+          "q": "Why is underweight a composite indicator?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-overweight-in-under-5s",
+         "topic": "Overweight in under-5s",
+         "note": "Weight-for-height above +2 SD = overweight; above +3 SD = obesity (WHO, 0–5 years).",
+         "manas": {
+          "q": "How are overweight and obesity defined in under-5s?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-sam-criteria-6-59-months",
+         "topic": "SAM criteria 6–59 months",
+         "note": "Any one of: weight-for-height below −3 SD, MUAC under 11.5 cm, or bilateral pitting oedema.",
+         "manas": {
+          "q": "What are the three criteria for SAM in children 6–59 months?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-mam-criteria-6-59-months",
+         "topic": "MAM criteria 6–59 months",
+         "note": "Weight-for-height −3 to −2 SD, or MUAC 11.5 to under 12.5 cm, without oedema.",
+         "manas": {
+          "q": "How is moderate acute malnutrition defined?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-bmi-for-age-5-19-years",
+         "topic": "BMI-for-age 5–19 years",
+         "note": "WHO 2007: overweight above +1 SD, obesity above +2 SD, thinness below −2 SD.",
+         "manas": {
+          "q": "What BMI-for-age cut-offs does WHO use for 5–19-year-olds?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-mid-parental-height",
+       "topic": "Mid-parental height",
+       "note": "Estimates a child's genetic height target from the parents' heights.",
+       "children": [
+        {
+         "id": "mdhpd300ng-formula-for-boys",
+         "topic": "Formula for boys",
+         "note": "(Father's height + mother's height + 13 cm) ÷ 2.",
+         "manas": {
+          "q": "How is mid-parental height calculated for a boy?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-formula-for-girls",
+         "topic": "Formula for girls",
+         "note": "(Father's height + mother's height − 13 cm) ÷ 2.",
+         "manas": {
+          "q": "How is mid-parental height calculated for a girl?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-target-range",
+         "topic": "Target range",
+         "note": "Roughly mid-parental height ± 8.5 cm (some texts use ± 10 cm); a child well outside it needs review.",
+         "manas": {
+          "q": "What is the usual target range around mid-parental height?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-growth-velocity",
+       "topic": "Growth velocity",
+       "note": "Rate of growth over time; more sensitive than one height.",
+       "children": [
+        {
+         "id": "mdhpd300ng-measuring-velocity",
+         "topic": "Measuring velocity",
+         "note": "Two accurate heights at least 4–6 months apart (ideally a year), same equipment and measurer; express in cm/year.",
+         "manas": {
+          "q": "How should height velocity be measured?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-normal-velocities",
+         "topic": "Normal velocities",
+         "note": "About 25 cm in year 1, 10–12 cm in year 2, then about 5–6 cm/year until the pubertal spurt.",
+         "manas": {
+          "q": "What are normal height velocities in the first years?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-worrying-velocity",
+         "topic": "Worrying velocity",
+         "note": "A prepubertal child after age 3 growing under about 4 cm/year needs assessment.",
+         "manas": {
+          "q": "What height velocity is worrying in a prepubertal child?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-crossing-centile-lines",
+         "topic": "Crossing centile lines",
+         "note": "Falling across two major centile lines is a red flag, even if still above the 2nd centile.",
+         "manas": {
+          "q": "When is crossing centiles a concern?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-bone-age",
+       "topic": "Bone age",
+       "note": "Skeletal maturity estimated from an X-ray of the left hand and wrist.",
+       "manas": {
+        "q": "How is bone age assessed?"
+       },
+       "children": [
+        {
+         "id": "mdhpd300ng-methods",
+         "topic": "Methods",
+         "note": "Compared with standards such as the Greulich–Pyle atlas or Tanner–Whitehouse scoring.",
+         "manas": {
+          "q": "Name two methods of reading bone age."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-delayed-bone-age",
+         "topic": "Delayed bone age",
+         "note": "Seen in constitutional delay, GH deficiency, hypothyroidism, malnutrition and chronic disease; growth potential remains.",
+         "manas": {
+          "q": "What causes a delayed bone age?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-advanced-bone-age",
+         "topic": "Advanced bone age",
+         "note": "Seen in precocious puberty, obesity, congenital adrenal hyperplasia and hyperthyroidism; final height may be reduced.",
+         "manas": {
+          "q": "What causes an advanced bone age?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-short-stature",
+       "topic": "Short stature",
+       "note": "Height below −2 SD, well below the parental target, or slow velocity.",
+       "manas": {
+        "q": "How is short stature defined?"
+       },
+       "children": [
+        {
+         "id": "mdhpd300ng-familial-short-stature",
+         "topic": "Familial short stature",
+         "note": "Short parents, normal velocity, bone age equals chronological age, normal puberty; adult height within target.",
+         "manas": {
+          "q": "What are the features of familial short stature?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-constitutional-delay",
+         "topic": "Constitutional delay",
+         "note": "Normal birth size, slows in early years then grows parallel; delayed bone age and puberty; often a 'late bloomer' family history.",
+         "manas": {
+          "q": "What are the features of constitutional delay of growth and puberty?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-telling-them-apart",
+         "topic": "Telling them apart",
+         "note": "Bone age: normal in familial short stature, delayed in constitutional delay; both have normal velocity.",
+         "manas": {
+          "q": "Which test best separates familial short stature from constitutional delay?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-pathological-causes",
+         "topic": "Pathological causes",
+         "note": "Malnutrition, chronic disease (CKD, HIV, TB, IBD, coeliac), hypothyroidism, GH deficiency, steroids, psychosocial deprivation, syndromes.",
+         "manas": {
+          "q": "List pathological causes of proportionate short stature."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-weight-versus-height-clue",
+         "topic": "Weight versus height clue",
+         "note": "Nutritional or chronic disease: weight falls first. Endocrine causes: height falls first, child often plump.",
+         "manas": {
+          "q": "How does the weight pattern help find the cause of short stature?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-disproportionate-short-stature",
+         "topic": "Disproportionate short stature",
+         "note": "Short limbs or trunk suggest skeletal dysplasia (e.g. achondroplasia) or rickets; measure sitting height and arm span.",
+         "manas": {
+          "q": "What causes disproportionate short stature?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-turner-syndrome",
+         "topic": "Turner syndrome",
+         "note": "Any girl with unexplained short stature should have a karyotype, even without typical features.",
+         "manas": {
+          "q": "Which test should every girl with unexplained short stature have?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-growth-monitoring-in-kenya",
+       "topic": "Growth monitoring in Kenya",
+       "note": "Growth monitoring and promotion (GMP): regular measuring, plotting and counselling at clinic visits.",
+       "manas": {
+        "q": "What is growth monitoring and promotion?"
+       },
+       "children": [
+        {
+         "id": "mdhpd300ng-mother-and-child-health-handbo",
+         "topic": "Mother and Child Health Handbook",
+         "note": "A home-held record kept by the caregiver, containing WHO-based growth charts alongside immunisation and development records.",
+         "manas": {
+          "q": "What does the Kenyan Mother and Child Health Handbook hold?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-plot-and-explain",
+         "topic": "Plot and explain",
+         "note": "Plot at every contact and show the caregiver the curve; a flat or falling line prompts feeding and illness review.",
+         "manas": {
+          "q": "What should a health worker do at each growth monitoring visit?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-when-to-refer",
+         "topic": "When to refer",
+         "note": "SAM, oedema, a falling curve despite counselling, or abnormal head growth need assessment per current Kenya MoH guidelines.",
+         "manas": {
+          "q": "Which growth findings need referral or further assessment?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-around-the-world",
+       "topic": "🌍 Around the world",
+       "note": "Which charts are used where.",
+       "children": [
+        {
+         "id": "mdhpd300ng-who-2006-standards-0-5-years",
+         "topic": "WHO 2006 standards 0–5 years",
+         "note": "Used in Kenya and most countries for children under 5 years.",
+         "manas": {
+          "q": "Which charts are used for children under 5 in Kenya?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-who-2007-reference-5-19-years",
+         "topic": "WHO 2007 reference 5–19 years",
+         "note": "Reanalysis of older US data, matched to the 2006 standards; gives height- and BMI-for-age (weight-for-age only to 10 y).",
+         "manas": {
+          "q": "What does the WHO 2007 growth reference cover?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-usa-cdc-approach",
+         "topic": "USA: CDC approach",
+         "note": "CDC recommends WHO charts under 2 years and CDC 2000 charts from 2 to 19 years.",
+         "manas": {
+          "q": "Which charts does CDC recommend for which ages?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-uk-uk-who-charts",
+         "topic": "UK: UK-WHO charts",
+         "note": "Combine UK90 data at birth with WHO standards from 2 weeks to 4 years.",
+         "manas": {
+          "q": "What are UK-WHO growth charts?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-latest-research",
+       "topic": "🆕 Latest research",
+       "note": "Papers read 2026-12-04.",
+       "manas": {
+        "checked": "2026-12-04"
+       },
+       "children": [
+        {
+         "id": "mdhpd300ng-growth-monitoring-weak-evidenc",
+         "topic": "Growth monitoring: weak evidence",
+         "note": "Cochrane review (6 studies, low/very low certainty): GMP made little or no difference to weight- or height-for-age z at 12 months in LMICs.",
+         "manas": {
+          "q": "What did the 2023 Cochrane review find about growth monitoring and promotion?",
+          "ref": "Cochrane Database Syst Rev 2023"
+         },
+         "hyperLink": "https://doi.org/10.1002/14651858.cd014785.pub2",
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-curves-are-not-tracks",
+         "topic": "Curves are not tracks",
+         "note": "Perspective: healthy children do not follow one curve; common GMP criteria predict later poor growth inaccurately. This does not undermine wasting diagnosis.",
+         "manas": {
+          "q": "Why may GMP criteria poorly screen individual children?",
+          "ref": "Adv Nutr 2025"
+         },
+         "hyperLink": "https://doi.org/10.1016/j.advnut.2025.100367",
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-muac-z-scores",
+         "topic": "MUAC z-scores",
+         "note": "Expert-panel scoping review: MUAC z-scores correlate with BMI and weight-for-height z; may be more sensitive for mild/moderate malnutrition and help in cerebral palsy. Needs validation.",
+         "manas": {
+          "q": "What advantages may MUAC z-scores offer?",
+          "ref": "Front Pediatr 2023"
+         },
+         "hyperLink": "https://doi.org/10.3389/fped.2023.1081139",
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-which-international-chart-fits",
+         "topic": "Which international chart fits",
+         "note": "Review of 33 studies: WHO length/height charts suit under-5s incl. South Africa and Gabon; older multiethnic children are harder to fit.",
+         "manas": {
+          "q": "Which charts suited under-5s in African populations in the 2022 review?",
+          "ref": "Rev Paul Pediatr 2022"
+         },
+         "hyperLink": "https://doi.org/10.1590/1984-0462/2022/40/2021016",
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhpd300ng-exam-pearls",
+       "topic": "Exam pearls",
+       "note": "Quick wins for OSCEs and MCQs.",
+       "children": [
+        {
+         "id": "mdhpd300ng-always-plot-never-guess",
+         "topic": "Always plot, never guess",
+         "note": "Correct age, correct sex chart, correct method; trend beats a single reading.",
+         "manas": {
+          "q": "What three things must be right when plotting a growth chart?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhpd300ng-short-child-normal-velocity",
+         "topic": "Short child, normal velocity",
+         "note": "Usually familial short stature or constitutional delay; slow velocity suggests disease.",
+         "manas": {
+          "q": "What does normal velocity in a short child usually mean?"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "part": "y3"
+  },
+  {
+   "id": "med-hsu305-preoperative-assessment",
+   "title": "HSU 305 · In depth: Preoperative assessment",
+   "look": "forest",
+   "layout": "side",
+   "lines": "curved",
+   "created": 1796362109882,
+   "updated": 1796362109882,
+   "library": "mbchb",
+   "deepOf": "med-hsu305",
+   "data": {
+    "direction": 2,
+    "nodeData": {
+     "id": "mdhsu305pa-root",
+     "topic": "Preoperative assessment in depth",
+     "note": "History, airway, ASA, cardiac risk, tests, medicines, fasting, frailty, consent and the WHO checklist. Study aid, reviewed by AI; doctor review in progress — confirm with your lecturer and current guidelines.",
+     "children": [
+      {
+       "id": "mdhsu305pa-goals-of-preoperative-assessme",
+       "topic": "Goals of preoperative assessment",
+       "note": "Find and reduce risk before anaesthesia, plan care, and help the patient make an informed decision.",
+       "manas": {
+        "q": "What are the goals of preoperative assessment?"
+       },
+       "children": [
+        {
+         "id": "mdhsu305pa-identify-risk",
+         "topic": "Identify risk",
+         "note": "Detect conditions that raise anaesthetic or surgical risk, including the airway, heart, lungs and medicines.",
+         "manas": {
+          "q": "What does the risk-identification step look for?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-optimise-and-plan",
+         "topic": "Optimise and plan",
+         "note": "Treat what can be improved, choose the anaesthetic technique and plan postoperative care level (ward, HDU, ICU).",
+         "manas": {
+          "q": "What is planned after risk is identified?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-inform-and-reassure",
+         "topic": "Inform and reassure",
+         "note": "Explain options and risks, obtain consent and reduce anxiety; well-run clinics also cut same-day cancellations.",
+         "manas": {
+          "q": "How does preoperative assessment help the patient directly?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-focused-history",
+       "topic": "Focused history",
+       "note": "Builds on the anaesthetic history: systems that change anaesthetic plans.",
+       "children": [
+        {
+         "id": "mdhsu305pa-cardiovascular",
+         "topic": "Cardiovascular",
+         "note": "Angina, heart failure, valve disease (murmur, syncope), arrhythmia, hypertension, pacemaker or stents, exercise tolerance.",
+         "manas": {
+          "q": "What cardiovascular points matter before anaesthesia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-respiratory",
+         "topic": "Respiratory",
+         "note": "Asthma, COPD, recent chest infection, smoking; in children a recent upper respiratory infection raises airway complications.",
+         "manas": {
+          "q": "What respiratory points matter before anaesthesia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-obstructive-sleep-apnoea",
+         "topic": "Obstructive sleep apnoea",
+         "note": "STOP-BANG: Snoring, Tired, Observed apnoea, Pressure, BMI >35, Age >50, Neck >40 cm, male Gender; ≥3 raises concern.",
+         "manas": {
+          "q": "What does the STOP-BANG score screen for?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-aspiration-risk",
+         "topic": "Aspiration risk",
+         "note": "Reflux, bowel obstruction, pregnancy, obesity, diabetic gastroparesis, opioids and emergencies increase aspiration risk.",
+         "manas": {
+          "q": "Which factors raise aspiration risk?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-bleeding-and-clotting",
+         "topic": "Bleeding and clotting",
+         "note": "Ask about easy bruising, bleeding after dental work or surgery, family history and anticoagulant use.",
+         "manas": {
+          "q": "How is bleeding risk screened in the history?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-airway-assessment",
+       "topic": "Airway assessment",
+       "note": "Predicts difficult laryngoscopy, intubation or mask ventilation; no single test is reliable alone.",
+       "manas": {
+        "q": "Why is airway assessment done with several tests?"
+       },
+       "children": [
+        {
+         "id": "mdhsu305pa-mallampati-classes",
+         "topic": "Mallampati classes",
+         "note": "Sitting, mouth open, tongue out: I soft palate, uvula, pillars; II soft palate, uvula; III soft palate, base of uvula; IV hard palate only. III–IV predict difficulty.",
+         "manas": {
+          "q": "Describe the modified Mallampati classes."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-thyromental-distance",
+         "topic": "Thyromental distance",
+         "note": "Thyroid notch to chin tip with neck extended; under about 6 cm (3 fingerbreadths) suggests difficult laryngoscopy.",
+         "manas": {
+          "q": "What thyromental distance suggests a difficult airway?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-mouth-opening",
+         "topic": "Mouth opening",
+         "note": "Inter-incisor gap under about 3 cm limits laryngoscope insertion.",
+         "manas": {
+          "q": "What mouth opening is a concern?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-neck-movement",
+         "topic": "Neck movement",
+         "note": "Reduced extension (rheumatoid arthritis, ankylosing spondylitis, cervical collar) makes laryngoscopy harder.",
+         "manas": {
+          "q": "Which conditions reduce neck movement?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-lemon-mnemonic",
+         "topic": "LEMON mnemonic",
+         "note": "Look, Evaluate 3-3-2 (fingerbreadths), Mallampati, Obstruction, Neck mobility.",
+         "manas": {
+          "q": "What does LEMON stand for?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-difficult-mask-ventilation",
+         "topic": "Difficult mask ventilation",
+         "note": "Beard, obesity, no teeth, older age, snoring/OSA predict difficult bag-mask ventilation.",
+         "manas": {
+          "q": "What predicts difficult mask ventilation?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-asa-status-in-practice",
+       "topic": "ASA status in practice",
+       "note": "Describes physiological status before surgery; it is not a full risk score and varies between assessors.",
+       "manas": {
+        "q": "Is ASA class a full surgical risk score?"
+       },
+       "children": [
+        {
+         "id": "mdhsu305pa-asa-ii-examples",
+         "topic": "ASA II examples",
+         "note": "Well-controlled hypertension or diabetes, current smoker, social alcohol use, pregnancy, BMI 30–40.",
+         "manas": {
+          "q": "Give examples of ASA II patients."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-asa-iii-examples",
+         "topic": "ASA III examples",
+         "note": "Poorly controlled diabetes or hypertension, COPD, BMI ≥40, dialysis-dependent kidney failure, active hepatitis.",
+         "manas": {
+          "q": "Give examples of ASA III patients."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-asa-iv-and-v-examples",
+         "topic": "ASA IV and V examples",
+         "note": "IV: MI or stroke within 3 months, ongoing ischaemia, sepsis. V: ruptured aortic aneurysm, massive trauma.",
+         "manas": {
+          "q": "Give examples of ASA IV and V patients."
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-functional-capacity",
+       "topic": "Functional capacity",
+       "note": "How much the patient can do; a key part of cardiac risk.",
+       "children": [
+        {
+         "id": "mdhsu305pa-what-a-met-is",
+         "topic": "What a MET is",
+         "note": "1 MET is resting oxygen use, about 3.5 mL/kg/min; under 4 METs is poor functional capacity.",
+         "manas": {
+          "q": "What is 1 MET, and what is poor functional capacity?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-structured-questionnaires",
+         "topic": "Structured questionnaires",
+         "note": "Tools such as the Duke Activity Status Index (DASI) estimate capacity better than a general impression.",
+         "manas": {
+          "q": "Name a structured questionnaire for functional capacity."
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-cardiac-risk",
+       "topic": "Cardiac risk",
+       "note": "Stepwise: urgency → active cardiac condition → surgical risk → functional capacity → test only if it changes care.",
+       "manas": {
+        "q": "What is the stepwise approach to cardiac risk?"
+       },
+       "children": [
+        {
+         "id": "mdhsu305pa-rcri-six-factors",
+         "topic": "RCRI six factors",
+         "note": "High-risk surgery, ischaemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes, creatinine >177 µmol/L. High-risk = intraperitoneal, intrathoracic, suprainguinal vascular.",
+         "manas": {
+          "q": "List the six Revised Cardiac Risk Index factors."
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-delay-elective-surgery-for",
+         "topic": "Delay elective surgery for",
+         "note": "Acute coronary syndrome, decompensated heart failure, significant arrhythmia, severe valve disease such as symptomatic aortic stenosis.",
+         "manas": {
+          "q": "Which cardiac conditions should delay elective surgery?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-recent-coronary-stent",
+         "topic": "Recent coronary stent",
+         "note": "Elective surgery is usually deferred to complete dual antiplatelet therapy; never stop it without cardiology advice.",
+         "manas": {
+          "q": "What is the concern with a recent coronary stent before surgery?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-targeted-investigations",
+       "topic": "Targeted investigations",
+       "note": "Order tests for a clinical reason that will change management, not routinely.",
+       "manas": {
+        "q": "What is the principle for preoperative tests?"
+       },
+       "children": [
+        {
+         "id": "mdhsu305pa-haemoglobin",
+         "topic": "Haemoglobin",
+         "note": "For major surgery with expected blood loss, symptoms of anaemia or known anaemia.",
+         "manas": {
+          "q": "When is a preoperative haemoglobin indicated?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-treat-anaemia-early",
+         "topic": "Treat anaemia early",
+         "note": "Find and treat anaemia (e.g. iron deficiency) weeks before elective surgery to reduce transfusion.",
+         "manas": {
+          "q": "Why treat anaemia before elective surgery?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-kidney-function-and-electrolyt",
+         "topic": "Kidney function and electrolytes",
+         "note": "For kidney disease, diabetes, diuretics or ACE inhibitors, and major surgery.",
+         "manas": {
+          "q": "When are urea and electrolytes indicated?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-glucose-and-hba1c",
+         "topic": "Glucose and HbA1c",
+         "note": "For known or suspected diabetes; HbA1c shows control over about 3 months.",
+         "manas": {
+          "q": "When are glucose and HbA1c indicated?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-ecg",
+         "topic": "ECG",
+         "note": "For known heart disease, cardiac symptoms or significant risk factors, especially before higher-risk surgery.",
+         "manas": {
+          "q": "When is a preoperative ECG indicated?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-clotting-tests",
+         "topic": "Clotting tests",
+         "note": "For anticoagulants, liver disease or a bleeding history; not routine.",
+         "manas": {
+          "q": "When are clotting tests indicated?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-pregnancy-test",
+         "topic": "Pregnancy test",
+         "note": "Offer to women who could be pregnant, with consent.",
+         "manas": {
+          "q": "Who should be offered a preoperative pregnancy test?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-medicines-before-surgery",
+       "topic": "Medicines before surgery",
+       "note": "Decide drug by drug: continue, adjust or hold, and write the plan down.",
+       "children": [
+        {
+         "id": "mdhsu305pa-warfarin-bridging",
+         "topic": "Warfarin bridging",
+         "note": "Bridging heparin only for high clot risk (e.g. mechanical mitral valve, VTE within 3 months); not routinely in AF.",
+         "manas": {
+          "q": "Which warfarin patients need bridging heparin?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-doacs",
+         "topic": "DOACs",
+         "note": "Usually stopped 1–2 days before, by bleeding risk; longer with kidney impairment (especially dabigatran); bridging not needed.",
+         "manas": {
+          "q": "How are DOACs managed before surgery?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-antiplatelet-timing",
+         "topic": "Antiplatelet timing",
+         "note": "Aspirin often continued; stop clopidogrel ~5 days, ticagrelor ~3–5 days, prasugrel ~7 days before when needed.",
+         "manas": {
+          "q": "How long before surgery are P2Y12 inhibitors stopped?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-sglt2-inhibitors",
+         "topic": "SGLT2 inhibitors",
+         "note": "Held about 3 days before (ertugliflozin 4) per FDA/ACC-AHA because of euglycaemic ketoacidosis risk; some protocols use shorter holds.",
+         "manas": {
+          "q": "Why and when are SGLT2 inhibitors stopped before surgery?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-insulin-and-sulfonylureas",
+         "topic": "Insulin and sulfonylureas",
+         "note": "Basal insulin usually continued at a reduced dose; sulfonylureas omitted on the day to avoid hypoglycaemia.",
+         "manas": {
+          "q": "How are insulin and sulfonylureas handled on the day of surgery?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-glp-1-receptor-agonists",
+         "topic": "GLP-1 receptor agonists",
+         "note": "Slow gastric emptying, raising aspiration concern; follow current local and society guidance.",
+         "manas": {
+          "q": "Why are GLP-1 agonists a concern before anaesthesia?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-long-term-steroids",
+         "topic": "Long-term steroids",
+         "note": "Continue the usual dose; those at risk of adrenal suppression get extra hydrocortisone cover around surgery to prevent adrenal crisis.",
+         "manas": {
+          "q": "How are patients on long-term steroids managed perioperatively?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-beta-blockers",
+         "topic": "Beta-blockers",
+         "note": "Continue if already taken; do not start high doses on the day of surgery.",
+         "manas": {
+          "q": "How are beta-blockers managed perioperatively?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-oestrogen-containing-pill",
+         "topic": "Oestrogen-containing pill",
+         "note": "Combined pill usually stopped about 4 weeks before major surgery because of VTE risk.",
+         "manas": {
+          "q": "When is the combined oral contraceptive stopped before major surgery?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-fasting",
+       "topic": "Fasting",
+       "note": "Aim: empty stomach to cut aspiration risk, without needless long fasts.",
+       "children": [
+        {
+         "id": "mdhsu305pa-adult-elective-fasting",
+         "topic": "Adult elective fasting",
+         "note": "Solids or light meal 6 hours; clear fluids up to 2 hours before anaesthesia.",
+         "manas": {
+          "q": "What are the standard adult fasting times?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-what-counts-as-clear",
+         "topic": "What counts as clear",
+         "note": "Water, pulp-free juice, tea or coffee without milk.",
+         "manas": {
+          "q": "Which drinks count as clear fluids?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-children-esaic",
+         "topic": "Children (ESAIC)",
+         "note": "Clear fluids up to 1 hour and breast milk up to 3 hours before anaesthesia.",
+         "manas": {
+          "q": "What fasting times does ESAIC recommend for children's clear fluids and breast milk?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-harms-of-long-fasts",
+         "topic": "Harms of long fasts",
+         "note": "Thirst, discomfort, dehydration and, in small children, hypoglycaemia.",
+         "manas": {
+          "q": "What are the harms of prolonged fasting?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-emergency-surgery",
+         "topic": "Emergency surgery",
+         "note": "Assume a full stomach whatever the last meal time; rapid sequence induction is usual.",
+         "manas": {
+          "q": "How is an emergency patient's stomach treated?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-frailty",
+       "topic": "Frailty",
+       "note": "Loss of physiological reserve with age; distinct from comorbidity and disability.",
+       "manas": {
+        "q": "What is frailty?"
+       },
+       "children": [
+        {
+         "id": "mdhsu305pa-clinical-frailty-scale",
+         "topic": "Clinical Frailty Scale",
+         "note": "Rockwood scale 1–9 based on function; 5 or above indicates frailty.",
+         "manas": {
+          "q": "What Clinical Frailty Scale score indicates frailty?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-fried-phenotype",
+         "topic": "Fried phenotype",
+         "note": "Weight loss, exhaustion, weak grip, slow walking, low activity; 3 or more = frail.",
+         "manas": {
+          "q": "What are the five Fried frailty criteria?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-older-patient-extras",
+         "topic": "Older patient extras",
+         "note": "Screen cognition (delirium risk), nutrition and polypharmacy; consider comprehensive geriatric assessment.",
+         "manas": {
+          "q": "What else should be checked in older surgical patients?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-consent",
+       "topic": "Consent",
+       "note": "Valid consent is informed, voluntary and given by a person with capacity.",
+       "manas": {
+        "q": "What makes consent valid?"
+       },
+       "children": [
+        {
+         "id": "mdhsu305pa-what-to-explain",
+         "topic": "What to explain",
+         "note": "The procedure, benefits, material risks, alternatives (including no treatment) and the type of anaesthetic.",
+         "manas": {
+          "q": "What must be explained for informed consent?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-common-anaesthetic-risks",
+         "topic": "Common anaesthetic risks",
+         "note": "Sore throat, nausea and vomiting, dental damage, shivering; rare serious risks include awareness and anaphylaxis.",
+         "manas": {
+          "q": "Name common and rare risks of general anaesthesia."
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-optimisation-and-prehabilitati",
+       "topic": "Optimisation and prehabilitation",
+       "note": "Use the time before elective surgery to improve the patient.",
+       "children": [
+        {
+         "id": "mdhsu305pa-stop-smoking",
+         "topic": "Stop smoking",
+         "note": "Any stopping helps; several weeks before surgery further reduces lung and wound complications.",
+         "manas": {
+          "q": "Why stop smoking before surgery?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-control-chronic-disease",
+         "topic": "Control chronic disease",
+         "note": "Improve glucose, blood pressure, heart failure and lung disease before elective surgery.",
+         "manas": {
+          "q": "Which chronic diseases are optimised preoperatively?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-prehabilitation",
+         "topic": "Prehabilitation",
+         "note": "Exercise, nutrition and psychological support over the weeks before major surgery to build reserve.",
+         "manas": {
+          "q": "What are the components of prehabilitation?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-who-surgical-safety-checklist",
+       "topic": "WHO Surgical Safety Checklist",
+       "note": "Links preoperative assessment to theatre: three pauses to catch errors.",
+       "manas": {
+        "q": "What is the WHO Surgical Safety Checklist?"
+       },
+       "children": [
+        {
+         "id": "mdhsu305pa-three-phases",
+         "topic": "Three phases",
+         "note": "Sign In before induction, Time Out before skin incision, Sign Out before the patient leaves theatre.",
+         "manas": {
+          "q": "What are the three phases of the WHO checklist?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-sign-in-checks",
+         "topic": "Sign In checks",
+         "note": "Identity, site, procedure, consent, site marking, anaesthesia check, pulse oximeter, allergies, airway/aspiration risk, blood loss risk.",
+         "manas": {
+          "q": "What is checked at Sign In?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-blood-loss-threshold",
+         "topic": "Blood loss threshold",
+         "note": "Sign In asks about risk of >500 mL blood loss (7 mL/kg in children).",
+         "manas": {
+          "q": "What blood loss threshold is asked at Sign In?"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-around-the-world",
+       "topic": "🌍 Around the world",
+       "note": "How major guidance compares.",
+       "children": [
+        {
+         "id": "mdhsu305pa-kenya-and-who",
+         "topic": "Kenya and WHO",
+         "note": "WHO Surgical Safety Checklist and ASA grading are widely used; follow current Kenya MoH and hospital protocols.",
+         "manas": {
+          "q": "Which WHO tool links preoperative assessment to theatre safety?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-nice-ng45-uk-2016",
+         "topic": "NICE NG45 (UK, 2016)",
+         "note": "Tests chosen by ASA grade and surgery grade; no routine chest X-ray, echocardiogram, clotting screen or urine dipstick.",
+         "manas": {
+          "q": "What does NICE NG45 say about routine preoperative tests?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-esaic-2025-europe",
+         "topic": "ESAIC 2025 (Europe)",
+         "note": "Tailored assessment for each patient; predictive scores and biomarkers guide which tests and X-rays are needed.",
+         "manas": {
+          "q": "What is the core message of the ESAIC 2025 preoperative guideline?"
+         },
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-acc-aha-2024-usa",
+         "topic": "ACC/AHA 2024 (USA)",
+         "note": "Stepwise cardiac risk approach; hold SGLT2 inhibitors 3–4 days; do not start beta-blockers on the day of surgery.",
+         "manas": {
+          "q": "Name two ACC/AHA 2024 perioperative medicine recommendations."
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-latest-research",
+       "topic": "🆕 Latest research",
+       "note": "Papers read 2026-12-04.",
+       "manas": {
+        "checked": "2026-12-04"
+       },
+       "children": [
+        {
+         "id": "mdhsu305pa-esaic-adult-guideline-update",
+         "topic": "ESAIC adult guideline update",
+         "note": "55 recommendations (>90% agreement): tailored assessment; telemedicine, predictive scores and biomarkers guide tests; anaesthetist coordinates care.",
+         "manas": {
+          "q": "How does ESAIC 2025 say preoperative tests should be chosen?",
+          "ref": "Eur J Anaesthesiol 2025"
+         },
+         "hyperLink": "https://doi.org/10.1097/eja.0000000000002069",
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-esaic-paediatric-fasting",
+         "topic": "ESAIC paediatric fasting",
+         "note": "First ESAIC paediatric fasting guideline: clear fluids 1 h, breast milk 3 h, early postoperative feeding allowed.",
+         "manas": {
+          "q": "What paediatric fasting times did ESAIC set?",
+          "ref": "Eur J Anaesthesiol 2022"
+         },
+         "hyperLink": "https://doi.org/10.1097/eja.0000000000001599",
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-fasting-and-aspiration",
+         "topic": "Fasting and aspiration",
+         "note": "Clear fluids empty fast with no link to aspiration found; most aspiration follows missed risk factors; median fasts still reach 12 h.",
+         "manas": {
+          "q": "What causes most aspiration according to the 2024 review?",
+          "ref": "BJA Open 2024"
+         },
+         "hyperLink": "https://doi.org/10.1016/j.bjao.2024.100282",
+         "children": []
+        },
+        {
+         "id": "mdhsu305pa-frailty-screening",
+         "topic": "Frailty screening",
+         "note": "Frailty is easy to screen for; frail patients need fuller assessment; prehabilitation and rehabilitation can limit complications.",
+         "manas": {
+          "q": "What can limit frailty-related complications after surgery?",
+          "ref": "Curr Opin Anaesthesiol 2023"
+         },
+         "hyperLink": "https://doi.org/10.1097/aco.0000000000001221",
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": "mdhsu305pa-exam-pearls",
+       "topic": "Exam pearls",
+       "note": "Quick wins for OSCEs and MCQs.",
+       "children": [
+        {
+         "id": "mdhsu305pa-tests-must-change-management",
+         "topic": "Tests must change management",
+         "note": "If a result would not change the plan, do not order it.",
+         "manas": {
+          "q": "What is the golden rule for preoperative investigations?"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "part": "y3"
   }
  ]
 }
