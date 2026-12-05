@@ -259,7 +259,7 @@
   {
    "id": "eng",
    "title": "Engineering — first year foundations · draft",
-   "subtitle": "Draft for review: the first-year engineering core in plain words — units, vectors and trigonometry, statics and dynamics (Newton's laws) with worked examples — every bubble linked to a free OpenStax textbook page; more subjects (work and energy, materials, circuits, thermodynamics, fluids, drawing, computing, ethics) added on Saturdays.",
+   "subtitle": "Draft for review: the first-year engineering core in plain words — units, vectors and trigonometry, statics, dynamics (Newton's laws), work, energy and power, and stress and strain in materials, with worked examples — every bubble linked to a free OpenStax textbook page; more subjects (circuits, thermodynamics, fluids, drawing, computing, ethics) added on Saturdays.",
    "icon": "⚙️",
    "file": "lib-eng.json",
    "root": "eng-root",
@@ -270,10 +270,10 @@
     "review": "Draft · review in progress",
     "date": "7 Nov 2026"
    },
-   "parts": 2,
-   "v": 1795864912,
-   "meta": "7 maps · 360 ideas · 174 KB · 2 subjects",
-   "whatsNew": "Deeper: Estimation (Fermi) — 9 new ideas with worked tank and classroom examples; Kinematics — braking dry vs wet, thinking distance, catching up, free fall; Equilibrium — stable, unstable, neutral and the centre of gravity — 21 new ideas, 4 new sources (Sat 28 Nov)",
+   "parts": 3,
+   "v": 1796469933,
+   "meta": "10 maps · 529 ideas · 251 KB · 3 subjects",
+   "whatsNew": "New: Work, energy and power (pumps, lifts, kWh, efficiency) and Stress, strain and Young's modulus (yield, factor of safety, a tank-stand leg) — 2 maps, 147 ideas, 67 flashcards (Sat 5 Dec)",
    "split": "lib-eng-index.json",
    "short": "Eng"
   },
