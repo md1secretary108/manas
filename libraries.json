@@ -381,7 +381,7 @@
   {
    "id": "gita-ml",
    "title": "Bhagavad-gita in your language — chapter summaries · draft",
-   "subtitle": "Draft for review: the Bhagavad-gita one verse at a time in ten languages (Hindi, Swahili, Gujarati, Bengali, Tamil, Telugu, Kannada, Marathi, Spanish, French) — our own one-line summaries, each linked to the verse on vedabase.io. Chapters 1–3 so far; native reviewers wanted.",
+   "subtitle": "Draft for review: the Bhagavad-gita one verse at a time in ten languages (Hindi, Swahili, Gujarati, Bengali, Tamil, Telugu, Kannada, Marathi, Spanish, French) — our own one-line summaries, each linked to the verse on vedabase.io. Chapters 1–4 so far; native reviewers wanted.",
    "icon": "🌍",
    "file": "lib-gita-ml.json",
    "root": "gita-ml-root",
@@ -392,11 +392,11 @@
     "review": "Draft · translations unreviewed · native reviewers wanted",
     "date": "18 Nov 2026"
    },
-   "whatsNew": "New: Chapter 3 Karma-yoga (43 verses — why act, work as sacrifice, setting an example, your own duty, conquering lust) in all ten languages, each verse linked to vedabase.io (Sun 29 Nov)",
+   "whatsNew": "New: Chapter 4 Transcendental knowledge (42 verses — why Krishna descends, action and inaction, kinds of sacrifice, learning from a teacher, cutting doubt) in all ten languages, each verse linked to vedabase.io (Sun 6 Dec)",
    "short": "Gita 🌍",
    "parts": 10,
-   "v": 1795962824,
-   "meta": "41 maps · 1,812 ideas · 846 KB · 10 subjects",
+   "v": 1796567218,
+   "meta": "51 maps · 2,312 ideas · 1.1 MB · 10 subjects",
    "split": "lib-gita-ml-index.json"
   }
  ]
