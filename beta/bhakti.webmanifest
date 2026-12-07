@@ -1,0 +1,24 @@
+{
+ "name": "Manas Bhakti",
+ "short_name": "Manas Bhakti",
+ "start_url": "bhakti.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1B1A2E",
+ "theme_color": "#5B2A86",
+ "description": "Manas Bhakti: Srila Prabhupada, the Gita and our teachers. (c) 2026 Kewal Bhatt, Nairobi.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

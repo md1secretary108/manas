@@ -1,0 +1,24 @@
+{
+ "name": "Manas Business",
+ "short_name": "Manas Business",
+ "start_url": "business.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1B1A2E",
+ "theme_color": "#2E7D5B",
+ "description": "Manas Business: Accounting, CPA and leadership. (c) 2026 Kewal Bhatt, Nairobi.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

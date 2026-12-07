@@ -1,0 +1,46 @@
+{
+ "libraries": [
+  {
+   "id": "law",
+   "title": "Law — LLB core courses (Kenya) · draft",
+   "subtitle": "Draft for review: all 16 core LLB courses on the Council of Legal Education list — Year 1 foundations (Legal Systems, Research and Writing, Contract, Torts, Criminal, Constitutional) and the later courses (Family and Succession, Evidence, Commercial, Business Associations, Administrative, Jurisprudence, Equity and Trusts, Property, International, Labour) — with Constitution Articles, classic cases, worked problem questions, flashcards and videos.",
+   "icon": "⚖️",
+   "file": "lib-law.json",
+   "root": "law-root",
+   "draft": true,
+   "about": {
+    "by": "Manas, for Kenyan LLB students",
+    "from": "Own-words notes; Constitution Articles from klrc.go.ke; classic cases from Wikipedia; YouTube teachers",
+    "review": "Study aid, not legal advice · Draft, review in progress",
+    "date": "23 Oct 2026"
+   },
+   "whatsNew": "Deeper: Property Law — 6 Kenyan land cases from Kenya Law (incl. Kiebia, Supreme Court 2018, and Dina Management, Supreme Court 2023), 4 practice problems, adverse possession (12 years), charges and spousal consent checked against the Acts; overriding-interests list corrected (Tue 1 Dec)",
+   "meta": "33 maps · 2,139 ideas · 599 KB · 16 subjects",
+   "parts": 16,
+   "v": 1796124220,
+   "split": "lib-law-index.json",
+   "short": "Law"
+  },
+  {
+   "id": "statute",
+   "title": "Constitution of Kenya 2010 — article by article · draft",
+   "subtitle": "Draft for review: the Constitution of Kenya 2010 one Article at a time, in plain words, every bubble linked to the official text — Chapters 1–8 so far (sovereignty and supremacy, the Republic, citizenship, the Bill of Rights, land and environment, leadership and integrity, representation of the people, Parliament), with flashcards and the cases that applied them.",
+   "icon": "📜",
+   "file": "lib-statute.json",
+   "root": "statute-root",
+   "draft": true,
+   "about": {
+    "by": "Manas, for students, citizens and anyone who wants to read the Katiba",
+    "from": "Own-words notes from the official text on the Kenya Law Reform Commission site (klrc.go.ke); Kenyan cases from Kenya Law (new.kenyalaw.org)",
+    "review": "Study aid, not legal advice · Draft, review in progress",
+    "date": "6 Nov 2026"
+   },
+   "parts": 8,
+   "v": 1796383409,
+   "meta": "17 maps · 805 ideas · 372 KB · 8 subjects",
+   "whatsNew": "Deeper: Chapter 4 Bill of Rights and Chapter 8 The Legislature — why it matters, worked examples, common mistakes, and 4 Supreme Court cases from Kenya Law (Muruatetu 2017, Mitu-Bell 2021, Speaker of the Senate 2013, Finance Act 2023 appeal 2024), 8 index entries (Fri 4 Dec)",
+   "split": "lib-statute-index.json",
+   "short": "Const"
+  }
+ ]
+}

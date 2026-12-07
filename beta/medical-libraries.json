@@ -1,0 +1,24 @@
+{
+ "libraries": [
+  {
+   "id": "mbchb",
+   "title": "Medicine — Kenyan MBChB",
+   "subtitle": "All six years as taught at the University of Nairobi: 45 courses, 4,133 key facts as flashcards, free lectures and Kenya MoH guidelines. Study notes: AI-drafted and checked, doctor review in progress",
+   "icon": "🩺",
+   "file": "lib-mbchb.json",
+   "root": "med-root",
+   "meta": "134 maps · 12,356 ideas · 6.3 MB · 6 years",
+   "about": {
+    "by": "Manas, for Kenyan MBChB students (University of Nairobi course structure)",
+    "from": "Course list from the UoN programme; key facts drafted with AI and checked twice by AI; OpenStax, Kenya MoH and WHO links",
+    "review": "Study aid, not medical advice · AI-drafted, doctor review in progress",
+    "date": "28 Sep 2026"
+   },
+   "parts": 6,
+   "v": 1796621062,
+   "whatsNew": "4 new in-depth topics (Year 2): ketone bodies, drug routes and absorption, lymphoid organs and immune cells, lab quality control and test interpretation",
+   "split": "lib-mbchb-index.json",
+   "short": "Med"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "libraries": [
+  {
+   "id": "acc",
+   "title": "Accounting — from scratch to CPA and beyond",
+   "subtitle": "Basics to CPA final, step by step: worked examples in KES, flashcards, exam practice and videos. Also for working accountants: iTax, eTIMS, payroll, Excel. New maps every day.",
+   "icon": "🧮",
+   "file": "lib-acc.json",
+   "root": "acc-root",
+   "about": {
+    "by": "Manas, for accounting students (KASNEB CPA and others) and working accountants",
+    "from": "Own-words notes; IFRS/ISA named not quoted; Wikipedia; YouTube teachers",
+    "review": "review in progress — looking for a CPA reviewer",
+    "date": "14 Oct 2026"
+   },
+   "whatsNew": "New: Start here 9. Business money and your own money, 10. Buying and selling on credit, 11. Setting a price: markup and margin, 12. Reading a simple profit report, 13. Reading a simple balance sheet. 100 more topics are coming, from the fundamentals to professional level (Mon 7 Dec)",
+   "meta": "185 maps · 15,391 ideas · 3.4 MB · 6 subjects",
+   "parts": 6,
+   "v": 1796640748,
+   "split": "lib-acc-index.json",
+   "short": "Acc"
+  },
+  {
+   "id": "cpa31",
+   "title": "Leadership and Management — CPA Advanced (CA31)",
+   "subtitle": "KASNEB CPA Advanced Level paper CA31, topic by topic: the lists, models and definitions examiners ask for, each as a flashcard, with exam-style questions and how to answer them. Drafted with AI from tutorial notes; CPA review in progress",
+   "icon": "📊",
+   "file": "lib-cpa31.json",
+   "root": "cpa31-root",
+   "meta": "4 maps · 391 ideas · 321 flashcards · 249 KB · 3 of 10 topics",
+   "v": 1796183744,
+   "whatsNew": "Deeper: Leadership 6.1, 6.5, 6.7 and Enterprise Management 7.6, 7.9 — 19 new points (Stogdill, Goleman's 5 parts, full range model, Kenya's Chapter Six and EACC, conflict of interest, idea vs opportunity, vision vs mission) (Wed 2 Dec) · Review in progress"
+  }
+ ]
+}

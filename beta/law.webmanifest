@@ -1,0 +1,24 @@
+{
+ "name": "Manas Law",
+ "short_name": "Manas Law",
+ "start_url": "law.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1B1A2E",
+ "theme_color": "#7A1F2B",
+ "description": "Manas Law: LLB core courses and the Constitution of Kenya. (c) 2026 Kewal Bhatt, Nairobi.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
