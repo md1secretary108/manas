@@ -87,18 +87,19 @@
    "icon": "🪔",
    "file": "lib-bps.json",
    "root": "bps-root",
-   "meta": "14 maps · 1,326 ideas · 872 KB · 2 series + index",
-   "parts": 3,
+   "meta": "40 maps · 3,382 ideas · 2.2 MB · 7 series + index",
+   "parts": 8,
    "about": {
     "by": "HH Bhakti Padma Saurabha Pracharaka Swami, formerly HG Kamal Lochan Prabhu (classes); maps by Manas with his agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
     "review": "more on the way · summaries: review in progress",
     "date": "24 Nov 2026"
    },
-   "v": 1796196475,
-   "whatsNew": "⏳ New maps are waiting for review — they go live once a reviewer has checked the open points",
+   "v": 1796542159,
+   "whatsNew": "New: Srimad Bhagavatam Canto 5, 6 and 7 classes (as HG Kamal Lochan Prabhu), Calgary Classes 2026 and Pariprasna on Canto 7 — 26 class maps, open for review",
    "split": "lib-bps-index.json",
-   "short": "BPS"
+   "short": "BPS",
+   "reviewCap": 650
   },
   {
    "id": "rgs",
