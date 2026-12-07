@@ -179,14 +179,14 @@
    "icon": "🌱",
    "file": "lib-soil.json",
    "root": "soil-root",
-   "v": 1796038097,
-   "whatsNew": "Deeper: Farm-made Bio-inputs (+19 ideas — Andhra natural-farming study, what KNF cultures really grow, neem, bokashi) and Regenerative Agriculture (+17 — zaï pits, intercrop LER worked example, push–pull scent debate, FMNR, biochar cautions) (Mon 30 Nov)",
-   "meta": "81 maps · 6,174 ideas · 1.6 MB · 11 subjects",
+   "v": 1796642813,
+   "whatsNew": "New: African Leafy Vegetables (managu, terere, saget, mrenda, mitoo) in Vegetables; Groundnut & Sesame in Field crops (Mon 7 Dec)",
+   "meta": "83 maps · 6,377 ideas · 1.6 MB · 11 subjects",
    "about": {
     "by": "Manas, for organic and biological farming teams",
     "from": "Extension and research sources (TNAU Agritech, FAO, USDA NRCS, Infonet-Biovision); YouTube videos from universities, extension services and growers",
     "review": "review in progress",
-    "date": "2 Nov 2026"
+    "date": "7 Dec 2026"
    },
    "parts": 11,
    "split": "lib-soil-index.json",
