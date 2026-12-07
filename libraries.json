@@ -128,7 +128,7 @@
    "icon": "🩺",
    "file": "lib-mbchb.json",
    "root": "med-root",
-   "meta": "130 maps · 12,056 ideas · 6.2 MB · 6 years",
+   "meta": "134 maps · 12,356 ideas · 6.3 MB · 6 years",
    "about": {
     "by": "Manas, for Kenyan MBChB students (University of Nairobi course structure)",
     "from": "Course list from the UoN programme; key facts drafted with AI and checked twice by AI; OpenStax, Kenya MoH and WHO links",
@@ -136,8 +136,8 @@
     "date": "28 Sep 2026"
    },
    "parts": 6,
-   "v": 1796362110,
-   "whatsNew": "6 new in-depth topics (Year 3): anaphylaxis, adrenal function tests, HIV and retroviruses, menstrual cycle, child growth, preoperative assessment",
+   "v": 1796621062,
+   "whatsNew": "4 new in-depth topics (Year 2): ketone bodies, drug routes and absorption, lymphoid organs and immune cells, lab quality control and test interpretation",
    "split": "lib-mbchb-index.json",
    "short": "Med"
   },
