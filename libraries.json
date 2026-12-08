@@ -11,7 +11,7 @@
    "about": {
     "by": "His Divine Grace A. C. Bhaktivedanta Swami Prabhupada (books, classes); structure and links from vedabase.io and vanimedia.org",
     "from": "Book structure, chapter titles and recordings on vedabase.io and vanimedia.org; summaries and verse notes written for Manas",
-    "review": "review in progress",
+    "review": "not verified yet",
     "date": "28 Sep 2026"
    },
    "v": 1796702215,
@@ -29,7 +29,7 @@
    "about": {
     "by": "Manas, for newcomers, students and teachers",
     "from": "Śrīla Prabhupāda-līlāmṛta on vedabase.io (facts); notes in our own words",
-    "review": "Draft · review in progress",
+    "review": "Draft · not verified yet",
     "date": "27 Oct 2026"
    },
    "parts": 1,
@@ -46,16 +46,16 @@
    "icon": "📿",
    "file": "lib-bdds.json",
    "root": "bdds-root",
-   "meta": "470 maps · 30,177 ideas · 22.2 MB · 30 series + index",
-   "parts": 31,
+   "meta": "536 maps · 33,686 ideas · 24.7 MB · 35 series + index",
+   "parts": 36,
    "about": {
     "by": "HH Bhakti Dhira Damodara Swami (classes, Vrindavan); maps by Manas with Maharaj’s agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
-    "review": "more on the way · summaries: review in progress",
+    "review": "more on the way · not verified yet",
     "date": "6 Oct 2026"
    },
-   "v": 1796272597,
-   "whatsNew": "New series: Navadvipa Mahatmya — 7 classes in Mayapur (2024) on Srila Bhaktivinoda Thakura's Navadvipa-dhama-mahatmya: how the dhama was revealed, Nityananda's free gift, measuring the unlimited dhama, Nityananda leaves home, Jiva Gosvami's eagerness, Mayapur and Antardvipa, living truly in the dhama. Tap Maharaj → Navadvipa Mahatmya. Also new: Teachings of Bhaktisiddhanta (6), 12 Qualities of a Spiritual Warrior (5), Sri Brhad-Bhagavatamrta, Chanting the Holy Name (24), Prema Bhakti Candrika (31), Vaisnava Etiquette (4), Damodarastakam (8).",
+   "v": 1796704818,
+   "whatsNew": "New series: Caitanya Bhagavata — 12 classes on the pastimes of Lord Caitanya and Lord Nityananda (2023–2026): Sarvabhauma Bhattacarya, Kolaveca Sridhara, the river that became shallow, Nityananda and the dacoits, Mother Saci, the torchlit kirtana procession, and why we pray to Nityananda every day. Tap Maharaj → Caitanya Bhagavata. Also new: Braja Bliss Retreat 2025 (8), Grihastha Life (15), Uddhava's Visit to Vrindavan (12), Nectar of Instruction (14), Navadvipa Mahatmya (7), Teachings of Bhaktisiddhanta (6), 12 Qualities of a Spiritual Warrior (5), Sri Brhad-Bhagavatamrta, Chanting the Holy Name (24), Prema Bhakti Candrika (31), Vaisnava Etiquette (4), Damodarastakam (8).",
    "split": "lib-bdds-index.json",
    "short": "Maharaj",
    "reviewCap": 4000
@@ -72,7 +72,7 @@
    "about": {
     "by": "HG Sri Gauranga Das (classes, Nairobi); maps by Manas with his blessings",
     "from": "His recorded classes on YouTube (@srigauranga.nairobi); notes in Manas’s own words",
-    "review": "more on the way · summaries: review in progress",
+    "review": "more on the way · not verified yet",
     "date": "14 Oct 2026"
    },
    "v": 1796443120,
@@ -92,7 +92,7 @@
    "about": {
     "by": "HH Bhakti Padma Saurabha Pracharaka Swami, formerly HG Kamal Lochan Prabhu (classes); maps by Manas with his agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
-    "review": "more on the way · summaries: review in progress",
+    "review": "more on the way · not verified yet",
     "date": "24 Nov 2026"
    },
    "v": 1796542159,
@@ -113,7 +113,7 @@
    "about": {
     "by": "HH Radha Govinda Das Goswami Maharaj (कथा); मानचित्र Manas द्वारा, उनकी सहमति से",
     "from": "ISKCON Desire Tree का ऑडियो संग्रह; स्वचालित हिंदी प्रतिलेख; टिप्पणियाँ Manas के अपने शब्दों में",
-    "review": "हिंदी · more on the way · summaries: review in progress",
+    "review": "हिंदी · more on the way · not verified yet",
     "date": "25 Nov 2026"
    },
    "v": 1795602697,
@@ -133,7 +133,7 @@
    "about": {
     "by": "Manas, for Kenyan MBChB students (University of Nairobi course structure)",
     "from": "Course list from the UoN programme; key facts drafted with AI and checked twice by AI; OpenStax, Kenya MoH and WHO links",
-    "review": "Study aid, not medical advice · AI-drafted, doctor review in progress",
+    "review": "Study aid, not medical advice · AI-drafted, not verified yet",
     "date": "28 Sep 2026"
    },
    "parts": 6,
@@ -152,7 +152,7 @@
    "about": {
     "by": "Manas, for accounting students (KASNEB CPA and others) and working accountants",
     "from": "Own-words notes; IFRS/ISA named not quoted; Wikipedia; YouTube teachers",
-    "review": "review in progress — looking for a CPA reviewer",
+    "review": "not verified yet — looking for a CPA reviewer",
     "date": "14 Oct 2026"
    },
    "whatsNew": "New: CA11 22. Capital and revenue spending, 23. Discounts, returns and VAT entries, 24. Wages and payroll entries, 25. Selling or scrapping an asset, and At work 17. Cash flow forecast. Updated: Filing on KRA iTax, because individual returns are due by 30 April from 2027 (Tue 8 Dec)",
@@ -186,7 +186,7 @@
    "about": {
     "by": "Manas, for organic and biological farming teams",
     "from": "Extension and research sources (TNAU Agritech, FAO, USDA NRCS, Infonet-Biovision); YouTube videos from universities, extension services and growers",
-    "review": "review in progress",
+    "review": "not verified yet",
     "date": "7 Dec 2026"
    },
    "parts": 11,
@@ -206,7 +206,7 @@
    "about": {
     "by": "Manas, for anyone learning AI — beginners and students",
     "from": "Wikipedia, research papers (Europe PMC), free courses; YouTube videos from universities and well-known teachers",
-    "review": "review in progress",
+    "review": "not verified yet",
     "date": "14 Oct 2026"
    },
    "parts": 9,
@@ -226,7 +226,7 @@
    "about": {
     "by": "Manas, for Kenyan LLB students",
     "from": "Own-words notes; Constitution Articles from klrc.go.ke; classic cases from Wikipedia; YouTube teachers",
-    "review": "Study aid, not legal advice · Draft, review in progress",
+    "review": "Study aid, not legal advice · Draft, not verified yet",
     "date": "23 Oct 2026"
    },
    "whatsNew": "Deeper: Administrative Law and Constitutional Law — 12 Kenyan cases from Kenya Law (incl. Dande 2023, Finance Act 2024, BBI 2022), the Fair Administrative Action Act section by section, 6 practice problems (Tue 8 Dec)",
@@ -247,7 +247,7 @@
    "about": {
     "by": "Manas, for students, citizens and anyone who wants to read the Katiba",
     "from": "Own-words notes from the official text on the Kenya Law Reform Commission site (klrc.go.ke); Kenyan cases from Kenya Law (new.kenyalaw.org)",
-    "review": "Study aid, not legal advice · Draft, review in progress",
+    "review": "Study aid, not legal advice · Draft, not verified yet",
     "date": "6 Nov 2026"
    },
    "parts": 8,
@@ -268,7 +268,7 @@
    "about": {
     "by": "Manas, for first-year engineering students in Kenya",
     "from": "Own-words notes from OpenStax University Physics (free, CC BY) and Wikipedia; worked examples in SI units recomputed by the run",
-    "review": "Draft · review in progress",
+    "review": "Draft · not verified yet",
     "date": "7 Nov 2026"
    },
    "parts": 3,
@@ -289,7 +289,7 @@
    "about": {
     "by": "Manas, for parents, teachers and older learners",
     "from": "Own-words notes from KICD curriculum design pages (kicd.ac.ke) and KNEC assessment regulations and circulars (knec.ac.ke); YouTube",
-    "review": "Draft · review in progress",
+    "review": "Draft · not verified yet",
     "date": "2 Dec 2026"
    },
    "whatsNew": "Deeper: How CBC works and Lower primary — 36 new ideas from KICD's 2019 framework and parent guidelines: vision, mission and six guiding principles, life issues woven in (PCIs), how assessment is judged and the tools teachers use, six goals by the end of Grade 3, KSL and Braille, home maths ideas; 125 new source links (Wed 2 Dec)",
@@ -310,7 +310,7 @@
    "about": {
     "by": "Manas, for IGCSE learners (including dyslexic and ADHD learners)",
     "from": "Pearson Edexcel specifications and examiners' reports, linked page by page; own-words notes",
-    "review": "Draft · review in progress",
+    "review": "Draft · not verified yet",
     "date": "5 Nov 2026"
    },
    "whatsNew": "New: Biology practicals and data — plan an investigation (CORMS), variables, apparatus and food tests, tables and units, graphs, calculations, explaining and evaluating results, linked to the June 2024 examiners' reports (Thu 3 Dec)",
@@ -331,7 +331,7 @@
    "about": {
     "by": "Manas, with Somali security professionals",
     "from": "Somali and Horn-based analysis first (Hiraal Institute, Horn Review, Garowe Online, Somalia Today, FTL Somalia), foreign reports for figures; linked bubble by bubble; own words",
-    "review": "Draft · review in progress",
+    "review": "Draft · not verified yet",
     "date": "2 Nov 2026"
    },
    "whatsNew": "Rewritten from a Somali perspective — what we protect, who threatens it, what we do; Puntland in depth map added",
@@ -352,7 +352,7 @@
    "about": {
     "by": "Manas — idea and direction: KKD's father",
     "from": "IEA, IRENA, NREL/NLR ATB, Lazard, IPCC AR6 WG3 ch. 6, EPRA, Kenya Ministry of Energy, DOE/Sandia, UNHCR — linked bubble by bubble; own words",
-    "review": "Draft · index only, review in progress",
+    "review": "Draft · index only, not verified yet",
     "date": "3 Nov 2026"
    },
    "whatsNew": "New draft library — Fuel-free: the index (5 spines, 70 bubbles) for KKD and his father to review before the maps are written",
