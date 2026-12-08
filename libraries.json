@@ -202,7 +202,7 @@
    "icon": "🤖",
    "file": "lib-ai.json",
    "root": "ai-root",
-   "whatsNew": "New: Data — where AI learns from (training data, labelling and data workers incl. Kenya, data quality, synthetic data, consent) and Reasoning models — AI that thinks longer (chain of thought, test-time compute, RL training, DeepSeek-R1, limits); news checked 5 Dec: nothing new to add",
+   "whatsNew": "New: AI and copyright — who owns what (who owns AI-made work, training rules, court cases to Dec 2026, safe habits) and Information theory for AI (entropy, cross-entropy, KL, perplexity with worked numbers). News to 8 Dec: AI finds weak spots in encryption, OpenAI's 4D Poincaré claim (not yet verified), CellGemma, Gemini 4 Live, EU bans now in force",
    "about": {
     "by": "Manas, for anyone learning AI — beginners and students",
     "from": "Wikipedia, research papers (Europe PMC), free courses; YouTube videos from universities and well-known teachers",
@@ -210,8 +210,8 @@
     "date": "14 Oct 2026"
    },
    "parts": 9,
-   "v": 1796448007,
-   "meta": "77 maps · 5,022 ideas · 1.2 MB · 9 subjects",
+   "v": 1796707499,
+   "meta": "79 maps · 5,222 ideas · 1.2 MB · 9 subjects",
    "split": "lib-ai-index.json",
    "short": "AI"
   },
