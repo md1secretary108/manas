@@ -11,7 +11,7 @@
    "about": {
     "by": "His Divine Grace A. C. Bhaktivedanta Swami Prabhupada (books, classes); structure and links from vedabase.io and vanimedia.org",
     "from": "Book structure, chapter titles and recordings on vedabase.io and vanimedia.org; summaries and verse notes written for Manas",
-    "review": "review in progress",
+    "review": "not verified yet",
     "date": "28 Sep 2026"
    },
    "v": 1796702215,
@@ -29,7 +29,7 @@
    "about": {
     "by": "Manas, for newcomers, students and teachers",
     "from": "Śrīla Prabhupāda-līlāmṛta on vedabase.io (facts); notes in our own words",
-    "review": "Draft · review in progress",
+    "review": "Draft · not verified yet",
     "date": "27 Oct 2026"
    },
    "parts": 1,
@@ -46,16 +46,16 @@
    "icon": "📿",
    "file": "lib-bdds.json",
    "root": "bdds-root",
-   "meta": "470 maps · 30,177 ideas · 22.2 MB · 30 series + index",
-   "parts": 31,
+   "meta": "553 maps · 34,654 ideas · 25.5 MB · 36 series + index",
+   "parts": 37,
    "about": {
     "by": "HH Bhakti Dhira Damodara Swami (classes, Vrindavan); maps by Manas with Maharaj’s agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
-    "review": "more on the way · summaries: review in progress",
+    "review": "more on the way · not verified yet",
     "date": "6 Oct 2026"
    },
-   "v": 1796272597,
-   "whatsNew": "New series: Navadvipa Mahatmya — 7 classes in Mayapur (2024) on Srila Bhaktivinoda Thakura's Navadvipa-dhama-mahatmya: how the dhama was revealed, Nityananda's free gift, measuring the unlimited dhama, Nityananda leaves home, Jiva Gosvami's eagerness, Mayapur and Antardvipa, living truly in the dhama. Tap Maharaj → Navadvipa Mahatmya. Also new: Teachings of Bhaktisiddhanta (6), 12 Qualities of a Spiritual Warrior (5), Sri Brhad-Bhagavatamrta, Chanting the Holy Name (24), Prema Bhakti Candrika (31), Vaisnava Etiquette (4), Damodarastakam (8).",
+   "v": 1796792335,
+   "whatsNew": "New series: Guru-disciple Series — 16 classes (2021–2026) on taking shelter of a bona fide guru, the guru's sacrifice, the qualities of a sincere disciple, service to the Vaisnavas, the multi-guru system in ISKCON, overcoming a cheating mentality and life after initiation. Tap Maharaj → Guru-disciple Series. Also new: Caitanya Bhagavata (12), Braja Bliss Retreat 2025 (8), Grihastha Life (15), Uddhava's Visit to Vrindavan (12), Nectar of Instruction (14), Navadvipa Mahatmya (7).",
    "split": "lib-bdds-index.json",
    "short": "Maharaj",
    "reviewCap": 4000
@@ -72,7 +72,7 @@
    "about": {
     "by": "HG Sri Gauranga Das (classes, Nairobi); maps by Manas with his blessings",
     "from": "His recorded classes on YouTube (@srigauranga.nairobi); notes in Manas’s own words",
-    "review": "more on the way · summaries: review in progress",
+    "review": "more on the way · not verified yet",
     "date": "14 Oct 2026"
    },
    "v": 1796443120,
@@ -87,16 +87,16 @@
    "icon": "🪔",
    "file": "lib-bps.json",
    "root": "bps-root",
-   "meta": "40 maps · 3,382 ideas · 2.2 MB · 7 series + index",
-   "parts": 8,
+   "meta": "45 maps · 3,686 ideas · 2.4 MB · 8 series + index",
+   "parts": 9,
    "about": {
     "by": "HH Bhakti Padma Saurabha Pracharaka Swami, formerly HG Kamal Lochan Prabhu (classes); maps by Manas with his agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
-    "review": "more on the way · summaries: review in progress",
+    "review": "more on the way · not verified yet",
     "date": "24 Nov 2026"
    },
-   "v": 1796542159,
-   "whatsNew": "New: Srimad Bhagavatam Canto 5, 6 and 7 classes (as HG Kamal Lochan Prabhu), Calgary Classes 2026 and Pariprasna on Canto 7 — 26 class maps, open for review",
+   "v": 1796801238,
+   "whatsNew": "New: Kamal Lochan SB Cantos 4-6 (4 classes)",
    "split": "lib-bps-index.json",
    "short": "BPS",
    "reviewCap": 650
@@ -113,7 +113,7 @@
    "about": {
     "by": "HH Radha Govinda Das Goswami Maharaj (कथा); मानचित्र Manas द्वारा, उनकी सहमति से",
     "from": "ISKCON Desire Tree का ऑडियो संग्रह; स्वचालित हिंदी प्रतिलेख; टिप्पणियाँ Manas के अपने शब्दों में",
-    "review": "हिंदी · more on the way · summaries: review in progress",
+    "review": "हिंदी · more on the way · not verified yet",
     "date": "25 Nov 2026"
    },
    "v": 1795602697,

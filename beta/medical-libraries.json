@@ -7,16 +7,16 @@
    "icon": "🩺",
    "file": "lib-mbchb.json",
    "root": "med-root",
-   "meta": "134 maps · 12,356 ideas · 6.3 MB · 6 years",
+   "meta": "136 maps · 12,518 ideas · 4.8 MB · 6 years",
    "about": {
     "by": "Manas, for Kenyan MBChB students (University of Nairobi course structure)",
     "from": "Course list from the UoN programme; key facts drafted with AI and checked twice by AI; OpenStax, Kenya MoH and WHO links",
-    "review": "Study aid, not medical advice · AI-drafted, doctor review in progress",
+    "review": "Study aid, not medical advice · AI-drafted, not verified yet",
     "date": "28 Sep 2026"
    },
    "parts": 6,
-   "v": 1796621062,
-   "whatsNew": "4 new in-depth topics (Year 2): ketone bodies, drug routes and absorption, lymphoid organs and immune cells, lab quality control and test interpretation",
+   "v": 1796794390,
+   "whatsNew": "2 new in-depth topics (Year 2): Cell injury and necrosis; Haemoglobin and red cell metabolism. Latest research refreshed on Skin lesions and Rational prescribing (5 new papers).",
    "split": "lib-mbchb-index.json",
    "short": "Med"
   }
