@@ -1,5 +1,5 @@
 {
- "version": "7.32",
- "note": "Pull down on the home screen to refresh, a first-open tour that works on small phones, and old backups that restore safely.",
+ "version": "7.33",
+ "note": "Library cards on the home screen show the whole library's size, not only the maps downloaded to this phone.",
  "apk": "https://md1secretary108.github.io/manas/Manas.apk"
 }
