@@ -155,10 +155,10 @@
     "review": "not verified yet — looking for a CPA reviewer",
     "date": "14 Oct 2026"
    },
-   "whatsNew": "New: CA11 22. Capital and revenue spending, 23. Discounts, returns and VAT entries, 24. Wages and payroll entries, 25. Selling or scrapping an asset, and At work 17. Cash flow forecast. Updated: Filing on KRA iTax, because individual returns are due by 30 April from 2027 (Tue 8 Dec)",
-   "meta": "190 maps · 15,927 ideas · 3.5 MB · 6 subjects",
+   "whatsNew": "New: CA11 26. Share issues: ordinary, rights and bonus, 27. Partnership changes: joining, leaving, closing, 28. Branch accounts, 29. Joint ventures and consignment, 30. Full practice: trial balance to final accounts. CA11 Financial Accounting is now complete (30 topics) (Wed 9 Dec)",
+   "meta": "195 maps · 16,389 ideas · 3.6 MB · 6 subjects",
    "parts": 6,
-   "v": 1796710110,
+   "v": 1796796440,
    "split": "lib-acc-index.json",
    "short": "Acc"
   },
