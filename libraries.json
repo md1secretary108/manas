@@ -46,16 +46,16 @@
    "icon": "📿",
    "file": "lib-bdds.json",
    "root": "bdds-root",
-   "meta": "553 maps · 34,654 ideas · 25.5 MB · 36 series + index",
-   "parts": 37,
+   "meta": "564 maps · 34,956 ideas · 25.7 MB · 37 series + index",
+   "parts": 38,
    "about": {
     "by": "HH Bhakti Dhira Damodara Swami (classes, Vrindavan); maps by Manas with Maharaj’s agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
     "review": "more on the way · not verified yet",
     "date": "6 Oct 2026"
    },
-   "v": 1796792335,
-   "whatsNew": "New series: Guru-disciple Series — 16 classes (2021–2026) on taking shelter of a bona fide guru, the guru's sacrifice, the qualities of a sincere disciple, service to the Vaisnavas, the multi-guru system in ISKCON, overcoming a cheating mentality and life after initiation. Tap Maharaj → Guru-disciple Series. Also new: Caitanya Bhagavata (12), Braja Bliss Retreat 2025 (8), Grihastha Life (15), Uddhava's Visit to Vrindavan (12), Nectar of Instruction (14), Navadvipa Mahatmya (7).",
+   "v": 1796997427,
+   "whatsNew": "Library rebuilt",
    "split": "lib-bdds-index.json",
    "short": "Maharaj",
    "reviewCap": 4000
