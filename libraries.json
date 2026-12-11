@@ -7,15 +7,15 @@
    "icon": "🪷",
    "file": "lib-prabhupada.json",
    "root": "lib-root",
-   "meta": "59 maps · 10,556 ideas · 3.4 MB",
+   "meta": "60 maps · 10,608 ideas · 3.4 MB",
    "about": {
     "by": "His Divine Grace A. C. Bhaktivedanta Swami Prabhupada (books, classes); structure and links from vedabase.io and vanimedia.org",
     "from": "Book structure, chapter titles and recordings on vedabase.io and vanimedia.org; summaries and verse notes written for Manas",
     "review": "not verified yet",
     "date": "28 Sep 2026"
    },
-   "v": 1796702215,
-   "whatsNew": "Deeper: The Journey of Self-Discovery, Chapter 1 (the soul, rebirth, why we suffer) and Chapter 3 (real happiness), 176 ideas with 75 flashcards (Tue 8 Dec)",
+   "v": 1796996327,
+   "whatsNew": "New: Gita Chapter 6, Dhyana-yoga (meditation) verse by verse (11 Dec)",
    "short": "Books"
   },
   {
@@ -239,7 +239,7 @@
   {
    "id": "statute",
    "title": "Constitution of Kenya 2010 — article by article · draft",
-   "subtitle": "Draft for review: the Constitution of Kenya 2010 one Article at a time, in plain words, every bubble linked to the official text — Chapters 1–8 so far (sovereignty and supremacy, the Republic, citizenship, the Bill of Rights, land and environment, leadership and integrity, representation of the people, Parliament), with flashcards and the cases that applied them.",
+   "subtitle": "Draft for review: the Constitution of Kenya 2010 one Article at a time, in plain words, every bubble linked to the official text — Chapters 1–9 so far (sovereignty and supremacy, the Republic, citizenship, the Bill of Rights, land and environment, leadership and integrity, representation of the people, Parliament, the Executive), with flashcards and the cases that applied them.",
    "icon": "📜",
    "file": "lib-statute.json",
    "root": "statute-root",
@@ -250,10 +250,10 @@
     "review": "Study aid, not legal advice · Draft, not verified yet",
     "date": "6 Nov 2026"
    },
-   "parts": 8,
-   "v": 1796383409,
-   "meta": "17 maps · 805 ideas · 372 KB · 8 subjects",
-   "whatsNew": "Deeper: Chapter 4 Bill of Rights and Chapter 8 The Legislature — why it matters, worked examples, common mistakes, and 4 Supreme Court cases from Kenya Law (Muruatetu 2017, Mitu-Bell 2021, Speaker of the Senate 2013, Finance Act 2023 appeal 2024), 8 index entries (Fri 4 Dec)",
+   "parts": 9,
+   "v": 1796996640,
+   "meta": "19 maps · 959 ideas · 444 KB · 9 subjects",
+   "whatsNew": "New: Chapter 9 · The Executive — Articles 129–158 in plain words (President and Deputy, 50%+1 and run-off, 7-day Supreme Court petition, immunity, impeachment, Cabinet, Attorney-General, DPP), 37 flashcards, 2 Supreme Court cases (Odinga 2017, BBI 2022) (Fri 11 Dec)",
    "split": "lib-statute-index.json",
    "short": "Const"
   },
