@@ -46,7 +46,7 @@
    "icon": "📿",
    "file": "lib-bdds.json",
    "root": "bdds-root",
-   "meta": "564 maps · 34,956 ideas · 25.7 MB · 37 series + index",
+   "meta": "571 maps · 35,181 ideas · 25.8 MB · 37 series + index",
    "parts": 38,
    "about": {
     "by": "HH Bhakti Dhira Damodara Swami (classes, Vrindavan); maps by Manas with Maharaj’s agreement",
@@ -54,11 +54,11 @@
     "review": "more on the way · not verified yet",
     "date": "6 Oct 2026"
    },
-   "v": 1796997427,
-   "whatsNew": "Library rebuilt",
+   "v": 1797393221,
+   "whatsNew": "New: Rupa Siksa Days 01–04 in depth (7 maps, 225 ideas)",
    "split": "lib-bdds-index.json",
    "short": "Maharaj",
-   "reviewCap": 4000
+   "reviewCap": 8000
   },
   {
    "id": "sgd",
@@ -67,7 +67,7 @@
    "icon": "🪷",
    "file": "lib-sgd.json",
    "root": "sgd-root",
-   "meta": "35 maps · 2,870 ideas · 1.7 MB · 2 series + index",
+   "meta": "37 maps · 2,957 ideas · 1.8 MB · 2 series + index",
    "parts": 3,
    "about": {
     "by": "HG Sri Gauranga Das (classes, Nairobi); maps by Manas with his blessings",
@@ -75,8 +75,8 @@
     "review": "more on the way · not verified yet",
     "date": "14 Oct 2026"
    },
-   "v": 1796443120,
-   "whatsNew": "Deeper: Gita Week Day 4 — 2 in-depth maps, A steady mind and A loving heart (88 ideas, 31 flashcards); index: new subject Mind control (Sat 5 Dec)",
+   "v": 1797047960,
+   "whatsNew": "Deeper: Day 05 — Krishna helps and is everywhere, Time and the instrument (87 new ideas, 13 flashcards)",
    "split": "lib-sgd-index.json",
    "short": "SGD"
   },
@@ -169,9 +169,9 @@
    "icon": "📊",
    "file": "lib-cpa31.json",
    "root": "cpa31-root",
-   "meta": "4 maps · 391 ideas · 321 flashcards · 249 KB · 3 of 10 topics",
-   "v": 1796183744,
-   "whatsNew": "Deeper: Leadership 6.1, 6.5, 6.7 and Enterprise Management 7.6, 7.9 — 19 new points (Stogdill, Goleman's 5 parts, full range model, Kenya's Chapter Six and EACC, conflict of interest, idea vs opportunity, vision vs mission) (Wed 2 Dec) · Review in progress"
+   "meta": "4 maps · 403 ideas · 333 flashcards · 240 KB · 3 of 10 topics",
+   "v": 1797393138,
+   "whatsNew": "Deeper: Topic 5 Environmental Analysis (5.4, 5.5), Topic 7 Enterprise Management (7.2) — 12 new points"
   },
   {
    "id": "soil",
