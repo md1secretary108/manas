@@ -7,15 +7,15 @@
    "icon": "🪷",
    "file": "lib-prabhupada.json",
    "root": "lib-root",
-   "meta": "59 maps · 10,556 ideas · 3.4 MB",
+   "meta": "62 maps · 10,684 ideas · 3.4 MB",
    "about": {
     "by": "His Divine Grace A. C. Bhaktivedanta Swami Prabhupada (books, classes); structure and links from vedabase.io and vanimedia.org",
     "from": "Book structure, chapter titles and recordings on vedabase.io and vanimedia.org; summaries and verse notes written for Manas",
     "review": "not verified yet",
     "date": "28 Sep 2026"
    },
-   "v": 1796702215,
-   "whatsNew": "Deeper: The Journey of Self-Discovery, Chapter 1 (the soul, rebirth, why we suffer) and Chapter 3 (real happiness), 176 ideas with 75 flashcards (Tue 8 Dec)",
+   "v": 1797449126,
+   "whatsNew": "New: Bhagavad-gita Chapter 8 verse by verse (28 verses, each opens its own verse page)",
    "short": "Books"
   },
   {
@@ -33,9 +33,9 @@
     "date": "27 Oct 2026"
    },
    "parts": 1,
-   "v": 1796615941,
-   "meta": "13 maps · 2,017 ideas · 1.0 MB · 1 subjects",
-   "whatsNew": "New: Līlāmṛta 9 in depth — Vṛndāvana, two poems and sannyāsa, 1956–59 (7 Dec)",
+   "v": 1797479647,
+   "meta": "14 maps · 2,087 ideas · 747 KB · 1 subjects",
+   "whatsNew": "New: Līlāmṛta 1.10 in depth — This Momentous Hour of Need (70 ideas, 26 flashcards)",
    "split": "lib-pbio-index.json",
    "short": "SPLife"
   },
@@ -46,19 +46,19 @@
    "icon": "📿",
    "file": "lib-bdds.json",
    "root": "bdds-root",
-   "meta": "553 maps · 34,654 ideas · 25.5 MB · 36 series + index",
-   "parts": 37,
+   "meta": "571 maps · 35,181 ideas · 25.8 MB · 37 series + index",
+   "parts": 38,
    "about": {
     "by": "HH Bhakti Dhira Damodara Swami (classes, Vrindavan); maps by Manas with Maharaj’s agreement",
     "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
     "review": "more on the way · not verified yet",
     "date": "6 Oct 2026"
    },
-   "v": 1796792335,
-   "whatsNew": "New series: Guru-disciple Series — 16 classes (2021–2026) on taking shelter of a bona fide guru, the guru's sacrifice, the qualities of a sincere disciple, service to the Vaisnavas, the multi-guru system in ISKCON, overcoming a cheating mentality and life after initiation. Tap Maharaj → Guru-disciple Series. Also new: Caitanya Bhagavata (12), Braja Bliss Retreat 2025 (8), Grihastha Life (15), Uddhava's Visit to Vrindavan (12), Nectar of Instruction (14), Navadvipa Mahatmya (7).",
+   "v": 1797393221,
+   "whatsNew": "New: Rupa Siksa Days 01–04 in depth (7 maps, 225 ideas)",
    "split": "lib-bdds-index.json",
    "short": "Maharaj",
-   "reviewCap": 4000
+   "reviewCap": 8000
   },
   {
    "id": "sgd",
@@ -67,7 +67,7 @@
    "icon": "🪷",
    "file": "lib-sgd.json",
    "root": "sgd-root",
-   "meta": "35 maps · 2,870 ideas · 1.7 MB · 2 series + index",
+   "meta": "37 maps · 2,957 ideas · 1.8 MB · 2 series + index",
    "parts": 3,
    "about": {
     "by": "HG Sri Gauranga Das (classes, Nairobi); maps by Manas with his blessings",
@@ -75,8 +75,8 @@
     "review": "more on the way · not verified yet",
     "date": "14 Oct 2026"
    },
-   "v": 1796443120,
-   "whatsNew": "Deeper: Gita Week Day 4 — 2 in-depth maps, A steady mind and A loving heart (88 ideas, 31 flashcards); index: new subject Mind control (Sat 5 Dec)",
+   "v": 1797047960,
+   "whatsNew": "Deeper: Day 05 — Krishna helps and is everywhere, Time and the instrument (87 new ideas, 13 flashcards)",
    "split": "lib-sgd-index.json",
    "short": "SGD"
   },
@@ -125,7 +125,7 @@
   {
    "id": "gita-ml",
    "title": "Bhagavad-gita in your language — chapter summaries · draft",
-   "subtitle": "Draft for review: the Bhagavad-gita one verse at a time in ten languages (Hindi, Swahili, Gujarati, Bengali, Tamil, Telugu, Kannada, Marathi, Spanish, French) — our own one-line summaries, each linked to the verse on vedabase.io. Chapters 1–4 so far; native reviewers wanted.",
+   "subtitle": "Draft for review: the Bhagavad-gita one verse at a time in ten languages (Hindi, Swahili, Gujarati, Bengali, Tamil, Telugu, Kannada, Marathi, Spanish, French) — our own one-line summaries, each linked to the verse on vedabase.io. Chapters 1–5 so far; native reviewers wanted.",
    "icon": "🌍",
    "file": "lib-gita-ml.json",
    "root": "gita-ml-root",
@@ -136,11 +136,11 @@
     "review": "Draft · translations unreviewed · native reviewers wanted",
     "date": "18 Nov 2026"
    },
-   "whatsNew": "New: Chapter 4 Transcendental knowledge (42 verses — why Krishna descends, action and inaction, kinds of sacrifice, learning from a teacher, cutting doubt) in all ten languages, each verse linked to vedabase.io (Sun 6 Dec)",
+   "whatsNew": "New: Chapter 5 Karma-yoga (29 verses, 27 bubbles — renounce or act, the lotus leaf, equal vision, peace) in all ten languages, each verse linked to vedabase.io (Sun 13 Dec)",
    "short": "Gita 🌍",
    "parts": 10,
-   "v": 1796567218,
-   "meta": "51 maps · 2,312 ideas · 1.1 MB · 10 subjects",
+   "v": 1797171871,
+   "meta": "61 maps · 2,662 ideas · 1.3 MB · 10 subjects",
    "split": "lib-gita-ml-index.json"
   }
  ]

@@ -7,7 +7,7 @@
    "icon": "🩺",
    "file": "lib-mbchb.json",
    "root": "med-root",
-   "meta": "136 maps · 12,518 ideas · 4.8 MB · 6 years",
+   "meta": "144 maps · 13,097 ideas · 6.7 MB · 6 years",
    "about": {
     "by": "Manas, for Kenyan MBChB students (University of Nairobi course structure)",
     "from": "Course list from the UoN programme; key facts drafted with AI and checked twice by AI; OpenStax, Kenya MoH and WHO links",
@@ -15,8 +15,8 @@
     "date": "28 Sep 2026"
    },
    "parts": 6,
-   "v": 1796794390,
-   "whatsNew": "2 new in-depth topics (Year 2): Cell injury and necrosis; Haemoglobin and red cell metabolism. Latest research refreshed on Skin lesions and Rational prescribing (5 new papers).",
+   "v": 1797398578,
+   "whatsNew": "3 new in-depth topics: postpartum haemorrhage (with WHO 2025 guidance), neonatal jaundice, stroke",
    "split": "lib-mbchb-index.json",
    "short": "Med"
   }

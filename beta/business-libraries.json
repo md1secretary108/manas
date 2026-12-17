@@ -13,10 +13,10 @@
     "review": "not verified yet — looking for a CPA reviewer",
     "date": "14 Oct 2026"
    },
-   "whatsNew": "New: CA11 26. Share issues: ordinary, rights and bonus, 27. Partnership changes: joining, leaving, closing, 28. Branch accounts, 29. Joint ventures and consignment, 30. Full practice: trial balance to final accounts. CA11 Financial Accounting is now complete (30 topics) (Wed 9 Dec)",
-   "meta": "195 maps · 16,389 ideas · 3.6 MB · 6 subjects",
+   "whatsNew": "New: CA12 4. Management basics: plan, organise, lead, control, 5. Managing people and teams, 6. Explaining numbers to non-accountants (CA12 Communication Skills now complete); CA13 5. The law of tort; At work 18. Monthly report for the boss (Fri 11 Dec)",
+   "meta": "200 maps · 16,919 ideas · 3.7 MB · 6 subjects",
    "parts": 6,
-   "v": 1796796440,
+   "v": 1796996479,
    "split": "lib-acc-index.json",
    "short": "Acc"
   },
@@ -27,9 +27,9 @@
    "icon": "📊",
    "file": "lib-cpa31.json",
    "root": "cpa31-root",
-   "meta": "4 maps · 391 ideas · 321 flashcards · 249 KB · 3 of 10 topics",
-   "v": 1796183744,
-   "whatsNew": "Deeper: Leadership 6.1, 6.5, 6.7 and Enterprise Management 7.6, 7.9 — 19 new points (Stogdill, Goleman's 5 parts, full range model, Kenya's Chapter Six and EACC, conflict of interest, idea vs opportunity, vision vs mission) (Wed 2 Dec) · Review in progress"
+   "meta": "4 maps · 403 ideas · 333 flashcards · 240 KB · 3 of 10 topics",
+   "v": 1797393138,
+   "whatsNew": "Deeper: Topic 5 Environmental Analysis (5.4, 5.5), Topic 7 Enterprise Management (7.2) — 12 new points"
   }
  ]
 }
