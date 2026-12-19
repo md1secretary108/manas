@@ -260,7 +260,7 @@
   {
    "id": "eng",
    "title": "Engineering — first year foundations · draft",
-   "subtitle": "Draft for review: the first-year engineering core in plain words — units, vectors and trigonometry, statics, dynamics (Newton's laws), work, energy and power, and stress and strain in materials, with worked examples — every bubble linked to a free OpenStax textbook page; more subjects (circuits, thermodynamics, fluids, drawing, computing, ethics) added on Saturdays.",
+   "subtitle": "Draft for review: the first-year engineering core in plain words — units, vectors and trigonometry, statics, dynamics (Newton's laws), work, energy and power, stress and strain in materials, and DC circuits (Ohm, series and parallel, Kirchhoff), with worked examples — every bubble linked to a free OpenStax textbook page; more subjects (thermodynamics, fluids, drawing, computing, ethics) added on Saturdays.",
    "icon": "⚙️",
    "file": "lib-eng.json",
    "root": "eng-root",
@@ -271,10 +271,10 @@
     "review": "Draft · not verified yet",
     "date": "7 Nov 2026"
    },
-   "parts": 3,
-   "v": 1796469933,
-   "meta": "10 maps · 529 ideas · 251 KB · 3 subjects",
-   "whatsNew": "New: Work, energy and power (pumps, lifts, kWh, efficiency) and Stress, strain and Young's modulus (yield, factor of safety, a tank-stand leg) — 2 maps, 147 ideas, 67 flashcards (Sat 5 Dec)",
+   "parts": 4,
+   "v": 1797679342,
+   "meta": "12 maps · 656 ideas · 322 KB · 4 subjects",
+   "whatsNew": "New: DC circuits — Ohm's law, power and kWh, series and parallel, Kirchhoff's rules, internal resistance, meters, with worked examples in Kenyan settings — 1 map, 95 ideas, 38 flashcards (Sat 19 Dec)",
    "split": "lib-eng-index.json",
    "short": "Eng"
   },
