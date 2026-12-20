@@ -1,1 +1,404 @@
-{"libraries":[{"id":"prabhupada","title":"Srila Prabhupada's Library","subtitle":"Bhagavad-gita, Srimad-Bhagavatam, Caitanya-caritamrta and 19 more books, with chapter summaries, key verses, 1,593 recorded classes and Vanimedia video","icon":"🪷","file":"lib-prabhupada.json","root":"lib-root","meta":"65 maps · 11,676 ideas · 3.8 MB","about":{"by":"His Divine Grace A. C. Bhaktivedanta Swami Prabhupada (books, classes); structure and links from vedabase.io and vanimedia.org","from":"Book structure, chapter titles and recordings on vedabase.io and vanimedia.org; summaries and verse notes written for Manas","review":"not verified yet","date":"28 Sep 2026"},"v":1797765956,"whatsNew":"New: Gita Index — Chapter 6 Dhyana-yoga (47 verses, 27 new topics) by topic and by section (Sun 20 Dec). Earlier: Bhagavad-gita Chapter 11 verse by verse","short":"Books"},{"id":"pbio","title":"Śrīla Prabhupāda’s life — introductory course · draft","subtitle":"Draft for review: his life in 8 periods and 82 events, from Calcutta 1896 to Vṛndāvana 1977 — each event dated, in our own words, linked to the Līlāmṛta on vedabase.io — plus the same events by theme (his guru’s order, books, hardship, founding ISKCON, India, his qualities, legacy) with people and places.","icon":"🪷","file":"lib-pbio.json","root":"pbio-root","draft":true,"about":{"by":"Manas, for newcomers, students and teachers","from":"Śrīla Prabhupāda-līlāmṛta on vedabase.io (facts); notes in our own words","review":"Draft · not verified yet","date":"27 Oct 2026"},"parts":1,"v":1797479647,"meta":"14 maps · 2,087 ideas · 747 KB · 1 subjects","whatsNew":"New: Līlāmṛta 1.10 in depth — This Momentous Hour of Need (70 ideas, 26 flashcards)","split":"lib-pbio-index.json","short":"SPLife"},{"id":"bdds","title":"HH Bhakti Dhira Damodara Swami","subtitle":"His classes as mind maps — series by series, class by class — with the recording, the transcript and the verse one tap away. Topics thread across the collection.","icon":"📿","file":"lib-bdds.json","root":"bdds-root","meta":"598 maps · 36,809 ideas · 20.1 MB · 39 series + index","parts":40,"about":{"by":"HH Bhakti Dhira Damodara Swami (classes, Vrindavan); maps by Manas with Maharaj’s agreement","from":"His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words","review":"more on the way · not verified yet","date":"6 Oct 2026"},"v":1797654786,"whatsNew":"New: Krishna Lila Learning Series (3 classes: Kaliya, Dhenukasura, the brahmana wives)","split":"lib-bdds-index.json","short":"Maharaj","reviewCap":8000},{"id":"sgd","title":"HG Sri Gauranga Das","subtitle":"His classes as mind maps: Gita Week, Srimad-Bhagavatam classes and more, each point linked to the recording.","icon":"🪷","file":"lib-sgd.json","root":"sgd-root","meta":"39 maps · 3,032 ideas · 1.3 MB · 2 series + index","parts":3,"about":{"by":"HG Sri Gauranga Das (classes, Nairobi); maps by Manas with his blessings","from":"His recorded classes on YouTube (@srigauranga.nairobi); notes in Manas’s own words","review":"more on the way · not verified yet","date":"14 Oct 2026"},"v":1797652498,"whatsNew":"New: Gita Week Day 06 in depth — Overseer and permitter, The modes of nature (75 ideas, 14 flashcards)","split":"lib-sgd-index.json","short":"SGD"},{"id":"bps","title":"HH Bhakti Padma Saurabha Pracharaka Swami","subtitle":"His classes as mind maps, each point linked to the recording and the transcript. First series: Journey of Self Discovery (six sessions, given as HG Kamal Lochan Prabhu).","icon":"🪔","file":"lib-bps.json","root":"bps-root","meta":"45 maps · 3,686 ideas · 2.4 MB · 8 series + index","parts":9,"about":{"by":"HH Bhakti Padma Saurabha Pracharaka Swami, formerly HG Kamal Lochan Prabhu (classes); maps by Manas with his agreement","from":"His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words","review":"more on the way · not verified yet","date":"24 Nov 2026"},"v":1796801238,"whatsNew":"New: Kamal Lochan SB Cantos 4-6 (4 classes)","split":"lib-bps-index.json","short":"BPS","reviewCap":650},{"id":"rgs","title":"श्री श्रीमद् राधा गोविंद दास गोस्वामी महाराज","subtitle":"HH Radha Govinda Das Goswami Maharaj: उनकी हिंदी कथाएँ मानचित्र के रूप में, हर बिंदु रिकॉर्डिंग और प्रतिलेख से जुड़ा। पहली श्रृंखला: दामोदर लीला (वृंदावन, 2012)।","icon":"🪷","file":"lib-rgs.json","root":"rgs-root","meta":"11 maps · 1,128 ideas · 1.3 MB · 1 series + index","parts":2,"about":{"by":"HH Radha Govinda Das Goswami Maharaj (कथा); मानचित्र Manas द्वारा, उनकी सहमति से","from":"ISKCON Desire Tree का ऑडियो संग्रह; स्वचालित हिंदी प्रतिलेख; टिप्पणियाँ Manas के अपने शब्दों में","review":"हिंदी · more on the way · not verified yet","date":"25 Nov 2026"},"v":1795602697,"whatsNew":"New teacher, in Hindi: HH Radha Govinda Das Goswami Maharaj — दामोदर लीला (Vrindavan 2012), six classes, 426 ideas written in Hindi, each playing its moment of the recording (25 Nov)","split":"lib-rgs-index.json","short":"RGS","lang":"hi"},{"id":"mbchb","title":"Medicine — Kenyan MBChB","subtitle":"All six years as taught at the University of Nairobi: 45 courses, 4,133 key facts as flashcards, free lectures and Kenya MoH guidelines. Study notes: AI-drafted and checked, doctor review in progress","icon":"🩺","file":"lib-mbchb.json","root":"med-root","meta":"150 maps · 13,493 ideas · 5.1 MB · 6 years","about":{"by":"Manas, for Kenyan MBChB students (University of Nairobi course structure)","from":"Course list from the UoN programme; key facts drafted with AI and checked twice by AI; OpenStax, Kenya MoH and WHO links","review":"Study aid, not medical advice · AI-drafted, not verified yet","date":"28 Sep 2026"},"parts":6,"v":1797571613,"whatsNew":"6 new in-depth topics: health care financing, prescribing in organ impairment, imaging the acute abdomen, hand injuries and infections, decomposition and time since death, psoriasis and lichen planus","split":"lib-mbchb-index.json","short":"Med"},{"id":"acc","title":"Accounting — from scratch to CPA and beyond","subtitle":"Basics to CPA final, step by step: worked examples in KES, flashcards, exam practice and videos. Also for working accountants: iTax, eTIMS, payroll, Excel. New maps every day.","icon":"🧮","file":"lib-acc.json","root":"acc-root","about":{"by":"Manas, for accounting students (KASNEB CPA and others) and working accountants","from":"Own-words notes; IFRS/ISA named not quoted; Wikipedia; YouTube teachers","review":"not verified yet — looking for a CPA reviewer","date":"14 Oct 2026"},"whatsNew":"New: CA23 12. Presenting financial statements (IAS 1 to IFRS 18), 13. Policies, estimates and errors (IAS 8), 14. Impairment of assets (IAS 36), 15. Investment property (IAS 40); At work 21. Finding fraud in a small business (Thu 17 Dec; not verified yet)","meta":"230 maps · 19,998 ideas · 4.4 MB · 6 subjects","parts":6,"v":1797487599,"split":"lib-acc-index.json","short":"Acc"},{"id":"cpa31","title":"Leadership and Management — CPA Advanced (CA31)","subtitle":"KASNEB CPA Advanced Level paper CA31, topic by topic: the lists, models and definitions examiners ask for, each as a flashcard, with exam-style questions and how to answer them. Drafted with AI from tutorial notes; CPA review in progress","icon":"📊","file":"lib-cpa31.json","root":"cpa31-root","meta":"4 maps · 407 ideas · 337 flashcards · 173 KB · 3 of 10 topics","v":1797652499,"whatsNew":"Deeper: Topic 6 Leadership — 6.4 strategic direction (SMART, vision vs mission), 4 new points"},{"id":"soil","title":"Soil Life — organic farming course","subtitle":"A complete organic farming course in 11 subjects you download separately: soil science, soil microbes & biofertilizers, plant nutrition, plant protection, diseases, pests & weeds, crop guides (field crops, vegetables, fruit & tree crops), organic inputs & systems, and the latest research worldwide. Review in progress.","icon":"🌱","file":"lib-soil.json","root":"soil-root","v":1796642813,"whatsNew":"New: African Leafy Vegetables (managu, terere, saget, mrenda, mitoo) in Vegetables; Groundnut & Sesame in Field crops (Mon 7 Dec)","meta":"83 maps · 6,377 ideas · 1.6 MB · 11 subjects","about":{"by":"Manas, for organic and biological farming teams","from":"Extension and research sources (TNAU Agritech, FAO, USDA NRCS, Infonet-Biovision); YouTube videos from universities, extension services and growers","review":"not verified yet","date":"7 Dec 2026"},"parts":11,"split":"lib-soil-index.json","short":"Soil","format":2,"dir":"lib-soil/"},{"id":"ai","title":"AI — from first steps to expert","subtitle":"Learn artificial intelligence in 9 subjects you download separately. Beginner track (no code): AI basics, chatbots & generative AI, AI at work, safety, ethics & law. Technical track: maths for AI, machine learning, deep learning, hands-on coding, frontiers & latest research. Updated regularly.","icon":"🤖","file":"lib-ai.json","root":"ai-root","whatsNew":"New: AI in Africa (strategy, startups, infrastructure), self-driving cars, AI coding assistants and AI in banking and fraud","about":{"by":"Manas, for anyone learning AI — beginners and students","from":"Wikipedia, research papers (Europe PMC), free courses; YouTube videos from universities and well-known teachers","review":"not verified yet","date":"14 Oct 2026"},"parts":9,"v":1797708303,"meta":"85 maps · 5,799 ideas · 1.4 MB · 9 subjects","split":"lib-ai-index.json","short":"AI"},{"id":"law","title":"Law — LLB core courses (Kenya) · draft","subtitle":"Draft for review: all 16 core LLB courses on the Council of Legal Education list — Year 1 foundations (Legal Systems, Research and Writing, Contract, Torts, Criminal, Constitutional) and the later courses (Family and Succession, Evidence, Commercial, Business Associations, Administrative, Jurisprudence, Equity and Trusts, Property, International, Labour) — with Constitution Articles, classic cases, worked problem questions, flashcards and videos.","icon":"⚖️","file":"lib-law.json","root":"law-root","draft":true,"about":{"by":"Manas, for Kenyan LLB students","from":"Own-words notes; Constitution Articles from klrc.go.ke; classic cases from Wikipedia; YouTube teachers","review":"Study aid, not legal advice · Draft, not verified yet","date":"23 Oct 2026"},"whatsNew":"Deeper: Administrative Law and Constitutional Law — 12 Kenyan cases from Kenya Law (incl. Dande 2023, Finance Act 2024, BBI 2022), the Fair Administrative Action Act section by section, 6 practice problems (Tue 8 Dec)","meta":"33 maps · 2,193 ideas · 622 KB · 16 subjects","parts":16,"v":1796728981,"split":"lib-law-index.json","short":"Law"},{"id":"statute","title":"Constitution of Kenya 2010 — article by article · draft","subtitle":"Draft for review: the Constitution of Kenya 2010 one Article at a time, in plain words, every bubble linked to the official text — Chapters 1–9 so far (sovereignty and supremacy, the Republic, citizenship, the Bill of Rights, land and environment, leadership and integrity, representation of the people, Parliament, the Executive), with flashcards and the cases that applied them.","icon":"📜","file":"lib-statute.json","root":"statute-root","draft":true,"about":{"by":"Manas, for students, citizens and anyone who wants to read the Katiba","from":"Own-words notes from the official text on the Kenya Law Reform Commission site (klrc.go.ke); Kenyan cases from Kenya Law (new.kenyalaw.org)","review":"Study aid, not legal advice · Draft, not verified yet","date":"6 Nov 2026"},"parts":9,"v":1796996640,"meta":"19 maps · 959 ideas · 444 KB · 9 subjects","whatsNew":"New: Chapter 9 · The Executive — Articles 129–158 in plain words (President and Deputy, 50%+1 and run-off, 7-day Supreme Court petition, immunity, impeachment, Cabinet, Attorney-General, DPP), 37 flashcards, 2 Supreme Court cases (Odinga 2017, BBI 2022) (Fri 11 Dec)","split":"lib-statute-index.json","short":"Const"},{"id":"eng","title":"Engineering — first year foundations · draft","subtitle":"Draft for review: the first-year engineering core in plain words — units, vectors and trigonometry, statics, dynamics (Newton's laws), work, energy and power, stress and strain in materials, and DC circuits (Ohm, series and parallel, Kirchhoff), with worked examples — every bubble linked to a free OpenStax textbook page; more subjects (thermodynamics, fluids, drawing, computing, ethics) added on Saturdays.","icon":"⚙️","file":"lib-eng.json","root":"eng-root","draft":true,"about":{"by":"Manas, for first-year engineering students in Kenya","from":"Own-words notes from OpenStax University Physics (free, CC BY) and Wikipedia; worked examples in SI units recomputed by the run","review":"Draft · not verified yet","date":"7 Nov 2026"},"parts":4,"v":1797679342,"meta":"12 maps · 656 ideas · 322 KB · 4 subjects","whatsNew":"New: DC circuits — Ohm's law, power and kWh, series and parallel, Kirchhoff's rules, internal resistance, meters, with worked examples in Kenyan settings — 1 map, 95 ideas, 38 flashcards (Sat 19 Dec)","split":"lib-eng-index.json","short":"Eng"},{"id":"cbc","title":"School in Kenya — CBC, nursery to senior school · draft","subtitle":"Draft for review: each CBC level from pre-primary to senior school — what children learn, how they are assessed, pathways, and how parents can help.","icon":"🏫","file":"lib-cbc.json","root":"cbc-root","draft":true,"about":{"by":"Manas, for parents, teachers and older learners","from":"Own-words notes from KICD curriculum design pages (kicd.ac.ke) and KNEC assessment regulations and circulars (knec.ac.ke); YouTube","review":"Draft · not verified yet","date":"9 Dec 2026"},"whatsNew":"New: Grade 2 in detail — the week's 31 lessons, numbers to 100 with carrying and first times tables, reading at about 65 words a minute, 10 Kiswahili mada, light and the national flag, rubric examples and home ideas; 106 ideas, every link opens the exact page of KICD's design (Wed 9 Dec)","meta":"15 maps · 1,091 ideas · 275 KB · 6 subjects","parts":6,"v":1796815924,"split":"lib-cbc-index.json","short":"CBC"},{"id":"igcse","title":"Accessible learning — IGCSE essentials · draft","subtitle":"Draft for review: Edexcel International GCSE English Language A, Mathematics A (Foundation and Higher 1H and 2H), Biology (with practicals and data), Chemistry and Physics — each exam question type as a short, spoken, step-by-step map (read, find key words, plan, write, check where marks are lost, test yourself aloud), linked to the official pages.","icon":"🧩","file":"lib-igcse.json","root":"igcse-root","draft":true,"about":{"by":"Manas, for IGCSE learners (including dyslexic and ADHD learners)","from":"Pearson Edexcel specifications and examiners' reports, linked page by page; own-words notes","review":"Draft · not verified yet","date":"5 Nov 2026"},"whatsNew":"New: Biology practicals and data — plan an investigation (CORMS), variables, apparatus and food tests, tables and units, graphs, calculations, explaining and evaluating results, linked to the June 2024 examiners' reports (Thu 3 Dec)","meta":"19 maps · 1,751 ideas · 767 KB · 5 subjects","parts":5,"v":1796297120,"split":"lib-igcse-index.json","short":"IGCSE"},{"id":"security","title":"Security studies — Somalia, seen from inside · draft","subtitle":"Draft for review, written from the chair of a Somali security officer: what we protect, the enemy inside the house, our divided house, our forces and who pays them, foreign hands on our soil, our sea, the neighbours, the quiet threats, and a Somali security plan — plus Puntland in depth.","icon":"🛡️","file":"lib-security.json","root":"security-root","draft":true,"about":{"by":"Manas, with Somali security professionals","from":"Somali and Horn-based analysis first (Hiraal Institute, Horn Review, Garowe Online, Somalia Today, FTL Somalia), foreign reports for figures; linked bubble by bubble; own words","review":"Draft · not verified yet","date":"2 Nov 2026"},"whatsNew":"Rewritten from a Somali perspective — what we protect, who threatens it, what we do; Puntland in depth map added","parts":1,"v":1793610089,"meta":"4 maps · 105 ideas · 42 KB · 1 subjects","split":"lib-security-index.json","short":"Sec"},{"id":"energy","title":"Fuel-free: replacing what we burn · draft index","subtitle":"Draft index for review: spines A–E — what burns today and what replaces it; technologies (with energy without electricity, and magnets); combinations and the new-claims rule; off-grid kit for home, clinic and camp; policy and the one-page proposal to government.","icon":"🔆","file":"lib-energy.json","root":"energy-root","draft":true,"about":{"by":"Manas — idea and direction: KKD's father","from":"IEA, IRENA, NREL/NLR ATB, Lazard, IPCC AR6 WG3 ch. 6, EPRA, Kenya Ministry of Energy, DOE/Sandia, UNHCR — linked bubble by bubble; own words","review":"Draft · index only, not verified yet","date":"3 Nov 2026"},"whatsNew":"New draft library — Fuel-free: the index (5 spines, 70 bubbles) for KKD and his father to review before the maps are written","parts":1,"v":1793698176,"meta":"3 maps · 73 ideas · 24 KB · 1 subjects","split":"lib-energy-index.json","short":"Energy"},{"id":"bg1972","title":"Bhagavad-gita As It Is (1972) — index demo · Chapters 1–2","subtitle":"Private demo for verification: the 1972 index mapped to the verses of Chapters 1 and 2 as printed — heading, what the book says, the verse — and the same turned round verse by verse.","icon":"🗂️","file":"lib-bg1972.json","root":"bg1972-root","draft":true,"access":"private","short":"Gita index","about":"Private demo for verification. The index, glossary, Sanskrit verse index, references and picture list of the 1972 edition © The Bhaktivedanta Book Trust, mapped to verses by Manas; interim permission through the temple (verbal, November 2026), limited to KKD and the devotees checking it. Reviewer: HG Sri Gauranga Das. Not for distribution.","parts":2,"v":1794720287,"meta":"19 maps · 4,646 ideas · 1.0 MB · 2 subjects","whatsNew":"First demo: Chapters 1 and 2 (15 Nov)","split":"lib-bg1972-index.json"},{"id":"gita-ml","title":"Bhagavad-gita in your language — chapter summaries · draft","subtitle":"Draft for review: the Bhagavad-gita one verse at a time in ten languages (Hindi, Swahili, Gujarati, Bengali, Tamil, Telugu, Kannada, Marathi, Spanish, French) — our own one-line summaries, each linked to the verse on vedabase.io. Chapters 1–6 so far; native reviewers wanted.","icon":"🌍","file":"lib-gita-ml.json","root":"gita-ml-root","draft":true,"about":{"by":"Manas, for anyone who wants the Gita in their own language","from":"Own-words one-line summaries of each verse, each linked to the verse on vedabase.io; no BBT text in any language","review":"Draft · translations unreviewed · native reviewers wanted","date":"18 Nov 2026"},"whatsNew":"New: Chapter 6 Dhyana-yoga (47 verses, 42 bubbles — the mind as friend or enemy, how to sit and meditate, the fallen yogi, the best yogi) in all ten languages, each verse linked to vedabase.io (Sun 20 Dec)","short":"Gita 🌍","parts":10,"v":1797776835,"meta":"71 maps · 3,172 ideas · 1.5 MB · 10 subjects","split":"lib-gita-ml-index.json"}]}
+{
+ "libraries": [
+  {
+   "id": "prabhupada",
+   "title": "Srila Prabhupada's Library",
+   "subtitle": "Bhagavad-gita, Srimad-Bhagavatam, Caitanya-caritamrta and 19 more books, with chapter summaries, key verses, 1,593 recorded classes and Vanimedia video",
+   "icon": "🪷",
+   "file": "lib-prabhupada.json",
+   "root": "lib-root",
+   "meta": "66 maps · 11,696 ideas · 3.9 MB",
+   "about": {
+    "by": "His Divine Grace A. C. Bhaktivedanta Swami Prabhupada (books, classes); structure and links from vedabase.io and vanimedia.org",
+    "from": "Book structure, chapter titles and recordings on vedabase.io and vanimedia.org; summaries and verse notes written for Manas",
+    "review": "not verified yet",
+    "date": "28 Sep 2026"
+   },
+   "v": 1797794672,
+   "whatsNew": "New: Bhagavad-gita Chapter 12 verse by verse (20 verses, each opens its own verse page)",
+   "short": "Books"
+  },
+  {
+   "id": "pbio",
+   "title": "Śrīla Prabhupāda’s life — introductory course · draft",
+   "subtitle": "Draft for review: his life in 8 periods and 82 events, from Calcutta 1896 to Vṛndāvana 1977 — each event dated, in our own words, linked to the Līlāmṛta on vedabase.io — plus the same events by theme (his guru’s order, books, hardship, founding ISKCON, India, his qualities, legacy) with people and places.",
+   "icon": "🪷",
+   "file": "lib-pbio.json",
+   "root": "pbio-root",
+   "draft": true,
+   "about": {
+    "by": "Manas, for newcomers, students and teachers",
+    "from": "Śrīla Prabhupāda-līlāmṛta on vedabase.io (facts); notes in our own words",
+    "review": "Draft · not verified yet",
+    "date": "27 Oct 2026"
+   },
+   "parts": 1,
+   "v": 1797479647,
+   "meta": "14 maps · 2,087 ideas · 747 KB · 1 subjects",
+   "whatsNew": "New: Līlāmṛta 1.10 in depth — This Momentous Hour of Need (70 ideas, 26 flashcards)",
+   "split": "lib-pbio-index.json",
+   "short": "SPLife"
+  },
+  {
+   "id": "bdds",
+   "title": "HH Bhakti Dhira Damodara Swami",
+   "subtitle": "His classes as mind maps — series by series, class by class — with the recording, the transcript and the verse one tap away. Topics thread across the collection.",
+   "icon": "📿",
+   "file": "lib-bdds.json",
+   "root": "bdds-root",
+   "meta": "598 maps · 36,809 ideas · 20.1 MB · 39 series + index",
+   "parts": 40,
+   "about": {
+    "by": "HH Bhakti Dhira Damodara Swami (classes, Vrindavan); maps by Manas with Maharaj’s agreement",
+    "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
+    "review": "more on the way · not verified yet",
+    "date": "6 Oct 2026"
+   },
+   "v": 1797654786,
+   "whatsNew": "New: Krishna Lila Learning Series (3 classes: Kaliya, Dhenukasura, the brahmana wives)",
+   "split": "lib-bdds-index.json",
+   "short": "Maharaj",
+   "reviewCap": 8000
+  },
+  {
+   "id": "sgd",
+   "title": "HG Sri Gauranga Das",
+   "subtitle": "His classes as mind maps: Gita Week, Srimad-Bhagavatam classes and more, each point linked to the recording.",
+   "icon": "🪷",
+   "file": "lib-sgd.json",
+   "root": "sgd-root",
+   "meta": "39 maps · 3,032 ideas · 1.3 MB · 2 series + index",
+   "parts": 3,
+   "about": {
+    "by": "HG Sri Gauranga Das (classes, Nairobi); maps by Manas with his blessings",
+    "from": "His recorded classes on YouTube (@srigauranga.nairobi); notes in Manas’s own words",
+    "review": "more on the way · not verified yet",
+    "date": "14 Oct 2026"
+   },
+   "v": 1797652498,
+   "whatsNew": "New: Gita Week Day 06 in depth — Overseer and permitter, The modes of nature (75 ideas, 14 flashcards)",
+   "split": "lib-sgd-index.json",
+   "short": "SGD"
+  },
+  {
+   "id": "bps",
+   "title": "HH Bhakti Padma Saurabha Pracharaka Swami",
+   "subtitle": "His classes as mind maps, each point linked to the recording and the transcript. First series: Journey of Self Discovery (six sessions, given as HG Kamal Lochan Prabhu).",
+   "icon": "🪔",
+   "file": "lib-bps.json",
+   "root": "bps-root",
+   "meta": "45 maps · 3,686 ideas · 2.4 MB · 8 series + index",
+   "parts": 9,
+   "about": {
+    "by": "HH Bhakti Padma Saurabha Pracharaka Swami, formerly HG Kamal Lochan Prabhu (classes); maps by Manas with his agreement",
+    "from": "His recorded classes on YouTube; automatic transcripts; notes in Manas’s own words",
+    "review": "more on the way · not verified yet",
+    "date": "24 Nov 2026"
+   },
+   "v": 1796801238,
+   "whatsNew": "New: Kamal Lochan SB Cantos 4-6 (4 classes)",
+   "split": "lib-bps-index.json",
+   "short": "BPS",
+   "reviewCap": 650
+  },
+  {
+   "id": "rgs",
+   "title": "श्री श्रीमद् राधा गोविंद दास गोस्वामी महाराज",
+   "subtitle": "HH Radha Govinda Das Goswami Maharaj: उनकी हिंदी कथाएँ मानचित्र के रूप में, हर बिंदु रिकॉर्डिंग और प्रतिलेख से जुड़ा। पहली श्रृंखला: दामोदर लीला (वृंदावन, 2012)।",
+   "icon": "🪷",
+   "file": "lib-rgs.json",
+   "root": "rgs-root",
+   "meta": "11 maps · 1,128 ideas · 1.3 MB · 1 series + index",
+   "parts": 2,
+   "about": {
+    "by": "HH Radha Govinda Das Goswami Maharaj (कथा); मानचित्र Manas द्वारा, उनकी सहमति से",
+    "from": "ISKCON Desire Tree का ऑडियो संग्रह; स्वचालित हिंदी प्रतिलेख; टिप्पणियाँ Manas के अपने शब्दों में",
+    "review": "हिंदी · more on the way · not verified yet",
+    "date": "25 Nov 2026"
+   },
+   "v": 1795602697,
+   "whatsNew": "New teacher, in Hindi: HH Radha Govinda Das Goswami Maharaj — दामोदर लीला (Vrindavan 2012), six classes, 426 ideas written in Hindi, each playing its moment of the recording (25 Nov)",
+   "split": "lib-rgs-index.json",
+   "short": "RGS",
+   "lang": "hi"
+  },
+  {
+   "id": "mbchb",
+   "title": "Medicine — Kenyan MBChB",
+   "subtitle": "All six years as taught at the University of Nairobi: 45 courses, 4,133 key facts as flashcards, free lectures and Kenya MoH guidelines. Study notes: AI-drafted and checked, doctor review in progress",
+   "icon": "🩺",
+   "file": "lib-mbchb.json",
+   "root": "med-root",
+   "meta": "150 maps · 13,493 ideas · 5.1 MB · 6 years",
+   "about": {
+    "by": "Manas, for Kenyan MBChB students (University of Nairobi course structure)",
+    "from": "Course list from the UoN programme; key facts drafted with AI and checked twice by AI; OpenStax, Kenya MoH and WHO links",
+    "review": "Study aid, not medical advice · AI-drafted, not verified yet",
+    "date": "28 Sep 2026"
+   },
+   "parts": 6,
+   "v": 1797571613,
+   "whatsNew": "6 new in-depth topics: health care financing, prescribing in organ impairment, imaging the acute abdomen, hand injuries and infections, decomposition and time since death, psoriasis and lichen planus",
+   "split": "lib-mbchb-index.json",
+   "short": "Med"
+  },
+  {
+   "id": "acc",
+   "title": "Accounting — from scratch to CPA and beyond",
+   "subtitle": "Basics to CPA final, step by step: worked examples in KES, flashcards, exam practice and videos. Also for working accountants: iTax, eTIMS, payroll, Excel. New maps every day.",
+   "icon": "🧮",
+   "file": "lib-acc.json",
+   "root": "acc-root",
+   "about": {
+    "by": "Manas, for accounting students (KASNEB CPA and others) and working accountants",
+    "from": "Own-words notes; IFRS/ISA named not quoted; Wikipedia; YouTube teachers",
+    "review": "not verified yet — looking for a CPA reviewer",
+    "date": "14 Oct 2026"
+   },
+   "whatsNew": "New: CA23 12. Presenting financial statements (IAS 1 to IFRS 18), 13. Policies, estimates and errors (IAS 8), 14. Impairment of assets (IAS 36), 15. Investment property (IAS 40); At work 21. Finding fraud in a small business (Thu 17 Dec; not verified yet)",
+   "meta": "230 maps · 19,998 ideas · 4.4 MB · 6 subjects",
+   "parts": 6,
+   "v": 1797487599,
+   "split": "lib-acc-index.json",
+   "short": "Acc"
+  },
+  {
+   "id": "cpa31",
+   "title": "Leadership and Management — CPA Advanced (CA31)",
+   "subtitle": "KASNEB CPA Advanced Level paper CA31, topic by topic: the lists, models and definitions examiners ask for, each as a flashcard, with exam-style questions and how to answer them. Drafted with AI from tutorial notes; CPA review in progress",
+   "icon": "📊",
+   "file": "lib-cpa31.json",
+   "root": "cpa31-root",
+   "meta": "4 maps · 407 ideas · 337 flashcards · 173 KB · 3 of 10 topics",
+   "v": 1797652499,
+   "whatsNew": "Deeper: Topic 6 Leadership — 6.4 strategic direction (SMART, vision vs mission), 4 new points"
+  },
+  {
+   "id": "soil",
+   "title": "Soil Life — organic farming course",
+   "subtitle": "A complete organic farming course in 11 subjects you download separately: soil science, soil microbes & biofertilizers, plant nutrition, plant protection, diseases, pests & weeds, crop guides (field crops, vegetables, fruit & tree crops), organic inputs & systems, and the latest research worldwide. Review in progress.",
+   "icon": "🌱",
+   "file": "lib-soil.json",
+   "root": "soil-root",
+   "v": 1796642813,
+   "whatsNew": "New: African Leafy Vegetables (managu, terere, saget, mrenda, mitoo) in Vegetables; Groundnut & Sesame in Field crops (Mon 7 Dec)",
+   "meta": "83 maps · 6,377 ideas · 1.6 MB · 11 subjects",
+   "about": {
+    "by": "Manas, for organic and biological farming teams",
+    "from": "Extension and research sources (TNAU Agritech, FAO, USDA NRCS, Infonet-Biovision); YouTube videos from universities, extension services and growers",
+    "review": "not verified yet",
+    "date": "7 Dec 2026"
+   },
+   "parts": 11,
+   "split": "lib-soil-index.json",
+   "short": "Soil",
+   "format": 2,
+   "dir": "lib-soil/"
+  },
+  {
+   "id": "ai",
+   "title": "AI — from first steps to expert",
+   "subtitle": "Learn artificial intelligence in 9 subjects you download separately. Beginner track (no code): AI basics, chatbots & generative AI, AI at work, safety, ethics & law. Technical track: maths for AI, machine learning, deep learning, hands-on coding, frontiers & latest research. Updated regularly.",
+   "icon": "🤖",
+   "file": "lib-ai.json",
+   "root": "ai-root",
+   "whatsNew": "New: AI in Africa (strategy, startups, infrastructure), self-driving cars, AI coding assistants and AI in banking and fraud",
+   "about": {
+    "by": "Manas, for anyone learning AI — beginners and students",
+    "from": "Wikipedia, research papers (Europe PMC), free courses; YouTube videos from universities and well-known teachers",
+    "review": "not verified yet",
+    "date": "14 Oct 2026"
+   },
+   "parts": 9,
+   "v": 1797708303,
+   "meta": "85 maps · 5,799 ideas · 1.4 MB · 9 subjects",
+   "split": "lib-ai-index.json",
+   "short": "AI"
+  },
+  {
+   "id": "law",
+   "title": "Law — LLB core courses (Kenya) · draft",
+   "subtitle": "Draft for review: all 16 core LLB courses on the Council of Legal Education list — Year 1 foundations (Legal Systems, Research and Writing, Contract, Torts, Criminal, Constitutional) and the later courses (Family and Succession, Evidence, Commercial, Business Associations, Administrative, Jurisprudence, Equity and Trusts, Property, International, Labour) — with Constitution Articles, classic cases, worked problem questions, flashcards and videos.",
+   "icon": "⚖️",
+   "file": "lib-law.json",
+   "root": "law-root",
+   "draft": true,
+   "about": {
+    "by": "Manas, for Kenyan LLB students",
+    "from": "Own-words notes; Constitution Articles from klrc.go.ke; classic cases from Wikipedia; YouTube teachers",
+    "review": "Study aid, not legal advice · Draft, not verified yet",
+    "date": "23 Oct 2026"
+   },
+   "whatsNew": "Deeper: Administrative Law and Constitutional Law — 12 Kenyan cases from Kenya Law (incl. Dande 2023, Finance Act 2024, BBI 2022), the Fair Administrative Action Act section by section, 6 practice problems (Tue 8 Dec)",
+   "meta": "33 maps · 2,193 ideas · 622 KB · 16 subjects",
+   "parts": 16,
+   "v": 1796728981,
+   "split": "lib-law-index.json",
+   "short": "Law"
+  },
+  {
+   "id": "statute",
+   "title": "Constitution of Kenya 2010 — article by article · draft",
+   "subtitle": "Draft for review: the Constitution of Kenya 2010 one Article at a time, in plain words, every bubble linked to the official text — Chapters 1–9 so far (sovereignty and supremacy, the Republic, citizenship, the Bill of Rights, land and environment, leadership and integrity, representation of the people, Parliament, the Executive), with flashcards and the cases that applied them.",
+   "icon": "📜",
+   "file": "lib-statute.json",
+   "root": "statute-root",
+   "draft": true,
+   "about": {
+    "by": "Manas, for students, citizens and anyone who wants to read the Katiba",
+    "from": "Own-words notes from the official text on the Kenya Law Reform Commission site (klrc.go.ke); Kenyan cases from Kenya Law (new.kenyalaw.org)",
+    "review": "Study aid, not legal advice · Draft, not verified yet",
+    "date": "6 Nov 2026"
+   },
+   "parts": 9,
+   "v": 1796996640,
+   "meta": "19 maps · 959 ideas · 444 KB · 9 subjects",
+   "whatsNew": "New: Chapter 9 · The Executive — Articles 129–158 in plain words (President and Deputy, 50%+1 and run-off, 7-day Supreme Court petition, immunity, impeachment, Cabinet, Attorney-General, DPP), 37 flashcards, 2 Supreme Court cases (Odinga 2017, BBI 2022) (Fri 11 Dec)",
+   "split": "lib-statute-index.json",
+   "short": "Const"
+  },
+  {
+   "id": "eng",
+   "title": "Engineering — first year foundations · draft",
+   "subtitle": "Draft for review: the first-year engineering core in plain words — units, vectors and trigonometry, statics, dynamics (Newton's laws), work, energy and power, stress and strain in materials, and DC circuits (Ohm, series and parallel, Kirchhoff), with worked examples — every bubble linked to a free OpenStax textbook page; more subjects (thermodynamics, fluids, drawing, computing, ethics) added on Saturdays.",
+   "icon": "⚙️",
+   "file": "lib-eng.json",
+   "root": "eng-root",
+   "draft": true,
+   "about": {
+    "by": "Manas, for first-year engineering students in Kenya",
+    "from": "Own-words notes from OpenStax University Physics (free, CC BY) and Wikipedia; worked examples in SI units recomputed by the run",
+    "review": "Draft · not verified yet",
+    "date": "7 Nov 2026"
+   },
+   "parts": 4,
+   "v": 1797679342,
+   "meta": "12 maps · 656 ideas · 322 KB · 4 subjects",
+   "whatsNew": "New: DC circuits — Ohm's law, power and kWh, series and parallel, Kirchhoff's rules, internal resistance, meters, with worked examples in Kenyan settings — 1 map, 95 ideas, 38 flashcards (Sat 19 Dec)",
+   "split": "lib-eng-index.json",
+   "short": "Eng"
+  },
+  {
+   "id": "cbc",
+   "title": "School in Kenya — CBC, nursery to senior school · draft",
+   "subtitle": "Draft for review: each CBC level from pre-primary to senior school — what children learn, how they are assessed, pathways, and how parents can help.",
+   "icon": "🏫",
+   "file": "lib-cbc.json",
+   "root": "cbc-root",
+   "draft": true,
+   "about": {
+    "by": "Manas, for parents, teachers and older learners",
+    "from": "Own-words notes from KICD curriculum design pages (kicd.ac.ke) and KNEC assessment regulations and circulars (knec.ac.ke); YouTube",
+    "review": "Draft · not verified yet",
+    "date": "9 Dec 2026"
+   },
+   "whatsNew": "New: Grade 2 in detail — the week's 31 lessons, numbers to 100 with carrying and first times tables, reading at about 65 words a minute, 10 Kiswahili mada, light and the national flag, rubric examples and home ideas; 106 ideas, every link opens the exact page of KICD's design (Wed 9 Dec)",
+   "meta": "15 maps · 1,091 ideas · 275 KB · 6 subjects",
+   "parts": 6,
+   "v": 1796815924,
+   "split": "lib-cbc-index.json",
+   "short": "CBC"
+  },
+  {
+   "id": "igcse",
+   "title": "Accessible learning — IGCSE essentials · draft",
+   "subtitle": "Draft for review: Edexcel International GCSE English Language A, Mathematics A (Foundation and Higher 1H and 2H), Biology (with practicals and data), Chemistry and Physics — each exam question type as a short, spoken, step-by-step map (read, find key words, plan, write, check where marks are lost, test yourself aloud), linked to the official pages.",
+   "icon": "🧩",
+   "file": "lib-igcse.json",
+   "root": "igcse-root",
+   "draft": true,
+   "about": {
+    "by": "Manas, for IGCSE learners (including dyslexic and ADHD learners)",
+    "from": "Pearson Edexcel specifications and examiners' reports, linked page by page; own-words notes",
+    "review": "Draft · not verified yet",
+    "date": "5 Nov 2026"
+   },
+   "whatsNew": "New: Biology practicals and data — plan an investigation (CORMS), variables, apparatus and food tests, tables and units, graphs, calculations, explaining and evaluating results, linked to the June 2024 examiners' reports (Thu 3 Dec)",
+   "meta": "19 maps · 1,751 ideas · 767 KB · 5 subjects",
+   "parts": 5,
+   "v": 1796297120,
+   "split": "lib-igcse-index.json",
+   "short": "IGCSE"
+  },
+  {
+   "id": "security",
+   "title": "Security studies — Somalia, seen from inside · draft",
+   "subtitle": "Draft for review, written from the chair of a Somali security officer: what we protect, the enemy inside the house, our divided house, our forces and who pays them, foreign hands on our soil, our sea, the neighbours, the quiet threats, and a Somali security plan — plus Puntland in depth.",
+   "icon": "🛡️",
+   "file": "lib-security.json",
+   "root": "security-root",
+   "draft": true,
+   "about": {
+    "by": "Manas, with Somali security professionals",
+    "from": "Somali and Horn-based analysis first (Hiraal Institute, Horn Review, Garowe Online, Somalia Today, FTL Somalia), foreign reports for figures; linked bubble by bubble; own words",
+    "review": "Draft · not verified yet",
+    "date": "2 Nov 2026"
+   },
+   "whatsNew": "Rewritten from a Somali perspective — what we protect, who threatens it, what we do; Puntland in depth map added",
+   "parts": 1,
+   "v": 1793610089,
+   "meta": "4 maps · 105 ideas · 42 KB · 1 subjects",
+   "split": "lib-security-index.json",
+   "short": "Sec"
+  },
+  {
+   "id": "energy",
+   "title": "Fuel-free: replacing what we burn · draft index",
+   "subtitle": "Draft index for review: spines A–E — what burns today and what replaces it; technologies (with energy without electricity, and magnets); combinations and the new-claims rule; off-grid kit for home, clinic and camp; policy and the one-page proposal to government.",
+   "icon": "🔆",
+   "file": "lib-energy.json",
+   "root": "energy-root",
+   "draft": true,
+   "about": {
+    "by": "Manas — idea and direction: KKD's father",
+    "from": "IEA, IRENA, NREL/NLR ATB, Lazard, IPCC AR6 WG3 ch. 6, EPRA, Kenya Ministry of Energy, DOE/Sandia, UNHCR — linked bubble by bubble; own words",
+    "review": "Draft · index only, not verified yet",
+    "date": "3 Nov 2026"
+   },
+   "whatsNew": "New draft library — Fuel-free: the index (5 spines, 70 bubbles) for KKD and his father to review before the maps are written",
+   "parts": 1,
+   "v": 1793698176,
+   "meta": "3 maps · 73 ideas · 24 KB · 1 subjects",
+   "split": "lib-energy-index.json",
+   "short": "Energy"
+  },
+  {
+   "id": "bg1972",
+   "title": "Bhagavad-gita As It Is (1972) — index demo · Chapters 1–2",
+   "subtitle": "Private demo for verification: the 1972 index mapped to the verses of Chapters 1 and 2 as printed — heading, what the book says, the verse — and the same turned round verse by verse.",
+   "icon": "🗂️",
+   "file": "lib-bg1972.json",
+   "root": "bg1972-root",
+   "draft": true,
+   "access": "private",
+   "short": "Gita index",
+   "about": "Private demo for verification. The index, glossary, Sanskrit verse index, references and picture list of the 1972 edition © The Bhaktivedanta Book Trust, mapped to verses by Manas; interim permission through the temple (verbal, November 2026), limited to KKD and the devotees checking it. Reviewer: HG Sri Gauranga Das. Not for distribution.",
+   "parts": 2,
+   "v": 1794720287,
+   "meta": "19 maps · 4,646 ideas · 1.0 MB · 2 subjects",
+   "whatsNew": "First demo: Chapters 1 and 2 (15 Nov)",
+   "split": "lib-bg1972-index.json"
+  },
+  {
+   "id": "gita-ml",
+   "title": "Bhagavad-gita in your language — chapter summaries · draft",
+   "subtitle": "Draft for review: the Bhagavad-gita one verse at a time in ten languages (Hindi, Swahili, Gujarati, Bengali, Tamil, Telugu, Kannada, Marathi, Spanish, French) — our own one-line summaries, each linked to the verse on vedabase.io. Chapters 1–6 so far; native reviewers wanted.",
+   "icon": "🌍",
+   "file": "lib-gita-ml.json",
+   "root": "gita-ml-root",
+   "draft": true,
+   "about": {
+    "by": "Manas, for anyone who wants the Gita in their own language",
+    "from": "Own-words one-line summaries of each verse, each linked to the verse on vedabase.io; no BBT text in any language",
+    "review": "Draft · translations unreviewed · native reviewers wanted",
+    "date": "18 Nov 2026"
+   },
+   "whatsNew": "New: Chapter 6 Dhyana-yoga (47 verses, 42 bubbles — the mind as friend or enemy, how to sit and meditate, the fallen yogi, the best yogi) in all ten languages, each verse linked to vedabase.io (Sun 20 Dec)",
+   "short": "Gita 🌍",
+   "parts": 10,
+   "v": 1797776835,
+   "meta": "71 maps · 3,172 ideas · 1.5 MB · 10 subjects",
+   "split": "lib-gita-ml-index.json"
+  }
+ ]
+}
