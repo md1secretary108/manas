@@ -129,7 +129,7 @@
    "icon": "🩺",
    "file": "lib-mbchb.json",
    "root": "med-root",
-   "meta": "150 maps · 13,493 ideas · 5.1 MB · 6 years",
+   "meta": "154 maps · 13,759 ideas · 5.3 MB · 6 years",
    "about": {
     "by": "Manas, for Kenyan MBChB students (University of Nairobi course structure)",
     "from": "Course list from the UoN programme; key facts drafted with AI and checked twice by AI; OpenStax, Kenya MoH and WHO links",
@@ -137,8 +137,8 @@
     "date": "28 Sep 2026"
    },
    "parts": 6,
-   "v": 1797571613,
-   "whatsNew": "6 new in-depth topics: health care financing, prescribing in organ impairment, imaging the acute abdomen, hand injuries and infections, decomposition and time since death, psoriasis and lichen planus",
+   "v": 1797830798,
+   "whatsNew": "4 new in-depth topics (trauma, stress and OCD; intestinal obstruction; retinal detachment; sensorineural hearing loss) and refreshed research on osteomyelitis and psychiatric emergencies",
    "split": "lib-mbchb-index.json",
    "short": "Med"
   },
