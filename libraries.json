@@ -16,7 +16,9 @@
    },
    "v": 1797794672,
    "whatsNew": "New: Bhagavad-gita Chapter 12 verse by verse (20 verses, each opens its own verse page)",
-   "short": "Books"
+   "short": "Books",
+   "parts": 6,
+   "split": "lib-prabhupada-index.json"
   },
   {
    "id": "pbio",
