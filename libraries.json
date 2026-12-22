@@ -7,15 +7,15 @@
    "icon": "🪷",
    "file": "lib-prabhupada.json",
    "root": "lib-root",
-   "meta": "67 maps · 11,731 ideas · 3.9 MB",
+   "meta": "68 maps · 11,761 ideas · 3.9 MB",
    "about": {
     "by": "His Divine Grace A. C. Bhaktivedanta Swami Prabhupada (books, classes); structure and links from vedabase.io and vanimedia.org",
     "from": "Book structure, chapter titles and recordings on vedabase.io and vanimedia.org; summaries and verse notes written for Manas",
     "review": "not verified yet",
     "date": "28 Sep 2026"
    },
-   "v": 1797881101,
-   "whatsNew": "New: Bhagavad-gita Chapter 13 verse by verse (35 verses, each opens its own verse page)",
+   "v": 1797967484,
+   "whatsNew": "New: Bhagavad-gita Chapter 14 verse by verse (27 verses, each opens its own verse page)",
    "short": "Books",
    "parts": 6,
    "split": "lib-prabhupada-index.json"
