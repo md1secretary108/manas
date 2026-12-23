@@ -1,5 +1,5 @@
 {
- "version": "7.33",
- "note": "Library cards on the home screen show the whole library's size, not only the maps downloaded to this phone.",
+ "version": "7.34",
+ "note": "Continue with Google: on the sign-in screen, tap it, choose your Google account and carry on. No confirmation email to wait for.",
  "apk": "https://md1secretary108.github.io/manas/Manas.apk"
 }
