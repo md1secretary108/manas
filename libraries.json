@@ -7,15 +7,15 @@
    "icon": "🪷",
    "file": "lib-prabhupada.json",
    "root": "lib-root",
-   "meta": "69 maps · 11,785 ideas · 3.9 MB",
+   "meta": "70 maps · 11,808 ideas · 3.9 MB",
    "about": {
     "by": "His Divine Grace A. C. Bhaktivedanta Swami Prabhupada (books, classes); structure and links from vedabase.io and vanimedia.org",
     "from": "Book structure, chapter titles and recordings on vedabase.io and vanimedia.org; summaries and verse notes written for Manas",
     "review": "not verified yet",
     "date": "28 Sep 2026"
    },
-   "v": 1798053894,
-   "whatsNew": "New: Bhagavad-gita Chapter 15 verse by verse (20 verses, each opens its own verse page)",
+   "v": 1798140289,
+   "whatsNew": "New: Bhagavad-gita Chapter 16 verse by verse (24 verses, each opens its own verse page)",
    "short": "Books",
    "parts": 6,
    "split": "lib-prabhupada-index.json"
