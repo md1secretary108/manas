@@ -6,7 +6,10 @@
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
 <!-- Manas: the page that email links open (confirm a phone, confirm updates, unsubscribe). It asks the Manas script in the background,
-     so it works whatever Google accounts the browser is signed in to. (c) 2026 Kewal Bhatt (Keval Krishna Das), Nairobi. -->
+     so it works whatever Google accounts the browser is signed in to. (c) 2026 Kewal Bhatt (Keval Krishna Das), Nairobi.
+     23 Dec 2026 (script v24, security review H1): a phone link no longer confirms by being opened. The page asks which device asked
+     and when, shows it, and confirms only after the person types the 6-digit code that Manas shows on that phone and taps Confirm.
+     With an older script (v23 or before) the first ask confirms as it always did, and the page just shows the answer. -->
 <title>Manas</title>
 <style>
 html,body{margin:0;height:100%}
@@ -21,7 +24,13 @@ button:focus-visible,a.btn:focus-visible{outline:3px solid #F0A030;outline-offse
 .dot:nth-child(2){animation-delay:.2s}.dot:nth-child(3){animation-delay:.4s}
 @keyframes b{to{transform:translateY(-8px);opacity:.4}}
 @media(prefers-reduced-motion:reduce){.dot{animation:none}}
-@media(prefers-color-scheme:dark){body{background:#17152B;color:#F3F1FF}.foot{color:#B9B4DA}button,a.btn{background:#F0A030;color:#1B1930}}
+#form p{margin-bottom:10px}
+#code{font:inherit;font-size:28px;letter-spacing:.35em;text-align:center;width:9.5em;max-width:100%;padding:10px 8px;border-radius:12px;border:2px solid #C9C4E8;background:#fff;color:#22203A}
+#code:focus-visible{outline:3px solid #F0A030;outline-offset:2px}
+.who{background:#EDEAFB;border-radius:12px;padding:12px 14px;font-size:16px;text-align:left}
+.small{font-size:14px;color:#6B6889}
+#msg{color:#A1262B;min-height:1.5em}
+@media(prefers-color-scheme:dark){body{background:#17152B;color:#F3F1FF}.foot,.small{color:#B9B4DA}button,a.btn{background:#F0A030;color:#1B1930}.who{background:#25223F}#code{background:#25223F;color:#F3F1FF;border-color:#4A4570}#msg{color:#FF9A9F}}
 </style>
 </head>
 <body>
@@ -29,6 +38,15 @@ button:focus-visible,a.btn:focus-visible{outline:3px solid #F0A030;outline-offse
   <h1 id="h">One moment…</h1>
   <p id="p" aria-live="polite"><span class="dot"></span><span class="dot"></span><span class="dot"></span></p>
   <p id="act" hidden><button id="again" type="button">Try again</button></p>
+  <form id="form" hidden autocomplete="off">
+    <p class="who" id="who"></p>
+    <p><b>Only confirm if you just asked on your own phone.</b></p>
+    <p><label for="code">Type the 6-digit code that Manas shows on that phone:</label></p>
+    <p><input id="code" name="code" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="one-time-code" aria-describedby="msg"></p>
+    <p id="msg" aria-live="polite"></p>
+    <p><button id="ok" type="submit">Confirm</button></p>
+    <p class="small">Not you? Close this page. Nothing happens without the code.</p>
+  </form>
   <p class="foot">Manas · a study library, and beyond</p>
 </main>
 <script>
@@ -36,7 +54,21 @@ button:focus-visible,a.btn:focus-visible{outline:3px solid #F0A030;outline-offse
   var FALLBACK = 'https://script.google.com/macros/s/AKfycbwyvJ3pOhn3-6lGwWlhSwwjHt_o5nef0ZJA1zAK8oU_9VIg1xIRM65jKykiIPAW8aQ/exec';
   var q = new URLSearchParams(location.search), a = q.get('a') || '', t = q.get('t') || '';
   var h = document.getElementById('h'), p = document.getElementById('p'), act = document.getElementById('act');
-  function show(title, text, retry){ h.textContent = title; p.textContent = text; act.hidden = !retry; }
+  var form = document.getElementById('form'), who = document.getElementById('who'), box = document.getElementById('code'), msg = document.getElementById('msg'), okb = document.getElementById('ok');
+  function show(title, text, retry){ h.textContent = title; p.textContent = text; act.hidden = !retry; form.hidden = true; p.hidden = false; }
+  function when(iso){ var d = new Date(iso); if (!iso || isNaN(d.getTime())) return ''; try { return d.toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' }); } catch (e) { return d.toString(); } }
+  function ask(extra){
+    return endpoint().then(function(url){
+      var b = new URLSearchParams({ action: 'link', a: a, t: t }); if (extra) for (var k in extra) b.set(k, extra[k]);
+      return fetch(url, { method: 'POST', body: b, credentials: 'omit', redirect: 'follow' });
+    }).then(function(r){ if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+      .then(function(j){ if (!j || !j.title) throw new Error('empty'); return j; });
+  }
+  function codeForm(j){   // v24: which device asked, and when; nothing is confirmed until the right code is typed and Confirm is tapped
+    h.textContent = 'Is this you?'; p.hidden = true; act.hidden = true; form.hidden = false;
+    var at = when(j.at); who.textContent = 'Someone asked to use Manas with this email on ' + String(j.label || 'a phone or computer') + (at ? ', on ' + at : '') + '.';
+    box.value = ''; setTimeout(function(){ try { box.focus(); } catch (e) {} }, 50);
+  }
   function endpoint(){
     return fetch('config.json?t=' + Math.floor(Date.now() / 3600000), { cache: 'no-store' }).then(function(r){ return r.ok ? r.json() : {}; })
       .then(function(c){ return (c && c.updates_email_endpoint) || FALLBACK; }).catch(function(){ return FALLBACK; });
@@ -44,12 +76,19 @@ button:focus-visible,a.btn:focus-visible{outline:3px solid #F0A030;outline-offse
   function go(){
     if (!/^(device|confirm|unsub)$/.test(a) || !t || t.length > 200){ show('Manas', 'Nothing to do here.', false); return; }
     show('One moment…', 'Checking your link.', false);
-    endpoint().then(function(url){
-      return fetch(url, { method: 'POST', body: new URLSearchParams({ action: 'link', a: a, t: t }), credentials: 'omit', redirect: 'follow' });
-    }).then(function(r){ if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
-      .then(function(j){ if (!j || !j.title) throw new Error('empty'); show(String(j.title), String(j.text || ''), false); })
+    ask(null).then(function(j){ if (a === 'device' && j.need === 'code') codeForm(j); else show(String(j.title), String(j.text || ''), false); })
       .catch(function(){ show('Could not reach Manas', 'Please check your internet connection and try again. Your link is still good.', true); });
   }
+  form.onsubmit = function(ev){
+    ev.preventDefault(); var c = String(box.value || '').replace(/\D/g, '');
+    if (c.length !== 6){ msg.textContent = 'The code has 6 digits. Please check it on the phone that asked.'; box.focus(); return; }
+    okb.disabled = true; msg.textContent = 'Checking…';
+    ask({ code: c }).then(function(j){ okb.disabled = false;
+      if (j.ok) { show(String(j.title), String(j.text || ''), false); return; }
+      if (j.need === 'code') { msg.textContent = String(j.text || 'That code is not right.'); box.value = ''; box.focus(); return; }
+      show(String(j.title), String(j.text || ''), false);
+    }).catch(function(){ okb.disabled = false; msg.textContent = 'Could not reach Manas. Please check your internet connection and tap Confirm again.'; });
+  };
   document.getElementById('again').onclick = go;
   go();
 })();

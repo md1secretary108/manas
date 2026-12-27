@@ -1,5 +1,5 @@
 {
- "version": "7.34",
- "note": "Continue with Google: on the sign-in screen, tap it, choose your Google account and carry on. No confirmation email to wait for.",
+ "version": "7.35",
+ "note": "Safer shared maps: a map someone sends you, by link or by file, is checked before it opens; anything that could run on your phone is taken out, and a link in it opens only if it is an ordinary web address. Your own maps are not changed.",
  "apk": "https://md1secretary108.github.io/manas/Manas.apk"
 }
