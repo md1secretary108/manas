@@ -7,15 +7,15 @@
    "icon": "🪷",
    "file": "lib-prabhupada.json",
    "root": "lib-root",
-   "meta": "73 maps · 11,952 ideas · 4.0 MB",
+   "meta": "74 maps · 12,004 ideas · 4.0 MB",
    "about": {
     "by": "His Divine Grace A. C. Bhaktivedanta Swami Prabhupada (books, classes); structure and links from vedabase.io and vanimedia.org",
     "from": "Book structure, chapter titles and recordings on vedabase.io and vanimedia.org; summaries and verse notes written for Manas",
     "review": "not verified yet",
     "date": "28 Sep 2026"
    },
-   "v": 1798399536,
-   "whatsNew": "New: Sri Isopanisad mantra by mantra (Invocation and 18 mantras, each opens its own page). The Bhagavad-gita is complete verse by verse",
+   "v": 1798485928,
+   "whatsNew": "New: The Nectar of Instruction text by text (11 texts, every list opened out, each bubble opens its own text page)",
    "short": "Books",
    "parts": 6,
    "split": "lib-prabhupada-index.json"
