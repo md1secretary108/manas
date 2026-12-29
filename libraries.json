@@ -7,17 +7,17 @@
    "icon": "🪷",
    "file": "lib-prabhupada.json",
    "root": "lib-root",
-   "meta": "74 maps · 12,004 ideas · 4.0 MB",
+   "meta": "75 maps · 12,033 ideas · 4.0 MB",
    "about": {
     "by": "His Divine Grace A. C. Bhaktivedanta Swami Prabhupada (books, classes); structure and links from vedabase.io and vanimedia.org",
     "from": "Book structure, chapter titles and recordings on vedabase.io and vanimedia.org; summaries and verse notes written for Manas",
     "review": "not verified yet",
     "date": "28 Sep 2026"
    },
-   "v": 1798485928,
-   "whatsNew": "New: The Nectar of Instruction text by text (11 texts, every list opened out, each bubble opens its own text page)",
+   "v": 1798572302,
+   "whatsNew": "New: Srimad-Bhagavatam begins verse by verse: Canto 1, Chapter 1, Questions by the Sages (23 verses, each opens its own verse page)",
    "short": "Books",
-   "parts": 6,
+   "parts": 7,
    "split": "lib-prabhupada-index.json"
   },
   {
