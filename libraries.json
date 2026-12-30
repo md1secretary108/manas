@@ -131,7 +131,7 @@
    "icon": "🩺",
    "file": "lib-mbchb.json",
    "root": "med-root",
-   "meta": "172 maps · 15,058 ideas · 5.9 MB · 6 years",
+   "meta": "176 maps · 15,319 ideas · 6.1 MB · 6 years",
    "about": {
     "by": "Manas, for Kenyan MBChB students (University of Nairobi course structure)",
     "from": "Course list from the UoN programme; key facts drafted with AI and checked twice by AI; OpenStax, Kenya MoH and WHO links",
@@ -139,8 +139,8 @@
     "date": "28 Sep 2026"
    },
    "parts": 6,
-   "v": 1798435569,
-   "whatsNew": "6 new in-depth topics: cardiovascular pathology, acute leukaemias, hypersensitivity types II-IV, pituitary and reproductive hormones, hepatitis viruses, obstetric history and examination",
+   "v": 1798608387,
+   "whatsNew": "4 new in-depth topics (developmental milestones, fasting and premedication, fatty acid and cholesterol synthesis, drug distribution and protein binding) and refreshed research on diabetic retinopathy",
    "split": "lib-mbchb-index.json",
    "short": "Med"
   },
