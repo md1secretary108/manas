@@ -7,15 +7,15 @@
    "icon": "🪷",
    "file": "lib-prabhupada.json",
    "root": "lib-root",
-   "meta": "76 maps · 12,073 ideas · 4.0 MB",
+   "meta": "77 maps · 12,125 ideas · 4.0 MB",
    "about": {
     "by": "His Divine Grace A. C. Bhaktivedanta Swami Prabhupada (books, classes); structure and links from vedabase.io and vanimedia.org",
     "from": "Book structure, chapter titles and recordings on vedabase.io and vanimedia.org; summaries and verse notes written for Manas",
     "review": "not verified yet",
     "date": "28 Sep 2026"
    },
-   "v": 1798658702,
-   "whatsNew": "New: Srimad-Bhagavatam 1.2, Divinity and Divine Service, verse by verse (30 Dec)",
+   "v": 1798745078,
+   "whatsNew": "New: Srimad-Bhagavatam 1.3, the incarnations of the Lord, verse by verse (31 Dec)",
    "short": "Books",
    "parts": 7,
    "split": "lib-prabhupada-index.json"
