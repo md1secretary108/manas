@@ -106,20 +106,20 @@
   {
    "id": "rgs",
    "title": "श्री श्रीमद् राधा गोविंद दास गोस्वामी महाराज",
-   "subtitle": "HH Radha Govinda Das Goswami Maharaj: उनकी हिंदी कथाएँ मानचित्र के रूप में, हर बिंदु रिकॉर्डिंग और प्रतिलेख से जुड़ा। पहली श्रृंखला: दामोदर लीला (वृंदावन, 2012)।",
+   "subtitle": "HH Radha Govinda Das Goswami Maharaj: उनकी हिंदी कथाएँ मानचित्र के रूप में, हर बिंदु रिकॉर्डिंग और प्रतिलेख से जुड़ा। In Hindi, and now in English. पहली श्रृंखला: दामोदर लीला (वृंदावन, 2012)।",
    "icon": "🪷",
    "file": "lib-rgs.json",
    "root": "rgs-root",
-   "meta": "11 maps · 1,128 ideas · 1.3 MB · 1 series + index",
-   "parts": 2,
+   "meta": "21 maps · 2,262 ideas · 1.6 MB · 2 series + index",
+   "parts": 4,
    "about": {
     "by": "HH Radha Govinda Das Goswami Maharaj (कथा); मानचित्र Manas द्वारा, उनकी सहमति से",
     "from": "ISKCON Desire Tree का ऑडियो संग्रह; स्वचालित हिंदी प्रतिलेख; टिप्पणियाँ Manas के अपने शब्दों में",
     "review": "हिंदी · more on the way · not verified yet",
     "date": "25 Nov 2026"
    },
-   "v": 1795602697,
-   "whatsNew": "New teacher, in Hindi: HH Radha Govinda Das Goswami Maharaj — दामोदर लीला (Vrindavan 2012), six classes, 426 ideas written in Hindi, each playing its moment of the recording (25 Nov)",
+   "v": 1798735630,
+   "whatsNew": "New: every class can now be read in English too. Open a class and tap 🌐 English, or add the part “Damodar Lila in English” (31 Dec; not verified yet)",
    "split": "lib-rgs-index.json",
    "short": "RGS",
    "lang": "hi"
