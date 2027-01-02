@@ -48,7 +48,7 @@
    "icon": "📿",
    "file": "lib-bdds.json",
    "root": "bdds-root",
-   "meta": "602 maps · 36,970 ideas · 20.2 MB · 39 series + index",
+   "meta": "604 maps · 37,049 ideas · 20.3 MB · 39 series + index",
    "parts": 40,
    "about": {
     "by": "HH Bhakti Dhira Damodara Swami (classes, Vrindavan); maps by Manas with Maharaj’s agreement",
@@ -56,7 +56,7 @@
     "review": "more on the way · not verified yet",
     "date": "6 Oct 2026"
    },
-   "v": 1798775623,
+   "v": 1798862006,
    "whatsNew": "2 new in-depth maps",
    "split": "lib-bdds-index.json",
    "short": "Maharaj",
@@ -69,7 +69,7 @@
    "icon": "🪷",
    "file": "lib-sgd.json",
    "root": "sgd-root",
-   "meta": "41 maps · 3,099 ideas · 1.3 MB · 2 series + index",
+   "meta": "43 maps · 3,171 ideas · 1.3 MB · 2 series + index",
    "parts": 3,
    "about": {
     "by": "HG Sri Gauranga Das (classes, Nairobi); maps by Manas with his blessings",
@@ -77,8 +77,8 @@
     "review": "more on the way · not verified yet",
     "date": "14 Oct 2026"
    },
-   "v": 1798257184,
-   "whatsNew": "New: Gita Week Day 07 in depth — Work as worship, Surrender and the promise (67 ideas, 15 flashcards)",
+   "v": 1798862199,
+   "whatsNew": "New: Class 01 in depth — Krishna and His expansions, Safety under Krishna's arms (72 ideas, 22 flashcards)",
    "split": "lib-sgd-index.json",
    "short": "SGD"
   },
@@ -171,9 +171,9 @@
    "icon": "📊",
    "file": "lib-cpa31.json",
    "root": "cpa31-root",
-   "meta": "4 maps · 418 ideas · 348 flashcards · 179 KB · 3 of 10 topics",
-   "v": 1798602740,
-   "whatsNew": "Deeper: Topic 6 Leadership — 6.3 leadership skills (team stages, motivation, problem solving), 4 new points"
+   "meta": "4 maps · 422 ideas · 352 flashcards · 181 KB · 3 of 10 topics",
+   "v": 1798862067,
+   "whatsNew": "Library rebuilt"
   },
   {
    "id": "soil",
