@@ -204,7 +204,7 @@
    "icon": "🤖",
    "file": "lib-ai.json",
    "root": "ai-root",
-   "whatsNew": "New: AI in Africa (strategy, startups, infrastructure), self-driving cars, AI coding assistants and AI in banking and fraud",
+   "whatsNew": "New: AI for accessibility and disability; AI for weather and climate forecasting",
    "about": {
     "by": "Manas, for anyone learning AI — beginners and students",
     "from": "Wikipedia, research papers (Europe PMC), free courses; YouTube videos from universities and well-known teachers",
@@ -212,8 +212,8 @@
     "date": "14 Oct 2026"
    },
    "parts": 9,
-   "v": 1797708303,
-   "meta": "85 maps · 5,799 ideas · 1.4 MB · 9 subjects",
+   "v": 1798867106,
+   "meta": "91 maps · 6,313 ideas · 1.5 MB · 9 subjects",
    "split": "lib-ai-index.json",
    "short": "AI"
   },
